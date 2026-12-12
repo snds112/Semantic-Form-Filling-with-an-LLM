@@ -1,0 +1,18 @@
+# TagFill Streamlit app
+streamlit
+pdfplumber
+cryptography
+requests
+pandas
+
+# LLM tagging via OpenAI-compatible providers / Ollama
+openai
+
+# OCR pipeline
+numpy
+easyocr
+pdf2image
+Pillow
+
+# Synthetic profile generator
+Faker
