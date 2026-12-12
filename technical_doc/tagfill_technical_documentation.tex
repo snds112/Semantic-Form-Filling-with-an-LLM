@@ -48,7 +48,7 @@
 \newcommand{\llama}{Llama~3}
 \newcommand{\shot}[3]{% file, caption, label
   \begin{figure}[H]\centering
-  \IfFileExists{screenshots/#1}{\includegraphics[width=0.92\linewidth]{screenshots/#1}}{%
+  \IfFileExists{screenshots/#1}{\includegraphics[width=0.85\linewidth]{screenshots/#1}}{%
     \fbox{\parbox{0.9\linewidth}{\centering\vspace{1.1cm}\small\textit{Screenshot to insert: } \texttt{screenshots/\detokenize{#1}}\vspace{1.1cm}}}}
   \caption{#2}\label{#3}\end{figure}}
 

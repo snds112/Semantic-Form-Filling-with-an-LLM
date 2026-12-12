@@ -1,9 +1,9 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.4)  12 DEC 2026 16:23
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.4)  12 DEC 2026 16:47
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/home/snds/GD/SEM9/GenAI/TP/project/report/TagFill_Project_Report.tex
+**/home/snds/GD/SEM9/GenAI/TP/project/report/TagFill_Project_Report
 (/home/snds/GD/SEM9/GenAI/TP/project/report/TagFill_Project_Report.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
@@ -842,32 +842,32 @@ File: natbib-xetex-bidi.def 2017/06/09 v0.2 bidi adaptations for natbib package 
 ) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypositioning.code.tex
 File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 44.
+Package hyperref Info: Option `colorlinks' set `true' on input line 50.
  (/usr/share/texlive/texmf-dist/tex/latex/bidi/float-xetex-bidi.def
 File: float-xetex-bidi.def 2013/04/04 v0.2 bidi adaptations for float package for XeTeX engine
 ) (./TagFill_Project_Report.aux)
 \openout1 = `TagFill_Project_Report.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 53.
-LaTeX Font Info:    ... okay on input line 53.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 59.
+LaTeX Font Info:    ... okay on input line 59.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -903,15 +903,15 @@ LaTeX Font Info:    ... okay on input line 53.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 53.
-Package microtype Info: Applying patch `item' on input line 53.
-Package microtype Info: Applying patch `toc' on input line 53.
-Package microtype Info: Applying patch `eqnum' on input line 53.
+LaTeX Info: Redefining \microtypecontext on input line 59.
+Package microtype Info: Applying patch `item' on input line 59.
+Package microtype Info: Applying patch `toc' on input line 59.
+Package microtype Info: Applying patch `eqnum' on input line 59.
 
-Package microtype Warning: Unable to apply patch `footnote' on input line 53.
+Package microtype Warning: Unable to apply patch `footnote' on input line 59.
 
-Package microtype Info: Applying patch `verbatim' on input line 53.
-LaTeX Info: Redefining \microtypesetup on input line 53.
+Package microtype Info: Applying patch `verbatim' on input line 59.
+LaTeX Info: Redefining \microtypesetup on input line 59.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -924,7 +924,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmr' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-Package hyperref Info: Link coloring ON on input line 53.
+Package hyperref Info: Link coloring ON on input line 59.
  (./TagFill_Project_Report.out) (./TagFill_Project_Report.out)
 \@outlinefile=\write4
 \openout4 = `TagFill_Project_Report.out'.
@@ -933,28 +933,28 @@ Package hyperref Info: Link coloring ON on input line 53.
 
 Package pgfplots notification 'compat/show suggested version=true': document has been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 55.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 61.
 (/usr/share/texlive/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 55.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 61.
  (/usr/share/texlive/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 55.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 61.
  (/usr/share/texlive/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 55.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 61.
  (/usr/share/texlive/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 55.
+(Font)              <12> on input line 61.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 55.
+(Font)              <8> on input line 61.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 55.
+(Font)              <6> on input line 61.
  [1
 
 ] (./TagFill_Project_Report.toc
@@ -971,16 +971,16 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
  [4] [5]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 103.
+(Font)              <9> on input line 109.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 103.
+(Font)              <5> on input line 109.
 
-Overfull \hbox (9.99925pt too wide) in paragraph at lines 103--104
+Overfull \hbox (9.99925pt too wide) in paragraph at lines 109--110
 []\TU/lmr/m/n/10.95 cations (\TU/lmtt/m/n/10.95 Formulaire_DROIT_DIRECT.pdf\TU/lmr/m/n/10.95 ), survivor’s pensions (\TU/lmtt/m/n/10.95 Formulaire_DROIT_REVERSION.pdf\TU/lmr/m/n/10.95 ),[]
  []
 
 [6]
-Overfull \hbox (5.93285pt too wide) in paragraph at lines 136--137
+Overfull \hbox (5.93285pt too wide) in paragraph at lines 142--143
 [][]\TU/lmr/bx/n/10.95 Text-Based PDFs: \TU/lmr/m/n/10.95 Files containing embedded text layers are processed using the \TU/lmtt/m/n/10.95 pdfplumber[]
  []
 
@@ -990,32 +990,39 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
  [8] [9]
-Package pgfplots info on input line 250: Using 'lua backend=false' for axis: x coord trafo unsupported.
+Package pgfplots info on input line 256: Using 'lua backend=false' for axis: x coord trafo unsupported.
  [10] [11]
-Overfull \hbox (20.33392pt too wide) in paragraph at lines 297--298
+Overfull \hbox (20.33392pt too wide) in paragraph at lines 303--304
 []\TU/lmtt/m/n/10.95 [user_date_debut_emploi] \TU/lmr/m/n/10.95 was sometimes represented with alternatives such as \TU/lmtt/m/n/10.95 [user_date_entree][]
  []
 
 
-Overfull \hbox (8.67435pt too wide) in paragraph at lines 297--298
+Overfull \hbox (8.67435pt too wide) in paragraph at lines 303--304
 []\TU/lmr/m/n/10.95 or \TU/lmtt/m/n/10.95 [user_date_debut_travail]\TU/lmr/m/n/10.95 . Likewise, a place-of-signature field may be tagged as \TU/lmtt/m/n/10.95 [user_ville][]
  []
 
-[12] [13] [14] (./TagFill_Project_Report.bbl) [15] (./TagFill_Project_Report.aux)
+[12]
+File: screenshots/extract_tab.png Graphic file (type bmp)
+<screenshots/extract_tab.png>
+File: screenshots/fill_tab.png Graphic file (type bmp)
+<screenshots/fill_tab.png>
+File: screenshots/profile_tab.png Graphic file (type bmp)
+<screenshots/profile_tab.png>
+ [13] [14] [15] [16] [17] (./TagFill_Project_Report.bbl) [18] (./TagFill_Project_Report.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
  ***********
 Package rerunfilecheck Info: File `TagFill_Project_Report.out' has not changed.
-(rerunfilecheck)             Checksum: 760C27AD5B3663F9E8E7B24D026FA8D6;7003.
+(rerunfilecheck)             Checksum: D70AABCF96593581DF5CCE6AB698EF0E;7156.
  ) 
 Here is how much of TeX's memory you used:
- 40006 strings out of 467999
- 965863 string characters out of 5432178
- 1531175 words of memory out of 6000000
- 68228 multiletter control sequences out of 15000+600000
+ 40039 strings out of 467999
+ 966717 string characters out of 5432178
+ 1532818 words of memory out of 6000000
+ 68256 multiletter control sequences out of 15000+600000
  653104 words of font info for 88 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 99i,18n,108p,1254b,2355s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,18n,108p,1250b,2355s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on TagFill_Project_Report.xdv (15 pages, 387792 bytes).
+Output written on TagFill_Project_Report.pdf (18 pages).

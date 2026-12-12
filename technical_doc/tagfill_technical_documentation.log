@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.4)  11 DEC 2026 23:26
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.4)  12 DEC 2026 16:48
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -921,11 +921,27 @@ Underfull \hbox (badness 1454) in paragraph at lines 462--463
 \T1/lmr/m/n/10 ous (\T1/lmtt/m/n/10 AS03\T1/lmr/m/n/10 ); multi-line free text (\T1/lmtt/m/n/10 AT-MP-04\T1/lmr/m/n/10 ,
  []
 
-[9] [10] (/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang1.sty
+[9]
+<screenshots/extract_tab.png, id=182, 1164.35pt x 1459.4525pt>
+File: screenshots/extract_tab.png Graphic file (type png)
+<use screenshots/extract_tab.png>
+Package pdftex.def Info: screenshots/extract_tab.png  used on input line 469.
+(pdftex.def)             Requested size: 396.63411pt x 497.14261pt.
+<screenshots/fill_tab.png, id=184, 1076.02pt x 1599.9775pt>
+File: screenshots/fill_tab.png Graphic file (type png)
+<use screenshots/fill_tab.png>
+Package pdftex.def Info: screenshots/fill_tab.png  used on input line 470.
+(pdftex.def)             Requested size: 396.63411pt x 589.76077pt.
+<screenshots/profile_tab.png, id=185, 1270.7475pt x 1286.8075pt>
+File: screenshots/profile_tab.png Graphic file (type png)
+<use screenshots/profile_tab.png>
+Package pdftex.def Info: screenshots/profile_tab.png  used on input line 471.
+(pdftex.def)             Requested size: 396.63411pt x 401.63548pt.
+ [10 <./screenshots/extract_tab.png>] [11 <./screenshots/fill_tab.png>] [12 <./screenshots/profile_tab.png>] (/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
-) [11]
+)
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <10.95> not available
 (Font)              Font shape `T1/lmtt/b/n' tried instead on input line 520.
 
@@ -933,7 +949,7 @@ Overfull \hbox (10.3337pt too wide) in paragraph at lines 520--522
 \T1/lmr/m/n/10.95 (ev-ery field with ref-er-ence tag, model tag, sta-tus); \T1/lmtt/m/n/10.95 pii_check.csv\T1/lmr/m/n/10.95 ; \T1/lmtt/m/n/10.95 tag_drift.csv\T1/lmr/m/n/10.95 ; \T1/lmtt/m/n/10.95 extra_tags.csv\T1/lmr/m/n/10.95 ;
  []
 
-[12] [13] (./tagfill_technical_documentation.aux)
+[13] [14] [15] (./tagfill_technical_documentation.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
@@ -946,18 +962,18 @@ Package rerunfilecheck Info: File `tagfill_technical_documentation.out' has not 
 (rerunfilecheck)             Checksum: A91E7B6E69145B3BA21F49A42BD02537;1613.
  ) 
 Here is how much of TeX's memory you used:
- 39221 strings out of 467356
- 876418 string characters out of 5418691
- 2386282 words of memory out of 6000000
- 67581 multiletter control sequences out of 15000+600000
+ 39238 strings out of 467356
+ 876930 string characters out of 5418691
+ 2461889 words of memory out of 6000000
+ 67596 multiletter control sequences out of 15000+600000
  727944 words of font info for 99 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,21n,94p,1078b,2395s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmbx8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmri8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmtk10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmtt8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmtt9.pfb>
-Output written on tagfill_technical_documentation.pdf (13 pages, 500873 bytes).
+Output written on tagfill_technical_documentation.pdf (15 pages, 1059750 bytes).
 PDF statistics:
- 401 PDF objects out of 1000 (max. 8388607)
- 338 compressed objects within 4 object streams
- 137 named destinations out of 1000 (max. 500000)
- 18533 words of extra memory for PDF output out of 20736 (max. 10000000)
+ 417 PDF objects out of 1000 (max. 8388607)
+ 346 compressed objects within 4 object streams
+ 139 named destinations out of 1000 (max. 500000)
+ 18548 words of extra memory for PDF output out of 20736 (max. 10000000)
 

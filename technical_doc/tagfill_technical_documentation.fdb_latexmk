@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797027963.79975 "/home/snds/GD/SEM9/GenAI/TP/project/technical_doc/tagfill_technical_documentation.tex" "tagfill_technical_documentation.pdf" "tagfill_technical_documentation" 1797027966.34939 0
-  "/home/snds/GD/SEM9/GenAI/TP/project/technical_doc/tagfill_technical_documentation.tex" 1797027961.11546 41218 fe08a4bb10708c7372e8bcbf5cd04b07 ""
+["pdflatex"] 1797090494.78639 "/home/snds/GD/SEM9/GenAI/TP/project/technical_doc/tagfill_technical_documentation.tex" "tagfill_technical_documentation.pdf" "tagfill_technical_documentation" 1797090497.29167 0
+  "/home/snds/GD/SEM9/GenAI/TP/project/technical_doc/tagfill_technical_documentation.tex" 1797090491.6807 41218 9679956f997050772af760d8aa5cd89b ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1254269338 2375 baa924870cfb487815765f9094cf3728 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1202520719 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc" 1202520719 2840 216e6e45ad352e2456e1149f28885bee ""
@@ -255,10 +255,13 @@
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1795478400 43785 66587115382950aca692b5f6e3c2fb74 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1796385798 4755181 4e5eab1ba5469f6c00d6b875ac825842 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1796384950 3527881 ecc79942b354070b6a352c4fd9a199d0 ""
-  "tagfill_technical_documentation.aux" 1797027966.14748 8696 1afb2729ad4d952d7409c9947a7ca358 "pdflatex"
-  "tagfill_technical_documentation.out" 1797027966.14948 1613 a91e7b6e69145b3ba21f49a42bd02537 "pdflatex"
-  "tagfill_technical_documentation.tex" 1797027961.11546 41218 fe08a4bb10708c7372e8bcbf5cd04b07 ""
-  "tagfill_technical_documentation.toc" 1797027966.14948 2020 dbea328e183a831bc87767c209ef6eeb "pdflatex"
+  "screenshots/extract_tab.png" 1797090474.8963 306712 0ed9ef421a7cf0e2d88a24d791f177df ""
+  "screenshots/fill_tab.png" 1797090474.89693 205313 a047993dc4ec8ba0256a4c7827084908 ""
+  "screenshots/profile_tab.png" 1797090474.89737 211062 bf785e034d5cf121185db0c85608de68 ""
+  "tagfill_technical_documentation.aux" 1797090497.10972 8696 12de92fc3489332e58fdeab5c0a3db00 "pdflatex"
+  "tagfill_technical_documentation.out" 1797090497.11172 1613 a91e7b6e69145b3ba21f49a42bd02537 "pdflatex"
+  "tagfill_technical_documentation.tex" 1797090491.6807 41218 9679956f997050772af760d8aa5cd89b ""
+  "tagfill_technical_documentation.toc" 1797090497.11272 2020 f814d25387138e2811ae3dad4cd363ee "pdflatex"
   (generated)
   "tagfill_technical_documentation.aux"
   "tagfill_technical_documentation.fls"
