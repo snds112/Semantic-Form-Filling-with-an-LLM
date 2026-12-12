@@ -1,0 +1,23 @@
+﻿reference_tag,instances,share_of_most_common,model_tags_used
+[user_adresse_employeur],5,80.0,[user_adresse_employeur] x4 | [user_nom_adresse_employeur] x1
+[user_adresse_employeur_precedent],2,50.0,[user_adresse_precedent_employeur] x1 | [user_adresse_employeur_precedent] x1
+[user_adresse_professionnelle_medecin],7,85.7,[user_adresse_professionnelle_medecin] x6 | [user_adresse_medecin] x1
+[user_date_accident],5,80.0,[user_date_accident] x4 | [user_date_heure_accident] x1
+[user_date_acte],2,50.0,[user_date] x1 | [user_lieu] x1
+[user_date_constat_maladie],2,50.0,[user_date_constatation_maladie] x1 | [user_date_constatation] x1
+[user_date_debut_arret],2,50.0,[user_date_debut_arret] x1 | [user_date_arret] x1
+[user_date_debut_emploi],6,33.3,[user_date_debut_contrat] x2 | [user_date_debut] x2 | [user_date_debut_travail] x1 | [user_periode_travail_debut] x1
+[user_date_fin_emploi],6,33.3,[user_date_fin_contrat] x2 | [user_date_fin] x2 | [user_date_fin_travail] x1 | [user_periode_travail_fin] x1
+[user_date_naissance_victime],2,50.0,[user_date_naissance_assure] x1 | [user_date_naissance_victime] x1
+[user_date_signature],6,66.7,[user_date_etablissement] x4 | [user_date_signature] x2
+[user_lieu_signature],7,71.4,[user_lieu_etablissement] x5 | [user_lieu_signature] x2
+[user_lieu_travail],3,66.7,[user_lieu_travail] x2 | [user_lieu_travail_employeur] x1
+[user_nom],17,88.2,[user_nom] x15 | [user_nom_prenom_malade] x1 | [user_prenom] x1
+[user_nom_complet],10,70.0,[user_nom_complet] x7 | [user_nom_prenom] x1 | [user_nom_complet_patiente] x1 | [user_nom_complet_victime] x1
+[user_nom_complet_medecin],5,80.0,[user_nom_medecin] x4 | [user_nom_praticien] x1
+[user_nom_complet_victime],2,50.0,[user_nom_prenom_assure] x1 | [user_nom_prenom_victime] x1
+[user_nom_employeur],12,66.7,[user_nom_employeur] x8 | [user_employeur] x2 | [user_nom_adresse_employeur] x2
+[user_num_immatriculation],22,77.3,[user_num_immatriculation] x17 | [user_num_assure] x3 | [user_num_ss_assure] x2
+[user_prenom],16,93.8,[user_prenom] x15 | [user_nom] x1
+[user_specialite_medecin],4,75.0,[user_specialite_medecin] x3 | [user_profession_medecin] x1
+[user_wilaya_naissance],6,66.7,[user_lieu_naissance] x4 | [user_wilaya_naissance] x2

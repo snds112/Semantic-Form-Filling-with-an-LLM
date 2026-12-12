@@ -1,0 +1,198 @@
+{
+ "name": "gemini",
+ "forms_evaluated": 22,
+ "forms_missing": [],
+ "tagged_fields": 382,
+ "tag_accuracy": {
+  "strict": 61.5,
+  "lenient": 69.6,
+  "detected": 92.4,
+  "strict_ci95": [
+   54.1,
+   69.7
+  ],
+  "detected_ci95": [
+   88.6,
+   96.1
+  ],
+  "strict_macro": 63.7,
+  "precision_strict": 63.0,
+  "precision_detected": 94.6,
+  "f1_strict": 62.2,
+  "extra_tags": 20,
+  "model_tags_total": 373
+ },
+ "outcomes": {
+  "exact": 235,
+  "right_field_other_name": 31,
+  "different_tag": 87,
+  "missing": 29,
+  "role_mixups": 20,
+  "role_mixups_pct_of_tagged": 5.7
+ },
+ "pii_removal": {
+  "removed": 94.2,
+  "values_total": 382,
+  "values_leaked": 22,
+  "removed_ci95": [
+   90.5,
+   97.8
+  ],
+  "removed_macro": 95.2,
+  "forms_fully_clean": "12/22",
+  "by_category": {
+   "adresse": {
+    "values": 40,
+    "leaked": 0,
+    "removed": 100.0
+   },
+   "autre": {
+    "values": 10,
+    "leaked": 0,
+    "removed": 100.0
+   },
+   "contact": {
+    "values": 9,
+    "leaked": 0,
+    "removed": 100.0
+   },
+   "date": {
+    "values": 78,
+    "leaked": 2,
+    "removed": 97.4
+   },
+   "document": {
+    "values": 54,
+    "leaked": 5,
+    "removed": 90.7
+   },
+   "employeur": {
+    "values": 29,
+    "leaked": 1,
+    "removed": 96.6
+   },
+   "identite": {
+    "values": 94,
+    "leaked": 5,
+    "removed": 94.7
+   },
+   "lieu": {
+    "values": 41,
+    "leaked": 3,
+    "removed": 92.7
+   },
+   "medical": {
+    "values": 27,
+    "leaked": 6,
+    "removed": 77.8
+   }
+  },
+  "by_language": {
+   "ar": {
+    "values": 101,
+    "leaked": 5,
+    "removed": 95.0
+   },
+   "fr": {
+    "values": 281,
+    "leaked": 17,
+    "removed": 94.0
+   }
+  }
+ },
+ "consistency": {
+  "cross_form": 84.4,
+  "within_form": 88.4,
+  "fields_checked": 54
+ },
+ "human_rating": {
+  "average": null,
+  "n": 0
+ },
+ "text_fidelity": {
+  "template_lines_unchanged": 97.3,
+  "invented_words": 0,
+  "invented_per_1000": 0.0
+ },
+ "tag_format": {
+  "valid_tags": 373,
+  "malformed_tags": 0,
+  "format_validity": 100.0,
+  "distinct_tags_model": 157,
+  "distinct_tags_reference": 158
+ },
+ "speed": null,
+ "weakest_forms": [
+  [
+   "AT-MP-18.txt",
+   31.8
+  ],
+  [
+   "AT-MP-16.txt",
+   33.3
+  ],
+  [
+   "AS03.txt",
+   43.8
+  ]
+ ],
+ "by_category": {
+  "adresse": {
+   "fields": 40,
+   "strict": 90.0,
+   "lenient": 97.5
+  },
+  "autre": {
+   "fields": 10,
+   "strict": 70.0,
+   "lenient": 80.0
+  },
+  "contact": {
+   "fields": 9,
+   "strict": 100.0,
+   "lenient": 100.0
+  },
+  "date": {
+   "fields": 78,
+   "strict": 56.4,
+   "lenient": 66.7
+  },
+  "document": {
+   "fields": 54,
+   "strict": 63.0,
+   "lenient": 70.4
+  },
+  "employeur": {
+   "fields": 31,
+   "strict": 38.7,
+   "lenient": 58.1
+  },
+  "identite": {
+   "fields": 92,
+   "strict": 66.3,
+   "lenient": 72.8
+  },
+  "lieu": {
+   "fields": 41,
+   "strict": 53.7,
+   "lenient": 58.5
+  },
+  "medical": {
+   "fields": 27,
+   "strict": 37.0,
+   "lenient": 40.7
+  }
+ },
+ "by_language": {
+  "ar": {
+   "fields": 137,
+   "strict": 54.0,
+   "lenient": 62.0
+  },
+  "fr": {
+   "fields": 245,
+   "strict": 65.7,
+   "lenient": 73.9
+  }
+ }
+}

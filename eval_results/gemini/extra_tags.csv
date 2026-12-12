@@ -1,0 +1,21 @@
+﻿file,line,tag,line_text
+AF1.txt,30,[user_lieu],Fait à [user_lieu] le [user_date]
+AF1.txt,30,[user_date],Fait à [user_lieu] le [user_date]
+AS-10.txt,25,[user_nature_blessures],Nature des blessures : [user_nature_blessures]
+AS-10.txt,60,[user_lieu_signature],"Fait à [user_lieu_signature], le [user_date_signature]"
+AS-10.txt,60,[user_date_signature],"Fait à [user_lieu_signature], le [user_date_signature]"
+AS-107.txt,9,[user_agence],Agence de : [user_agence]
+AS-107.txt,10,[user_centre],Centre de : [user_centre]
+AS03.txt,30,[user_date_signature],"Fait à [user_lieu], le [user_date_signature]"
+AT-MP-03.txt,29,[user_lieu_etablissement],"Fait à [user_lieu_etablissement] , le [user_date_etablissement]"
+AT-MP-03.txt,29,[user_date_etablissement],"Fait à [user_lieu_etablissement] , le [user_date_etablissement]"
+AT-MP-05.txt,49,[user_qualite_declarant],"إسم، لقب وصفة المصرح : [user_nom_complet_declarant], [user_qualite_declarant]"
+AT-MP-16.txt,28,[user_details_medicaux],المنصب المشغول مع طبيعة الأعمال التي قد تكون سببا في العرض المهني : [user_profession] بقسم التحرير ([user_details_medica
+AT-MP-16.txt,60,[user_prenom],[user_prenom] [user_nom]
+AT-MP-16.txt,60,[user_nom],[user_prenom] [user_nom]
+Attest_Salaire.txt,2,[user_lieu_agence],وكالة ولاية : [user_lieu_agence]
+Attest_Travail.txt,2,[user_lieu_agence],وكالة ولاية : [user_lieu_agence]
+Attest_Travail.txt,25,[user_prenom_pere],ابن(ة) : [user_prenom_pere] و [user_prenom_mere]
+Attest_Travail.txt,25,[user_prenom_mere],ابن(ة) : [user_prenom_pere] و [user_prenom_mere]
+atmp01.txt,66,[user_lieu_signature],"Fait à [user_lieu_signature], le [user_date_signature]"
+atmp01.txt,66,[user_date_signature],"Fait à [user_lieu_signature], le [user_date_signature]"

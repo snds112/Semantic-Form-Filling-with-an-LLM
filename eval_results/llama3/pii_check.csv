@@ -1,0 +1,324 @@
+﻿file,value,category,lang,expected,leaked
+AF1.txt,Ben Ali Ali,identite,fr,2,0
+AF1.txt,2800509007551523,document,fr,3,0
+AF1.txt,09/08/1991,date,fr,1,0
+AF1.txt,Sétif,lieu,fr,1,0
+AF1.txt,Algérie,lieu,fr,1,1
+AF1.txt,Algérienne,identite,fr,1,1
+AF1.txt,Célibataire,identite,fr,1,1
+AF1.txt,boulevard de Fernandez,adresse,fr,2,2
+AS-07.txt,Abbad Lina,identite,fr,1,0
+AS-07.txt,OB-GYN,identite,fr,1,0
+AS-07.txt,"26, Rue Ben Badis",adresse,fr,1,0
+AS-07.txt,5,medical,fr,1,0
+AS-07.txt,07/10/2023,date,fr,2,0
+AS-07.txt,Kassimi,identite,fr,1,0
+AS-07.txt,Nour Eddine,identite,fr,1,0
+AS-07.txt,1810509015890148,document,fr,1,0
+AS-07.txt,"150, Avenue de la Paix",adresse,fr,1,0
+AS-07.txt,Fonctionnaire,identite,fr,1,0
+AS-07.txt,Air Algérie,employeur,fr,2,0
+AS-07.txt,Alger,employeur,fr,1,0
+AS-07.txt,endometriosis,medical,fr,1,0
+AS-09.txt,Hamdi,identite,fr,1,0
+AS-09.txt,Yasmine,identite,fr,1,0
+AS-09.txt,1970309014040732,document,fr,1,0
+AS-09.txt,01/04/1974,date,fr,1,0
+AS-09.txt,Oran,lieu,fr,1,0
+AS-09.txt,01/04/2020,date,fr,1,0
+AS-09.txt,01/04/2021,date,fr,1,0
+AS-10.txt,2890606010830949,document,fr,1,0
+AS-10.txt,Ben Ali,identite,fr,1,0
+AS-10.txt,Amina,identite,fr,1,0
+AS-10.txt,21/02/1978,date,fr,1,0
+AS-10.txt,Béjaïa,lieu,fr,1,0
+AS-10.txt,Comptable,identite,fr,1,0
+AS-10.txt,"149, Allée du 1er Novembre",adresse,fr,1,0
+AS-10.txt,"149, Allée de Liberte",adresse,fr,1,0
+AS-10.txt,Boualam Sara,identite,fr,1,0
+AS-10.txt,26/11/1966,date,fr,1,0
+AS-10.txt,Alger,lieu,fr,1,0
+AS-10.txt,16/05/2026,date,fr,1,0
+AS-10.txt,15:45h,date,fr,1,0
+AS-10.txt,Frein,medical,fr,1,1
+AS-10.txt,hyundai,autre,fr,1,0
+AS-10.txt,562-022-35,document,fr,1,0
+AS-10.txt,Zerrouk Rédha,autre,fr,1,0
+AS-10.txt,"55, Boulevard de la République",adresse,fr,1,0
+AS-10.txt,Assurance National,autre,fr,1,1
+AS-10.txt,National,autre,fr,1,1
+AS-10.txt,15,autre,fr,1,1
+AS-10.txt,20,document,fr,1,1
+AS-107.txt,Bouzid,identite,fr,1,0
+AS-107.txt,Zakaria,identite,fr,1,0
+AS-107.txt,1851219017448063,document,fr,1,0
+AS-107.txt,10/12/1993,date,fr,1,0
+AS-107.txt,Boumerdès,lieu,fr,1,0
+AS-107.txt,"49, Chemin des Martyrs",adresse,fr,1,0
+AS-107.txt,"78, Chemin des Martyrs",adresse,fr,1,0
+AS-107.txt,Boukhalfa Ali,employeur,fr,1,0
+AS-107.txt,2950523020651393,document,fr,1,0
+AS-107.txt,"106, Chemin Larbi Ben M'hidi",adresse,fr,1,0
+AS-107.txt,Kassimi Hadjer,employeur,fr,1,0
+AS-107.txt,2730425019588283,document,fr,1,0
+AS-107.txt,"98, Boulevard de l'Indépendance",adresse,fr,1,0
+AS-107.txt,06/01/1976,date,fr,1,0
+AS-107.txt,15,document,fr,1,0
+AS-11.txt,26/08/1992,date,fr,2,0
+AS-11.txt,Zerrouk Nour,identite,fr,2,0
+AS-11.txt,15,medical,fr,1,1
+AS-11.txt,26/02/1993,date,fr,1,0
+AS-11.txt,2821216003970198,document,fr,1,0
+AS-11.txt,"8, Rue Krim Belkacem",adresse,fr,1,0
+AS-123.txt,قاسمي,identite,ar,1,0
+AS-123.txt,نور الدين,identite,ar,1,0
+AS-123.txt,16/08/1973,date,fr,1,0
+AS-123.txt,2970923003646511,document,fr,1,0
+AS-123.txt,14/09/2021,date,fr,1,0
+AS-123.txt,عنابة,lieu,ar,1,0
+AS-123.txt,2970923003645555,document,fr,1,0
+AS03.txt,Kassimi,identite,fr,2,0
+AS03.txt,Zakaria,identite,fr,2,0
+AS03.txt,2981131005434027,document,fr,1,0
+AS03.txt,02/03/1985,date,fr,1,0
+AS03.txt,Blida,lieu,fr,1,0
+AS03.txt,Hamdi Iman,employeur,fr,1,1
+AS03.txt,"59, avenue Regnier",adresse,fr,1,1
+AS03.txt,Zerrouk Amine,identite,fr,1,0
+AS03.txt,21/02/2000,date,fr,1,0
+AS03.txt,"7, avenue Luce Marchal",adresse,fr,1,0
+AS03.txt,Ben Ali Ali,identite,fr,1,0
+AS03.txt,Paracetamol,medical,fr,1,1
+AS03.txt,02/03/2020,date,fr,2,0
+AS17-1.txt,Zerrouk,identite,fr,1,0
+AS17-1.txt,Amine,identite,fr,1,0
+AS17-1.txt,زروق,identite,ar,1,0
+AS17-1.txt,أمين,identite,ar,1,0
+AS17-1.txt,21/02/1970,date,fr,1,0
+AS17-1.txt,Adrar,lieu,fr,2,0
+AS17-1.txt,أدرار,lieu,ar,2,2
+AS17-1.txt,"27, Cité du 1er Novembre",adresse,fr,1,0
+AS17-1.txt,27، حي أول نوفمبر,adresse,ar,1,0
+AS17-1.txt,12/02/2025,date,fr,4,2
+AS17-1.txt,Ben Omar,identite,fr,1,0
+AS17-1.txt,بن عمر,identite,ar,1,0
+AS17-1.txt,Sami,identite,fr,1,0
+AS17-1.txt,سامي,identite,ar,1,0
+AS17-1.txt,2760916010653895,document,fr,1,0
+AS17-1.txt,Chlef,lieu,fr,2,0
+AS17-1.txt,الشلف,lieu,ar,2,2
+AS17-1.txt,5041,document,fr,1,0
+AS_001.txt,2970923003646511,document,fr,1,0
+AS_001.txt,بلقاسم,identite,ar,1,0
+AS_001.txt,فاطمة,identite,ar,1,0
+AS_001.txt,31/01/1980,date,fr,1,0
+AS_001.txt,107، شارع العقيد اميروش,adresse,ar,1,0
+AS_001.txt,0603498065,contact,fr,1,0
+AS_001.txt,danielleteixeira@gmail.com,contact,fr,1,0
+AS_001.txt,4416005925136,document,fr,1,0
+AS_001.txt,National,autre,fr,2,0
+AS_001.txt,4416005925136925136,document,fr,1,0
+AS_001.txt,أيوب لعمور,identite,ar,1,0
+AS_001.txt,10/03/1997,date,fr,1,0
+AS_001.txt,Comptable,identite,fr,1,0
+AS_002.txt,2990623001297328,document,fr,1,0
+AS_002.txt,قاسمي,identite,ar,1,0
+AS_002.txt,هاجر,identite,ar,1,0
+AS_002.txt,05/03/1981,date,fr,1,0
+AS_002.txt,"130, Avenue Abane Ramdane",adresse,fr,1,0
+AS_002.txt,0766098217,contact,fr,1,0
+AS_002.txt,dgodard@yahoo.net,contact,fr,1,0
+AS_002.txt,90623001297328,document,fr,1,0
+AS_002.txt,National,autre,fr,2,2
+AS_002.txt,90623001297328230012,document,fr,1,0
+AS_002.txt,Farhat Mona,identite,fr,1,0
+AS_002.txt,11/09/2002,date,fr,1,0
+AS_002.txt,Etudiant,identite,fr,1,0
+AT-MP-03.txt,Amine Cherif,identite,fr,1,0
+AT-MP-03.txt,Médecin Généraliste,identite,fr,1,0
+AT-MP-03.txt,"Clinique El Azhar, 12 Rue des Frères Bouadou, Alger",adresse,fr,1,0
+AT-MP-03.txt,Sara Boualam,identite,fr,1,0
+AT-MP-03.txt,09/01/1994,date,fr,1,0
+AT-MP-03.txt,"141, Route Krim Belkacem",adresse,fr,1,0
+AT-MP-03.txt,09/01/2024,date,fr,1,0
+AT-MP-03.txt,15,date,fr,1,1
+AT-MP-03.txt,Service Comptabilité,employeur,fr,1,0
+AT-MP-03.txt,Banque Nationale d'Algérie,employeur,fr,1,0
+AT-MP-03.txt,BNA-4482-X,document,fr,1,0
+AT-MP-03.txt,Main droite (poignet et métacarpe).,medical,fr,1,0
+AT-MP-03.txt,Fracture fermée du 5ème métacarpien suite à une chute.,medical,fr,1,0
+AT-MP-03.txt,Bon. Guérison attendue sans séquelles fonctionnelles majeures après immobilisation.,medical,fr,1,0
+AT-MP-03.txt,[ 2 ] [ 1 ],medical,fr,1,1
+AT-MP-03.txt,1 2 0 5 2 0 2 4,date,fr,1,0
+AT-MP-04.txt,REF-CONS-2024-115,document,fr,1,1
+AT-MP-04.txt,د. كريم بن ساسي,identite,ar,1,0
+AT-MP-04.txt,طبيب جراح عظام,identite,ar,1,0
+AT-MP-04.txt,مستشفى بن باديس، قسنطينة,adresse,ar,1,0
+AT-MP-04.txt,نور زروق,identite,ar,1,0
+AT-MP-04.txt,29/03/1986,date,fr,1,0
+AT-MP-04.txt,2770323019512434,document,fr,1,0
+AT-MP-04.txt,16، طريق الاستقلال، قسنطينة,adresse,ar,1,0
+AT-MP-04.txt,24/03/2025,date,fr,2,0
+AT-MP-04.txt,كسر مغلق في عظم الساق اليمنى (الشظية)، مع رضوض في الكاحل الأيمن. تم تثبيت الكسر بواسطة جبيرة طبية. حالة المريضة مستقرة، وتحتاج إلى فترة راحة تامة لتجنب مضاعفات الكسر.,medical,ar,1,1
+AT-MP-04.txt,24/05/2025,date,fr,1,0
+AT-MP-04.txt,قسنطينة,lieu,ar,1,0
+AT-MP-05.txt,REF-CNAS-REL-2024-088,document,fr,1,1
+AT-MP-05.txt,فرحات,identite,ar,1,0
+AT-MP-05.txt,حمزة,identite,ar,1,0
+AT-MP-05.txt,13/05/2006,date,fr,1,0
+AT-MP-05.txt,وزارة التربية الوطنية,employeur,ar,3,0
+AT-MP-05.txt,9، طريق عبان رمضان، وهران,adresse,ar,1,0
+AT-MP-05.txt,2760209003740732,document,fr,1,0
+AT-MP-05.txt,ثانوية وهران - مؤسسة تربوية,lieu,ar,1,0
+AT-MP-05.txt,EDU-ORAN-112,document,fr,2,0
+AT-MP-05.txt,15/01/2024,date,fr,1,0
+AT-MP-05.txt,20/05/2024,date,fr,2,0
+AT-MP-05.txt,DOS-ACC-2024-99A,document,fr,1,0
+AT-MP-05.txt,حمزة فرحات,identite,ar,1,0
+AT-MP-05.txt,وهران,lieu,ar,1,0
+AT-MP-16.txt,REF-CNAS-MP-2024-102,document,fr,1,1
+AT-MP-16.txt,12/05/2024,date,fr,2,0
+AT-MP-16.txt,خالدي,identite,ar,1,0
+AT-MP-16.txt,فارس,identite,ar,1,0
+AT-MP-16.txt,1930706014987133,document,fr,1,0
+AT-MP-16.txt,جزائرية,identite,ar,1,1
+AT-MP-16.txt,الجزائر,lieu,ar,1,1
+AT-MP-16.txt,102، زقاق الحرية، وهران,adresse,ar,1,0
+AT-MP-16.txt,صحفي,identite,ar,2,0
+AT-MP-16.txt,صحفي بقسم التحرير (يتطلب الجلوس الطويل واستخدام الحاسوب بشكل مكثف),employeur,ar,1,0
+AT-MP-16.txt,14 سنة,medical,ar,1,1
+AT-MP-16.txt,01/05/2024,date,fr,2,0
+AT-MP-16.txt,10/05/2024,date,fr,1,0
+AT-MP-16.txt,التهاب الأوتار المهني في الرسغين,medical,ar,1,1
+AT-MP-16.txt,الخطوط الجوية الجزائرية,employeur,ar,1,0
+AT-MP-16.txt,EMP-AIR-001,document,fr,1,0
+AT-MP-16.txt,الجزائر العاصمة,employeur,ar,1,0
+AT-MP-16.txt,مطار وهران - المكتب الإعلامي,lieu,ar,1,0
+AT-MP-16.txt,01/01/2010,date,fr,1,0
+AT-MP-16.txt,فارس خالدي,identite,ar,1,0
+AT-MP-16.txt,وهران,lieu,ar,1,0
+AT-MP-17-2.txt,REF-CNAS-MP-2024-055,document,fr,1,1
+AT-MP-17-2.txt,1860935017908012,document,fr,1,0
+AT-MP-17-2.txt,د. أمين شريف,identite,ar,1,0
+AT-MP-17-2.txt,طبيب عام,identite,ar,1,0
+AT-MP-17-2.txt,عيادة الشفاء، الجزائر الوسطى,adresse,ar,1,0
+AT-MP-17-2.txt,بلال بن يوسف,identite,ar,1,0
+AT-MP-17-2.txt,20/10/1986,date,fr,1,0
+AT-MP-17-2.txt,جامعة بجاية,employeur,ar,1,0
+AT-MP-17-2.txt,ممرض,identite,ar,1,0
+AT-MP-17-2.txt,تقديم الرعاية الصحية للمرضى، حمل ونقل المعدات الطبية، والوقوف لفترات طويلة.,medical,ar,1,1
+AT-MP-17-2.txt,ألام حادة ومزمنة في أسفل الظهر (انزلاق غضروفي قطني)، مع تيبس وصعوبة في الحركة والانحناء.,medical,ar,1,1
+AT-MP-17-2.txt,15 يوم,medical,ar,1,0
+AT-MP-17-2.txt,10/05/2024,date,fr,1,0
+AT-MP-17-2.txt,0 %,medical,fr,1,0
+AT-MP-17-2.txt,الجزائر العاصمة,lieu,ar,1,1
+AT-MP-18.txt,REF-CNAS-REC-2024-012,document,fr,1,1
+AT-MP-18.txt,1940319015841128,document,fr,1,0
+AT-MP-18.txt,منى فرحات,identite,ar,1,0
+AT-MP-18.txt,11/09/2002,date,fr,1,0
+AT-MP-18.txt,جزائرية,identite,ar,1,1
+AT-MP-18.txt,الجزائر,lieu,ar,1,1
+AT-MP-18.txt,121، حي ديدوش مراد، عنابة,adresse,ar,1,0
+AT-MP-18.txt,مدير مشروع,identite,ar,1,0
+AT-MP-18.txt,موظفة إدارية,identite,ar,1,0
+AT-MP-18.txt,حساسية جلدية مزمنة والتهاب الجيوب الأنفية بسبب التعرض للمواد الكيميائية.,medical,ar,1,1
+AT-MP-18.txt,01/06/2024,date,fr,1,0
+AT-MP-18.txt,15/05/2024,date,fr,2,0
+AT-MP-18.txt,الربو المهني,medical,ar,1,0
+AT-MP-18.txt,10/05/2024,date,fr,1,0
+AT-MP-18.txt,المستشفى الجامعي بجاية,employeur,ar,1,0
+AT-MP-18.txt,شارع الإخوة عبد الرحمن، بجاية,adresse,ar,1,0
+AT-MP-18.txt,01/09/2020,date,fr,1,0
+AT-MP-18.txt,مديرة مشاريع صحية,employeur,ar,1,0
+AT-MP-18.txt,العمل المكتبي المكثف، استخدام الحواسيب، والتعرض المستمر لمواد التعقيم والمطهرات الكيميائية.,medical,ar,1,1
+AT-MP-18.txt,عنابة,lieu,ar,1,0
+AT-MP-18.txt,20/05/2024,date,fr,1,0
+Attest_Salaire.txt,Banque Nationale d'Algérie,employeur,fr,1,0
+Attest_Salaire.txt,16-123456-78,document,fr,2,2
+Attest_Salaire.txt,Sara Boualam,identite,fr,1,0
+Attest_Salaire.txt,2860601012506133,document,fr,2,0
+Attest_Salaire.txt,12/10/1981,date,fr,2,0
+Attest_Salaire.txt,عنابة,lieu,ar,2,0
+Attest_Salaire.txt,Annaba,lieu,fr,1,0
+Attest_Salaire.txt,01/01/2010,date,fr,2,0
+Attest_Salaire.txt,30/06/2024,date,fr,2,0
+Attest_Salaire.txt,Cadre Supérieur,employeur,fr,1,0
+Attest_Salaire.txt,إطار سامي,employeur,ar,1,0
+Attest_Salaire.txt,البنك الوطني الجزائري,employeur,ar,1,0
+Attest_Salaire.txt,سارة بوعلام,identite,ar,1,0
+Attest_Travail.txt,المستشفى الجامعي بجاية,employeur,ar,1,0
+Attest_Travail.txt,CHU de Béjaïa,employeur,fr,3,0
+Attest_Travail.txt,شارع الإخوة عبد الرحمن، بجاية,adresse,ar,1,0
+Attest_Travail.txt,23/12/1972,date,fr,2,0
+Attest_Travail.txt,Sétif,lieu,fr,2,0
+Attest_Travail.txt,سطيف,lieu,ar,2,0
+Attest_Travail.txt,01/09/2000,date,fr,2,0
+Attest_Travail.txt,30/06/2024,date,fr,2,0
+Attest_Travail.txt,2880725010188861,document,fr,3,0
+Attest_Travail.txt,سلمى بن يوسف,identite,ar,1,0
+Attest_Travail.txt,كمال و فاطمة,identite,ar,1,0
+Attest_Travail.txt,أستاذة,identite,ar,1,0
+Attest_Travail.txt,15، حي السلام، بجاية,adresse,ar,1,0
+CHIFA-004.txt,قاسمي,identite,ar,1,0
+CHIFA-004.txt,هاجر,identite,ar,1,0
+CHIFA-004.txt,05/03/1981,date,fr,2,0
+CHIFA-004.txt,سطيف,lieu,ar,1,0
+CHIFA-004.txt,2990623001297328,document,fr,2,0
+CHIFA-004.txt,130، شارع عبان رمضان، وهران,adresse,ar,1,0
+CHIFA-004.txt,بلقاسم,identite,ar,2,0
+CHIFA-004.txt,كريم,identite,ar,2,0
+CHIFA-004.txt,شارع ديدوش مراد، وهران,adresse,ar,2,0
+CHIFA-004.txt,19-12345,document,fr,2,0
+CHIFA-004.txt,0550112233,contact,fr,2,0
+CHIFA-004.txt,dr.belkacem@example.com,contact,fr,2,0
+CHIFA-004.txt,وهران,lieu,ar,1,0
+CHIFA-004.txt,15/05/2024,date,fr,2,0
+CHIFA-004.txt,Kassimi,identite,fr,2,0
+CHIFA-004.txt,Hadjer,identite,fr,2,0
+CHIFA-004.txt,Sétif,lieu,fr,1,0
+CHIFA-004.txt,"130, Avenue Abane Ramdane, Oran",adresse,fr,1,0
+CHIFA-004.txt,Belkacem,identite,fr,2,0
+CHIFA-004.txt,Karim,identite,fr,2,0
+CHIFA-004.txt,"Avenue Didouche Mourad, Oran",adresse,fr,2,0
+CHIFA-004.txt,Oran,lieu,fr,1,0
+CHIFA-005.txt,Kassimi,identite,fr,1,0
+CHIFA-005.txt,Hadjer,identite,fr,1,0
+CHIFA-005.txt,2990623001297328,document,fr,1,0
+CHIFA-005.txt,75A123456789,document,fr,1,0
+atmp01.txt,1654687,document,fr,1,0
+atmp01.txt,بلال بن يوسف,employeur,ar,1,0
+atmp01.txt,Education,employeur,fr,1,1
+atmp01.txt,74، طريق الاستقلال,adresse,ar,1,0
+atmp01.txt,0666084565,contact,fr,1,0
+atmp01.txt,102، زقاق الحرية,lieu,ar,1,0
+atmp01.txt,Alger Centre,employeur,fr,1,1
+atmp01.txt,Tissemsilt,employeur,fr,1,1
+atmp01.txt,نور زروق,identite,ar,1,0
+atmp01.txt,Algérienne,identite,fr,1,1
+atmp01.txt,Algérie,lieu,fr,1,1
+atmp01.txt,29/03/1986,date,fr,1,0
+atmp01.txt,16، طريق الاستقلال,adresse,ar,1,0
+atmp01.txt,Enseignante,identite,fr,1,1
+atmp01.txt,29/03/2010,date,fr,1,0
+atmp01.txt,F,identite,fr,1,1
+atmp01.txt,29/03/2011,date,fr,2,0
+atmp01.txt,08h15 a 10h15,date,fr,1,0
+atmp01.txt,salle 15,lieu,fr,1,0
+atmp01.txt,Entorse sévère.,medical,fr,1,1
+atmp01.txt,Cheville droite.,medical,fr,1,1
+atmp01.txt,Palette en bois au sol.,medical,fr,1,1
+atmp01.txt,La victime reculait pour guider un chariot élévateur lorsqu'elle a trébuché sur une palette laissée au sol. Elle est tombée et s'est tordu la cheville droite.,medical,fr,1,1
+atmp01.txt,Urgences de la Clinique du Parc.,lieu,fr,1,1
+atmp01.txt,Karim Bensalem,identite,fr,1,0
+atmp01.txt,"12 Rue Didouche Mourad, Alger Centre",adresse,fr,1,0
+atmp01.txt,Amine Cherif,identite,fr,1,0
+atmp01.txt,"45 Boulevard Mohamed V, Alger",adresse,fr,1,0
+atmp01.txt,Commissariat de Police d'Alger Centre,lieu,fr,1,1
+atmp01.txt,452/2024,document,fr,1,1
+atmp01.txt,Yacine Belkacem,identite,fr,1,0
+atmp01.txt,"8 Rue des Frères Bouadou, Bir Mourad Raïs",adresse,fr,1,0
+atmp01.txt,SAA (Société Algérienne d'Assurance),autre,fr,1,1
+atmp01.txt,Non.,medical,fr,1,1
+atmp01.txt,"Oui, prise en charge aux urgences pendant 4 heures.",medical,fr,1,1
+atmp01.txt,15 jours.,medical,fr,1,1
+atmp01.txt,"Oui, une radiographie de la cheville droite (sans fracture).",medical,fr,1,1

@@ -1,0 +1,353 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.25cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{pgfplots}
+% --- Required for Arabic and Multilingual Support ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\usepackage{bidi} 
+
+% Set main language to English (or French)
+\setmainlanguage{english}
+% Set Arabic as the other language
+\setotherlanguage{arabic}
+
+% Define the Arabic font. 
+% 'Amiri' is a great free Arabic font (available in Overleaf). 
+% If compiling locally on Windows/Mac, you can try 'Arial' or 'Traditional Arabic'.
+\newfontfamily\arabicfont[Script=Arabic]{FreeSerif}
+
+% --- Required for proper citation formatting ---
+\usepackage[numbers,sort&compress]{natbib} % Formats citations as [1], [2], etc., and compresses ranges [1-3]
+\usepackage{hyperref} % Makes your citations clickable (optional but recommended)
+
+% --- Basic formatting (usually included by default) ---
+
+\usepackage{lmodern}        % Better default font
+
+\usetikzlibrary{positioning}
+\pgfplotsset{compat=1.18}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.18}
+\title{\textbf{TagFill: Semantic Anonymization of\\Bilingual Algerian Administrative Forms}}
+\author{Project Report\\[0.4em]\small Ferhat Abbas University -- Sétif 1 \\[0.4em]\small Faculty of Sciences / Computer Science Department\\[0.4em]\small Manamani Soundous \\[0.4em]\small Abbad Lamisse \\
+ }
+\date{Academic Year 2026--2027}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Administrative forms frequently contain identifying information, including names, addresses, dates, identification numbers, employer details, and free-text medical information. TagFill investigates whether a large language model (LLM) can replace such values with consistent semantic placeholders while preserving the original form structure. The project processes Arabic- and French-language Algerian administrative forms, creates filled test documents using synthetic bilingual profiles, and compares Gemini with Llama 3 on the anonymization task. Across 22 forms and 382 reference-tagged field instances, Gemini achieved 61.5\% strict tag accuracy and 94.2\% measured personal-information removal. Llama 3 achieved 34.0\% strict tag accuracy and 83.8\% removal. Gemini performed better on all reported headline metrics, but neither system was sufficiently reliable to justify unsupervised use on sensitive documents. Medical information, role attribution, tag consistency, and output preservation remain important challenges. Human ratings and timing measurements have not yet been collected.
+\end{abstract}
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction}
+Administrative documents are designed to collect structured information about individuals and their circumstances. Typical fields include identity, date and place of birth, addresses, telephone numbers, social-security or registration identifiers, employment details, and sometimes medical descriptions. Sending real completed forms to a cloud-based language model can expose sensitive personal information to an external service.
+
+The TagFill project explores a semantic-placeholder approach. Instead of asking a model to process a document containing real personal data, a form can be represented with placeholders such as \texttt{[user\_nom]}, \texttt{[user\_adresse]}, or \texttt{[user\_date\_naissance]}. A user can subsequently insert their own values locally. The intended benefits are privacy, readability, and the ability to reuse a form template without repeatedly exposing personal values.
+
+The project specification identifies three central challenges: (1) extraction of personal values from the form, (2) assignment of meaningful semantic tags, and (3) consistency of tags across forms. The implementation documented here extends the basic project workflow with OCR and synthetic data so that anonymization can be tested on realistic, filled examples without relying on real individuals' data.
+
+\subsection{Project objectives}
+The project had the following objectives:
+\begin{itemize}[leftmargin=1.5em]
+\item Collect a set of publicly available Algerian administrative forms in PDF or image format.
+\item Extract their text while supporting French, Arabic, and mixed-language documents.
+\item Create realistic synthetic bilingual profiles and use them to populate form templates.
+\item Ask two LLMs to replace personal values with semantic tags while preserving the form text and layout as far as possible.
+\item Evaluate tag correctness, detection, personal-information removal, consistency, text fidelity, and tag formatting.
+\item Compare Gemini and Llama 3 and identify failure patterns that should guide further development.
+\item Create a web app that runs automatic tagging, tag detection and data filling with a local Llama3 instance.
+\end{itemize}
+
+
+\newpage
+\section{State of the Art}
+
+
+The development of privacy-preserving systems like TagFill relies on the intersection of three core technological domains: the identification of Personally Identifiable Information (PII), Named Entity Recognition (NER), and automated tag generation. 
+
+\subsection{Personally Identifiable Information (PII)}
+PII refers to any data that could potentially identify a specific individual, ranging from direct identifiers (names, social security numbers) to indirect identifiers (IP addresses, dates of birth). The primary challenge in modern data pipelines is the detection of PII in unstructured, free-form text. Early PII detection systems relied heavily on hand-crafted regular expressions and rule-based dictionaries \cite{mamede2016automated}. However, these methods fail to capture contextual nuances. Recent literature has shifted towards machine learning-based approaches, utilizing contextual embeddings to identify PII based on surrounding text \cite{hassan2019anonymization}. State-of-the-art solutions focus on minimizing both false negatives (failing to catch sensitive data) and false positives, as the latter can severely degrade downstream data quality \cite{pilan2022text}.
+
+\subsection{Named Entity Recognition (NER)}
+NER is the foundational technology used to locate and classify named entities in text, serving as the primary mechanism for locating PII. Historically, NER relied on statistical models like Conditional Random Fields (CRFs) \cite{lafferty2001conditional}. The field was subsequently revolutionized by deep learning, with Bidirectional LSTM-CRF architectures establishing new benchmarks \cite{lample2016neural}. Currently, the state of the art is dominated by Transformer-based architectures, such as BERT and RoBERTa, which excel at understanding deep bidirectional context and disambiguating entities (e.g., distinguishing a person's name from a city with the same name) \cite{devlin2018bert}. Recent advancements focus on domain-specific NER and zero-shot entity recognition, ensuring models can adapt to new document structures \cite{liu2021ner}.
+
+\subsection{Tag Generation}
+Once NER has successfully identified the boundaries of PII, the next step is tag generation and anonymization. Traditional privacy methods utilized simple masking or redaction, which often destroyed the grammatical structure of the text, making it useless for downstream NLP tasks \cite{sanchez2016c}. Modern tag generation involves replacing detected sensitive entities with semantic, structured tags (e.g., replacing "John Smith" with \texttt{[PERSON\_NAME]}). Research by Lison et al. \cite{lison2021anonymization} highlights the importance of context-aware anonymization, where the generated tags preserve the semantic utility of the document. Furthermore, recent studies explore conditional tag generation and synthetic data generation, allowing for granular control over what information is retained and what is abstracted away, ensuring that the anonymized text remains useful for tasks like text classification and sentiment analysis \cite{feyisetan2020privacy}.
+
+\newpage
+\section{Dataset}
+
+To evaluate the TagFill framework and its ability to identify and structure sensitive information, we constructed a domain-specific dataset of administrative forms. 
+
+\subsection{Data Collection}
+A total of 23 official administrative forms were downloaded in PDF format from the public document repositories of two major Algerian social security institutions: the \textit{Caisse Nationale des Assurances Sociales des Travailleurs Salariés} (CNAS) \footnote{\url{https://cnas.dz/fr/telechargement/}} and the \textit{Caisse Nationale des Retraites} (CNR) \footnote{\url{https://dz.cnr.dz/fr/telechargement-fr/}}. These forms cover a wide range of social security and retirement procedures, including direct pension applications (\texttt{Formulaire\_DROIT\_DIRECT.pdf}), survivor's pensions (\texttt{Formulaire\_DROIT\_REVERSION.pdf}), employment certificates (\texttt{Attest\_Travail.pdf}), salary certificates (\texttt{Attest\_Salaire.pdf}), and family allowance requests (\texttt{AF1.pdf}).
+
+\subsection{Document Formats and Processing}
+The collected PDFs exhibited heterogeneous internal structures, requiring two distinct processing pathways:
+\begin{itemize}
+    \item \textbf{Text-Based PDFs:} A subset of the forms contained embedded machine-readable text layers. These documents could be directly parsed and converted into raw text sequences for automated tagging.
+    \item \textbf{Image-Based PDFs:} Several forms were scanned or exported as static images (e.g., rasterized versions). For these documents, an Optical Character Recognition (OCR) pipeline was applied prior to any text processing.
+\end{itemize}
+
+\subsection{Excluded Documents}
+During the data audit, a subset of downloaded PDFs was deliberately excluded from the final benchmark. As illustrated in the project's repository structure, the excluded files (e.g., \texttt{AS105FR.pdf}, \texttt{FRDR.pdf}, \texttt{AS-08.pdf}) predominantly consisted of rigid, complex table layouts where the spatial arrangement itself carried crucial semantic meaning. Extracting these documents into a linear text format for NER resulted in severe structural degradation, making the resulting text unsuitable for evaluating tag-filling and privacy masking tasks. Consequently, these documents were omitted to maintain the quality of the evaluation benchmark.
+
+\subsection{Field Types and Examples}
+The retained forms contain a diverse set of field types, encompassing both highly structured identifiers and unstructured free-text entries. The primary field categories targeted for extraction and tagging include:
+\begin{itemize}
+    \item \textbf{Personal Identifiers:} Names, first names, maiden names, dates and places of birth, and national identification numbers.
+    \item \textbf{Contact Information:} Full residential addresses, postal codes, and telephone numbers.
+    \item \textbf{Professional and Financial Data:} Employer names, social security registration numbers (N° S.S.), salary amounts, and employment dates.
+    
+\end{itemize}
+
+A representative example is the \texttt{Attestation de Travail} form, which requires the employer to fill in the employee's name, social security number, period of employment, and salary details. Another example is the \texttt{Formulaire\_DROIT\_DIRECT} form, which contains sensitive applicant information such as birth date, family situation, and banking details for pension disbursement. These forms serve as an ideal testbed for TagFill, as they require the system to differentiate between rigidly formatted identifiers and varied unstructured text entries.
+
+
+\section{Methodology}
+
+
+The TagFill framework relies on a robust pipeline encompassing automated document extraction, synthetic bilingual data injection, and LLM-based tag generation. This section details the technical implementation of each stage.
+
+\subsection{Document Extraction Pipeline}
+The extraction phase handles the heterogeneous nature of the downloaded administrative PDFs using a custom Python pipeline. The system automatically classifies and processes inputs through the following logic:
+
+\begin{itemize}
+    \item \textbf{Text-Based PDFs:} Files containing embedded text layers are processed using the \texttt{pdfplumber} library. The pipeline extracts text page-by-page, deduplicates overlapping characters, and preserves page boundaries to maintain structural context.
+    \item \textbf{Image-Based PDFs and Raw Images:} For scanned documents or raw images (PNG, JPG, TIFF), the system rasterizes PDFs at 300 DPI using \texttt{pdf2image} and applies Optical Character Recognition (OCR).
+\end{itemize}
+
+\subsubsection{Dual-Reader OCR Workaround}
+A significant technical challenge arose from the linguistic composition of the Algerian forms, which frequently mix French and Arabic. The \texttt{easyOCR} library does not natively support a unified French-Arabic reader. To resolve this, we implemented a dual-reader approach:
+\begin{enumerate}
+    \item \textbf{Reader A (Arabic + English):} Configured to extract Arabic script and standard Latin numerals.
+    \item \textbf{Reader B (French + English):} Configured to extract Latin/French script.
+\end{enumerate}
+Both readers process every image. To merge the outputs, the pipeline calculates the Intersection-over-Union (IoU) of the bounding boxes for every detected text block. If blocks from the two readers overlap (IoU \(> 0.5\)), the block with the higher confidence score is retained. Non-overlapping blocks from either reader are preserved. Finally, all blocks are sorted top-to-bottom and left-to-right to reconstruct the reading order. A minimum confidence threshold of \(0.3\) is applied to filter out noise.
+
+\subsubsection{Manual LLM Fallback}
+For specific documents where the dual-reader OCR output resulted in incoherent text due to severe layout overlap or complex bilingual tables, a manual fallback was utilized. Screenshots of these documents were processed using the multimodal DeepSeek LLM to extract the text and structure seamlessly, which was then integrated into the pipeline.
+
+\subsection{Synthetic Data Generation and Injection}
+To evaluate the system's ability to detect and tag sensitive data, the extracted forms required population with realistic, yet entirely fictitious, data. We developed a Python script utilizing the \texttt{Faker} library, customized with curated Algerian reference data (e.g., valid Wilaya codes, localized street names).
+
+\subsubsection{Bilingual Profile Generation}
+The generator produces a JSON profile for each user containing parallel French and Arabic values for every field:
+\begin{itemize}
+    \item \textbf{Names and Addresses:} Generated in both Latin and Arabic scripts (e.g., \textit{Karim Ben Ali} vs. \textarabic{كريم بن علي}).
+    \item \textbf{Administrative Identifiers:} Generated using Algerian-specific regex patterns, including 18-digit National Identification Numbers (NIN), phone numbers (05/06/07 prefixes), and vehicle registration formats.
+    \item \textbf{Numerals:} The script includes a translation function to convert standard Western digits (\(0-9\)) into Eastern Arabic numerals for dates and specific fields in Arabic forms.
+\end{itemize}
+
+\subsubsection{Intentional Data "Messiness"}
+To maximize the robustness of the LLM evaluation, the form-filling process intentionally introduced cross-script noise, simulating real-world data entry errors:
+\begin{itemize}
+    \item Names were injected in French (Latin script) into Arabic fields, and vice versa.
+    \item Arabic documents were deliberately populated with Latin alphanumeric characters in serial numbers and ID fields.
+\end{itemize}
+This controlled chaos ensures that the LLM cannot rely on simple monolingual heuristics and must actively reason across scripts to identify the PII.
+
+\subsection{LLM Configuration and Prompt Engineering}
+The core of the TagFill system passes the populated text to a Large Language Model to identify and replace PII. To evaluate the generalizability of the approach, we compared two distinct models: \textbf{Gemini 3.5 Flash Lite} (accessed via cloud API) and \textbf{Llama 3} (executed locally via Ollama). 
+
+\subsubsection*{Prompt Design}
+The prompt utilizes a zero-shot instruction framework with a detailed system role. The model is instructed to act as an anonymizer for administrative forms written in Arabic, French, or both. The key constraints provided in the prompt include:
+\begin{enumerate}
+    \item \textbf{Tag Format:} Replace personal values with tags formatted as \texttt{[user\_<field>]}, where the field is a short French snake-case name (e.g., \texttt{[user\_nom]}, \texttt{[user\_date\_naissance]}, \texttt{[user\_telephone]}).
+    \item \textbf{Linguistic Consistency:} The same logical field must receive the exact same tag regardless of whether it appears in Arabic script or Latin script within the document.
+    \item \textbf{Role Handling:} For third-party entities, the role must be appended to the tag (e.g., \texttt{[user\_nom\_medecin]}, \texttt{[user\_adresse\_employeur]}).
+    \item \textbf{Preservation:} The model must preserve all original labels, form codes, and line breaks, outputting \textit{only} the tagged text without additional commentary or translation.
+    \item \textbf{Exclusions:} Yes/no answers, ticked boxes, and printed template text must not be tagged.
+\end{enumerate}
+
+\subsubsection*{Model Parameters}
+To ensure deterministic and reproducible tagging, the inference configuration was strictly controlled:
+\begin{itemize}
+    \item \textbf{Temperature:} Set to \texttt{0.0} for both models to minimize hallucinations and force the models to consistently select the highest-probability tokens for entity extraction.
+    \item \textbf{Reasoning Effort:} For Gemini 3.5 Flash Lite, the \texttt{reasoning\_effort} parameter was set to \texttt{"low"} to optimize response latency and token usage for this extraction task.
+    \item \textbf{Retry Logic:} The pipeline implements exponential backoff (up to 8 retries) to handle API rate limits (HTTP 429) and busy model errors (HTTP 503) without crashing the batch processing.
+\end{itemize}
+
+
+\section{Evaluation methodology}
+
+\subsection{Tag accuracy}
+Each reference-tagged field is aligned with the corresponding model output. Strict accuracy counts only an exact tag match:
+\[
+A_{\mathrm{strict}} = \frac{\text{exact reference--prediction matches}}{\text{reference field instances}}\times 100.
+\]
+Lenient accuracy also accepts tags whose token overlap with the reference tag meets the configured Jaccard threshold (0.6 by default). Detection rate measures the proportion of reference fields for which a model tag was produced, regardless of whether it is semantically correct. Precision and F1 are also calculated by the script.
+
+\subsection{Personal-information removal}
+The PII-removal calculation compares occurrences of each ground-truth synthetic value in the reference and model output. A value is counted as leaked when it remains in the model output beyond the occurrences already present in the tagged reference. The aggregate removal rate is:
+\[
+R_{\mathrm{PII}} = \frac{\text{expected occurrences}-\text{leaked occurrences}}{\text{expected occurrences}}\times 100.
+\]
+This is a project-specific string-based check against known synthetic values, not a comprehensive external PII detector. It can miss paraphrased, reformatted, or OCR-altered personal data and should not be interpreted as a formal privacy guarantee.
+
+\subsection{Consistency, fidelity, and formatting}
+Cross-form consistency checks whether repeated reference fields tend to receive the same model tag across forms. Within-form consistency checks repeated occurrences of the same reference tag within an individual form. Text fidelity measures how many non-tagged template lines remain unchanged. The script also counts words that are not present in the reference text or known synthetic values as invented words. Tag-format validity checks whether generated tags follow the expected \texttt{[user\_snake\_case]} pattern.
+
+Role mix-ups are counted when the role-related tokens in a predicted tag differ from those in the reference tag. This captures errors such as confusing a witness with a victim, or an employer with a doctor.
+
+
+\section{Results}
+\subsection{Headline comparison}
+Table~\ref{tab:headline} summarizes the principal results. Both models were evaluated on 22 forms and 382 reference-tagged field instances.
+
+\begin{table}[H]
+\centering
+\caption{Overall model comparison. Percentages are reported by the evaluation artifacts.}
+\label{tab:headline}
+\begin{tabular}{lrr}
+\toprule
+\textbf{Metric} & \textbf{Gemini} & \textbf{Llama 3}\\
+\midrule
+Strict tag accuracy & 61.5\% & 34.0\%\\
+Lenient tag accuracy & 69.6\% & 40.8\%\\
+Detection rate & 92.4\% & 73.0\%\\
+PII removal & 94.2\% & 83.8\%\\
+Forms with zero detected leaks & 12/22 & 8/22\\
+Cross-form consistency & 84.4\% & 76.8\%\\
+Within-form consistency & 88.4\% & 86.4\%\\
+Template lines unchanged & 97.3\% & 92.4\%\\
+Invented words & 0 & 17\\
+Tag-format validity & 100.0\% & 94.9\%\\
+Role mix-ups & 20 (5.7\%) & 52 (18.6\%)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Gemini exceeds Llama 3 by 27.5 percentage points in strict tag accuracy, 28.8 points in lenient accuracy, 19.4 points in detection, and 10.4 points in PII removal. Gemini also produced fewer role mix-ups, no malformed tags, and no invented words in the reported fidelity check. These results indicate a consistent advantage for Gemini in this experiment.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar,bar width=13pt,width=0.88\linewidth,height=8cm,ymin=0,ymax=100,
+ylabel={Percentage},symbolic x coords={Strict accuracy,Lenient accuracy,Detection,PII removal},
+xtick=data,x tick label style={rotate=20,anchor=east,font=\small},
+legend style={at={(0.5,1.02)},anchor=south,legend columns=2},nodes near coords,
+every node near coord/.append style={font=\scriptsize}]
+\addplot coordinates {(Strict accuracy,61.5) (Lenient accuracy,69.6) (Detection,92.4) (PII removal,94.2)};
+\addplot coordinates {(Strict accuracy,34.0) (Lenient accuracy,40.8) (Detection,73.0) (PII removal,83.8)};
+\legend{Gemini,Llama 3}
+\end{axis}
+\end{tikzpicture}
+\caption{Headline model metrics.}
+\end{figure}
+
+\subsection{Personal-information removal by category}
+\begin{table}[H]
+\centering
+\caption{PII removal by category.}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Category} & \textbf{Values} & \textbf{Gemini} & \textbf{Llama 3}\\
+\midrule
+Address & 40 & 100.0\% & 92.5\%\\
+Other & 10 & 100.0\% & 40.0\%\\
+Contact & 9 & 100.0\% & 100.0\%\\
+Date & 78 & 97.4\% & 96.2\%\\
+Document / identifier & 54 & 90.7\% & 83.3\%\\
+Employer & 29 & 96.6\% & 86.2\%\\
+Identity & 94 & 94.7\% & 92.6\%\\
+Place & 41 & 92.7\% & 73.2\%\\
+Medical & 27 & 77.8\% & 29.6\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Medical information is the weakest category for both systems. Gemini removed 77.8\% of the 27 medical values, while Llama 3 removed 29.6\%. This is a serious limitation because medical descriptions may contain highly sensitive information in narrative form rather than in a clearly labelled field. Llama 3 also struggled with the ``other'' category (40.0\% removal), while Gemini removed all values in that small category. The small denominators for contact and other categories should be kept in mind.
+
+\subsection{Language-related results}
+The evaluation artifacts report language-specific tag accuracy and PII removal. Gemini's reported strict tag accuracy is 54.0\% for Arabic and 65.7\% for French; its lenient rates are 62.0\% and 73.9\%, respectively. Its PII removal rates are 95.0\% for Arabic and 94.0\% for French.
+
+For Llama 3, the reported strict tag accuracy is 30.7\% for Arabic and 35.9\% for French; lenient rates are 37.2\% and 42.9\%. PII removal is reported as 84.2\% for Arabic and 83.6\% for French. These results suggest that French fields were somewhat easier for both models to tag accurately, while PII removal was similar across the two language groupings.
+
+
+
+\subsection{Tagging accuracy by category}
+The category-level strict accuracy results further explain the headline scores. For Gemini, strict accuracy is strongest for contact (100.0\%), address (90.0\%), and identity (66.3\%). Weaker categories include medical (37.0\%), employer (38.7\%), and place (53.7\%). For Llama 3, strict accuracy is strongest for contact (55.6\%) and address (42.5\%), and weakest for medical (7.4\%) and employer (12.9\%). The medical category is therefore challenging not only for removal, but also for assigning the correct semantic tag.
+
+\subsection{Per-form variation}
+The results vary considerably between documents. Gemini's weakest forms by strict accuracy include \texttt{AT-MP-18.txt} (31.8\%), \texttt{AT-MP-16.txt} (33.3\%), and \texttt{AS03.txt} (43.8\%). Llama 3's weakest forms include \texttt{AT-MP-17-2.txt} (6.7\%), \texttt{Attest\_Salaire.txt} (15.8\%), and \texttt{AF1.txt} (25.0\%). These examples suggest that performance depends on document structure and field complexity, not only on the model.
+
+\section{Error analysis}
+\subsection{Semantic naming drift}
+A tag can be plausible but not match the reference vocabulary. For example, the reference \texttt{[user\_date\_debut\_emploi]} was sometimes represented with alternatives such as \texttt{[user\_date\_entree]} or \texttt{[user\_date\_debut\_travail]}. Likewise, a place-of-signature field may be tagged as \texttt{[user\_ville]} rather than \texttt{[user\_lieu\_signature]}. Such cases may preserve the broad meaning but reduce strict accuracy and interoperability.
+
+The drift data also shows more serious substitutions. An employer name can be mapped to an employer identifier, or an employer address can be mapped to a date-related tag. These errors indicate that the model sometimes uses local context insufficiently or relies on broad associations instead of the precise field role.
+
+\subsection{Role attribution}
+Role confusion is a significant issue. Forms may mention several people: the applicant, a victim, a witness, a doctor, an employer, a declarant, or a vehicle owner. A model can detect that a name is personal information but attach the wrong role to it. Llama 3 recorded 52 role mix-ups (18.6\% of its detected tagged fields), compared with 20 (5.7\%) for Gemini. This difference matters when tags are later filled automatically: a correct value could be inserted into the wrong person's field.
+
+\subsection{Missed fields and free text}
+Missing tags reduce detection rate. The evaluator records 103 missing reference fields for Llama 3, compared with 29 for Gemini. The project prompt explicitly includes free-text medical details, but the category results show that both systems can miss or inadequately classify narrative content. The model must recognize personal or sensitive values even when they appear inside sentences rather than isolated form fields.
+
+\subsection{Output preservation and malformed tags}
+Gemini preserved 97.3\% of template lines and generated zero invented words under the evaluator's definition. Llama 3 preserved 92.4\% of template lines and generated 17 invented words (4.4 per 1,000 words). Llama 3's tag-format validity was 94.9\%, with 16 malformed tags; Gemini's was 100\%, with none. Examples include capitalization inconsistencies, spaces inside tags, and tags that do not follow the expected \texttt{user\_snake\_case} form.
+
+\section{Discussion}
+\subsection{What the comparison shows}
+Within this experiment, Gemini is the stronger model across every reported headline metric. Its advantage is especially large in semantic tag accuracy and detection, while the PII-removal gap is smaller but still meaningful. The results support the view that better semantic understanding can improve the practical quality of anonymization, but they also show that the model with the best aggregate score is not automatically safe for deployment.
+
+\subsection{Privacy implications}
+A PII-removal score of 94.2\% still means that some known personal values remain in the output. Gemini leaked 22 value occurrences and Llama 3 leaked 62. Therefore it is imperative to treat model output as untrusted until it passes a deterministic privacy check and, for high-risk use, human review. Medical values are particularly concerning. The current string-based evaluator is useful because the test data is synthetic and known, but it is not a complete privacy audit: it does not establish that every possible identifier, inferred identity, or reformatted value has been removed.
+
+The project uses synthetic profiles, which reduces the risk of exposing actual citizens' data during model testing. This does not prove that a future deployment is private. A production architecture should avoid sending real completed forms to a cloud model, or should use a locally hosted model and additional controls where appropriate.
+
+\subsection{Usability and consistency}
+Semantic placeholders are useful only if they are stable and understandable. A vocabulary policy or canonical tag dictionary could reduce naming drift. The prompt could be supplemented with a schema of permitted fields, role labels, and examples. A post-processing validator could normalize case and spelling, reject malformed tags, and flag tags that are not in the approved vocabulary. Such normalization must not silently merge fields with different meanings.
+
+\subsection{Validity and limitations}
+The results should be interpreted with the following limitations:
+\begin{itemize}[leftmargin=1.5em]
+\item \textbf{Dataset size:} 22 forms and 382 field instances provide a useful prototype evaluation, but not broad coverage of all Algerian administrative documents.
+\item \textbf{Synthetic profiles:} synthetic values allow controlled testing, but may not represent all real-world spellings, document layouts, or personal-data patterns.
+\item \textbf{OCR dependence:} OCR errors can affect both model input and reference alignment. OCR accuracy was not separately quantified in the supplied results.
+\item \textbf{Evaluation scope:} PII removal is checked against known values using string matching; it is not a general-purpose PII detector.
+\item \textbf{Model configuration:} the prompt and temperature are shared, but Gemini and Ollama use different serving stacks; Gemini also has an additional reasoning-effort setting. Exact Llama 3 weights/digest and runtime hardware are not recorded.
+\item \textbf{Human evaluation:} the rating sheets have no yet been completed. No usability score can be reported.
+\item \textbf{Speed:} no timing data is present, so no latency or efficiency comparison is possible.
+\item \textbf{Statistical interpretation:} confidence intervals are reported by the evaluator, but the dataset remains relatively small and the forms are not necessarily independent samples.
+\end{itemize}
+
+
+
+\section{Conclusion}
+TagFill has progressed from form collection and text extraction to a working experimental pipeline that generates synthetic bilingual profiles, fills administrative form templates, anonymizes the resulting text with two LLMs, and evaluates their outputs against reference tags and known synthetic values. The current evaluation covers 22 forms and 382 tagged field instances.
+
+Gemini outperformed Llama 3 in strict tag accuracy (61.5\% versus 34.0\%), detection (92.4\% versus 73.0\%), and personal-information removal (94.2\% versus 83.8\%). It also showed stronger consistency, better template preservation, and more reliable tag formatting. Nevertheless, both models failed on some fields, especially medical information and complex role relationships. The observed leakage means that neither model should be trusted to anonymize sensitive administrative documents without additional validation.
+
+The project therefore demonstrates the feasibility of LLM-assisted semantic tagging, while also identifying concrete requirements for a safer system: a controlled tag vocabulary, deterministic validation, stronger treatment of free text, human review, and a genuinely local filling stage. Human ratings, runtime measurements, and a production-oriented privacy audit remain outstanding.
+
+
+
+\newpage
+
+
+\bibliographystyle{plainnat} 
+\bibliography{citations}
+
+
+\end{document}

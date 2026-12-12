@@ -1,0 +1,198 @@
+{
+ "name": "llama3",
+ "forms_evaluated": 22,
+ "forms_missing": [],
+ "tagged_fields": 382,
+ "tag_accuracy": {
+  "strict": 34.0,
+  "lenient": 40.8,
+  "detected": 73.0,
+  "strict_ci95": [
+   29.0,
+   39.9
+  ],
+  "detected_ci95": [
+   65.7,
+   81.4
+  ],
+  "strict_macro": 38.6,
+  "precision_strict": 42.8,
+  "precision_detected": 91.8,
+  "f1_strict": 37.9,
+  "extra_tags": 25,
+  "model_tags_total": 304
+ },
+ "outcomes": {
+  "exact": 130,
+  "right_field_other_name": 26,
+  "different_tag": 123,
+  "missing": 103,
+  "role_mixups": 52,
+  "role_mixups_pct_of_tagged": 18.6
+ },
+ "pii_removal": {
+  "removed": 83.8,
+  "values_total": 382,
+  "values_leaked": 62,
+  "removed_ci95": [
+   75.6,
+   91.2
+  ],
+  "removed_macro": 86.4,
+  "forms_fully_clean": "8/22",
+  "by_category": {
+   "adresse": {
+    "values": 40,
+    "leaked": 3,
+    "removed": 92.5
+   },
+   "autre": {
+    "values": 10,
+    "leaked": 6,
+    "removed": 40.0
+   },
+   "contact": {
+    "values": 9,
+    "leaked": 0,
+    "removed": 100.0
+   },
+   "date": {
+    "values": 78,
+    "leaked": 3,
+    "removed": 96.2
+   },
+   "document": {
+    "values": 54,
+    "leaked": 9,
+    "removed": 83.3
+   },
+   "employeur": {
+    "values": 29,
+    "leaked": 4,
+    "removed": 86.2
+   },
+   "identite": {
+    "values": 94,
+    "leaked": 7,
+    "removed": 92.6
+   },
+   "lieu": {
+    "values": 41,
+    "leaked": 11,
+    "removed": 73.2
+   },
+   "medical": {
+    "values": 27,
+    "leaked": 19,
+    "removed": 29.6
+   }
+  },
+  "by_language": {
+   "ar": {
+    "values": 101,
+    "leaked": 16,
+    "removed": 84.2
+   },
+   "fr": {
+    "values": 281,
+    "leaked": 46,
+    "removed": 83.6
+   }
+  }
+ },
+ "consistency": {
+  "cross_form": 76.8,
+  "within_form": 86.4,
+  "fields_checked": 39
+ },
+ "human_rating": {
+  "average": null,
+  "n": 0
+ },
+ "text_fidelity": {
+  "template_lines_unchanged": 92.4,
+  "invented_words": 17,
+  "invented_per_1000": 4.4
+ },
+ "tag_format": {
+  "valid_tags": 296,
+  "malformed_tags": 16,
+  "format_validity": 94.9,
+  "distinct_tags_model": 114,
+  "distinct_tags_reference": 158
+ },
+ "speed": null,
+ "weakest_forms": [
+  [
+   "AT-MP-17-2.txt",
+   6.7
+  ],
+  [
+   "Attest_Salaire.txt",
+   15.8
+  ],
+  [
+   "AF1.txt",
+   25.0
+  ]
+ ],
+ "by_category": {
+  "adresse": {
+   "fields": 40,
+   "strict": 42.5,
+   "lenient": 52.5
+  },
+  "autre": {
+   "fields": 10,
+   "strict": 20.0,
+   "lenient": 20.0
+  },
+  "contact": {
+   "fields": 9,
+   "strict": 55.6,
+   "lenient": 55.6
+  },
+  "date": {
+   "fields": 78,
+   "strict": 39.7,
+   "lenient": 47.4
+  },
+  "document": {
+   "fields": 54,
+   "strict": 37.0,
+   "lenient": 46.3
+  },
+  "employeur": {
+   "fields": 31,
+   "strict": 12.9,
+   "lenient": 16.1
+  },
+  "identite": {
+   "fields": 92,
+   "strict": 35.9,
+   "lenient": 46.7
+  },
+  "lieu": {
+   "fields": 41,
+   "strict": 39.0,
+   "lenient": 39.0
+  },
+  "medical": {
+   "fields": 27,
+   "strict": 7.4,
+   "lenient": 7.4
+  }
+ },
+ "by_language": {
+  "ar": {
+   "fields": 137,
+   "strict": 30.7,
+   "lenient": 37.2
+  },
+  "fr": {
+   "fields": 245,
+   "strict": 35.9,
+   "lenient": 42.9
+  }
+ }
+}

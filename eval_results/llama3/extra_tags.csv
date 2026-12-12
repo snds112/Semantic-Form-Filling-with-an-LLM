@@ -1,0 +1,26 @@
+﻿file,line,tag,line_text
+AS-07.txt,12,[user_adresse],A [user_adresse] dans les 48h.
+AS-07.txt,18,[user_adresse],[user_adresse] (1)
+AS-07.txt,30,[user_num_immatriculation],[user_num_immatriculation] (1)
+AS-07.txt,31,[user_adresse],[user_adresse_exacte] où vous pouvez être visité(e) : [user_adresse]
+AS-10.txt,16,[user_prenom_temoin_1],Nom et Prénom : [user_nom_temoin_1] [user_prenom_temoin_1]
+AS-10.txt,29,[user_prenom_proprietaire],Appartenant à : [user_nom_proprietaire] [user_prenom_proprietaire]
+AS-10.txt,39,[user_nom_auteur],Nom et Prénom : [user_nom_auteur] [user_prenom_auteur]
+AS-10.txt,39,[user_prenom_auteur],Nom et Prénom : [user_nom_auteur] [user_prenom_auteur]
+AS-10.txt,45,[user_prenom_temoin_1],[ user_nom_temoin_1] [user_prenom_temoin_1] [user_adresse_temoin_1]
+AS-10.txt,45,[user_adresse_temoin_1],[ user_nom_temoin_1] [user_prenom_temoin_1] [user_adresse_temoin_1]
+AS-107.txt,9,[user_agence],Agence de : [user_agence]
+AS-107.txt,10,[user_centre],Centre de : [user_centre]
+AS-11.txt,9,[user_nom],[user_nom]
+AS_002.txt,22,[user_prenom_temoin_1],Nom et Prénom(s) : [user_nom_temoin_1] [user_prenom_temoin_1]
+AT-MP-03.txt,13,[user_service],"Lequel m’a déclaré avoir été victime d’un accident du travail le : [user_date_accident] à 15 heures, au service de : [us"
+AT-MP-04.txt,18,[user_ville],"العنوان المهني : [user_adresse_hopital], [user_ville]"
+AT-MP-05.txt,26,[user_estableissement],مكان عمل الضحية : [user_lieu_travail] - [user_estableissement]
+AT-MP-17-2.txt,28,[user_date_debut_arrêt],إبتداءا من : [user_date_debut_arrêt]
+AT-MP-18.txt,42,[user_période_travail_fin],إلى : [user_période_travail_fin]	[Employer_profession]	العمل المكتبي المكثف، استخدام الحواسيب، والتعرض المستمر لمواد الت
+Attest_Travail.txt,2,[user_wilaya],وكالة ولاية : [user_wilaya]
+Attest_Travail.txt,12,[user_nom],Déclare que Mme [user_nom]
+Attest_Travail.txt,24,[user_pere],ابن(ة) : [user_pere] و [user_mere]
+Attest_Travail.txt,24,[user_mere],ابن(ة) : [user_pere] و [user_mere]
+CHIFA-004.txt,20,[user_organisme_social],مؤمن(ة) إجتماعيا(ة) منتسب(ة) لـ : [user_organisme_social]
+atmp01.txt,33,[user_heure_travail],Horaire de travail de la victime le jour de l’accident : de [user_heure_travail] a [user_heure_travail]

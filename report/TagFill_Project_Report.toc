@@ -1,0 +1,41 @@
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1}Introduction}{4}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Project objectives}{4}{subsection.1.1}%
+\contentsline {section}{\numberline {2}State of the Art}{5}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Personally Identifiable Information (PII)}{5}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Named Entity Recognition (NER)}{5}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Tag Generation}{5}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Dataset}{6}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Data Collection}{6}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Document Formats and Processing}{6}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Excluded Documents}{6}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Field Types and Examples}{6}{subsection.3.4}%
+\contentsline {section}{\numberline {4}Methodology}{7}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Document Extraction Pipeline}{7}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {4.1.1}Dual-Reader OCR Workaround}{7}{subsubsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {4.1.2}Manual LLM Fallback}{7}{subsubsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.2}Synthetic Data Generation and Injection}{8}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}Bilingual Profile Generation}{8}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}Intentional Data "Messiness"}{8}{subsubsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.3}LLM Configuration and Prompt Engineering}{8}{subsection.4.3}%
+\contentsline {section}{\numberline {5}Evaluation methodology}{9}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Tag accuracy}{9}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Personal-information removal}{9}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Consistency, fidelity, and formatting}{10}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Results}{10}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Headline comparison}{10}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Personal-information removal by category}{11}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Language-related results}{11}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Tagging accuracy by category}{12}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Per-form variation}{12}{subsection.6.5}%
+\contentsline {section}{\numberline {7}Error analysis}{12}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Semantic naming drift}{12}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Role attribution}{12}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Missed fields and free text}{12}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Output preservation and malformed tags}{13}{subsection.7.4}%
+\contentsline {section}{\numberline {8}Discussion}{13}{section.8}%
+\contentsline {subsection}{\numberline {8.1}What the comparison shows}{13}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Privacy implications}{13}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Usability and consistency}{13}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}Validity and limitations}{13}{subsection.8.4}%
+\contentsline {section}{\numberline {9}Conclusion}{14}{section.9}%
