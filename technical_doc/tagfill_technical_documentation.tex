@@ -1,0 +1,612 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\usepackage[english]{babel}
+\usepackage[margin=2.3cm,top=2.5cm,bottom=2.4cm]{geometry}
+\usepackage{booktabs,array,tabularx}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage[font=small,labelfont=bf]{caption}
+\IfFileExists{microtype.sty}{\usepackage[expansion=false]{microtype}}{}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{tfteal}{HTML}{1FB5A3}
+\definecolor{tfnavy}{HTML}{0F1B2D}
+\definecolor{tfamber}{HTML}{F2A541}
+\definecolor{tfred}{HTML}{9B1B30}
+
+\setlist{itemsep=1.5pt,topsep=3pt,parsep=0pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small TagFill --- Technical Documentation}
+\fancyhead[R]{\small LLM Final Projects 2026--2027}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,frame=single,framerule=0.3pt,rulecolor=\color{tfnavy!40},
+  columns=fullflexible,keepspaces=true,showstringspaces=false,upquote=true,language=Python,
+  commentstyle=\color{tfnavy!60},keywordstyle=\color{tfred},xleftmargin=2pt,xrightmargin=2pt,
+  literate={é}{{\'e}}1 {è}{{\`e}}1 {à}{{\`a}}1 {ê}{{\^e}}1 {ï}{{\"i}}1 {ç}{{\c c}}1 {É}{{\'E}}1 {ô}{{\^o}}1 {°}{{\textdegree}}1 {─}{{-}}1 {→}{{->}}2}
+
+\newcommand{\tg}[1]{\texttt{[user\_#1]}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\gemini}{Gemini 3.5 Flash Lite}   % one place to change the model name
+\newcommand{\llama}{Llama~3}
+\newcommand{\shot}[3]{% file, caption, label
+  \begin{figure}[H]\centering
+  \IfFileExists{screenshots/#1}{\includegraphics[width=0.92\linewidth]{screenshots/#1}}{%
+    \fbox{\parbox{0.9\linewidth}{\centering\vspace{1.1cm}\small\textit{Screenshot to insert: } \texttt{screenshots/\detokenize{#1}}\vspace{1.1cm}}}}
+  \caption{#2}\label{#3}\end{figure}}
+
+\begin{document}
+
+% ------------------------------------------------------------------ title block
+\begin{center}
+
+{\LARGE\bfseries TagFill}\\[4pt]
+{\Large Technical Documentation}\\[4pt]
+
+{\small LLM Final Projects 2026--2027 \quad|\quad Prof.\ A.\ Moussaoui}\\[10pt]
+{\large Manamani Soundous \quad Abbad Lamisse}\\[2pt]
+{\small Academic year 2026--2027}
+\end{center}
+\vspace{2pt}
+
+\begin{abstract}
+\noindent TagFill replaces the personal values of a filled administrative form by semantic tags such as \tg{nom} or
+\tg{date\_naissance}, and re-inserts a user's own values locally into any tagged form. This document describes how the
+system is built: the data flow from raw government PDFs to evaluated model outputs, the architecture of the local
+application, the technical choices behind each component (models, prompt, document-level processing instead of
+chunking, evaluation protocol, encryption), the difficulties met and how they were solved, and the quantitative results on
+22 forms and 382 reference fields. \gemini{} reaches 61.5\,\% strict tag accuracy and removes 94.2\,\% of the personal values; \llama{}, run locally,
+reaches 34.0\,\% and 83.8\,\%. Neither is reliable enough to be used unsupervised, which shapes the design of the application
+(human review of every extracted value, local-only inference, encrypted storage).
+\end{abstract}
+
+\vspace{-4pt}
+\setcounter{tocdepth}{1}
+{\small\tableofcontents}
+\newpage
+
+% ================================================================== 1
+\section{Introduction and scope}
+Administrative forms ask for the same personal data repeatedly, and sending a completed form to a cloud language model exposes
+it. TagFill separates the work in two steps: (1)~\emph{tag}: a model replaces each personal value by a placeholder, producing a form that
+contains no personal data; (2)~\emph{fill}: the placeholders are replaced locally from a profile that the user saved once.
+The privacy claim holds only if the model that reads the filled form runs on the user's machine, so the target product bundles a local
+model; the cloud model in our experiments is used only on synthetic data, as a reference for the accuracy lost by staying local.
+
+This document covers the two parts of the work: the \emph{experimental pipeline} (dataset, tagging runs, evaluation) and the
+\emph{application prototype}. Table~\ref{tab:modules} lists the code that implements them. All data used is synthetic.
+
+\begin{table}[H]
+\centering\small
+\caption{Components and their inputs and outputs.}\label{tab:modules}
+\begin{tabular}{@{}p{3.6cm}p{5.4cm}p{6.1cm}@{}}
+\toprule
+Component & Role & Input $\rightarrow$ output \\
+\midrule
+\code{ocr\_pipeline.py} & Text extraction (text layer or OCR) & PDF / image $\rightarrow$ \code{.txt} with page markers \\
+\code{profile\_generator.py} & Synthetic bilingual profiles,  & $n$ $\rightarrow$ \code{profiles.json};  \\
+\code{tagged\_forms/}, \code{ground\_truth.csv} & Reference tags (382 fields, 158 distinct tags) & filled forms $\rightarrow$ tagged forms + one row per replacement \\
+\code{llm\_tagger.py} & Batch tagging with one provider & filled \code{.txt} $\rightarrow$ tagged \code{.txt}  \\
+\code{evaluate.py} & Metrics, diagnostics, bootstrap intervals & predictions + reference $\rightarrow$ \code{results/<name>/} (CSV, JSON) \\
+\code{tagfill\_app.py} & Streamlit application & PDF / \code{.txt} $\rightarrow$ tags + encrypted profile; form $\rightarrow$ filled form \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ================================================================== 2
+\section{System architecture}
+\subsection{End-to-end data flow}
+Figure~\ref{fig:flow} shows how a form travels through the experimental pipeline. Forms are downloaded from the CNAS and CNR download pages,
+converted to plain text, filled with synthetic profiles, and then used twice: once to build the reference tags, once as the input given to each model.
+Both branches meet in the evaluation script.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=tfnavy,rounded corners=2pt,fill=tfteal!14,align=center,minimum height=10mm,text width=3.15cm,font=\footnotesize},
+  alt/.style={box,fill=tfamber!22},
+  arr/.style={-{Stealth[length=2mm]},thick,tfnavy}]
+  \node[box] (a) at (0,0) {Government forms\\23 PDFs (CNAS, CNR)};
+  \node[box] (b) at (3.85,0) {Text extraction\\pdfplumber / EasyOCR};
+  \node[box] (c) at (7.7,0) {Synthetic filling\\\code{profile\_generator.py}};
+  \node[box] (d) at (11.55,0) {Filled forms\\(\code{.txt}, 22 evaluated)};
+  \node[alt] (e) at (7.7,-2.2) {Reference tags\\\code{tagged\_forms/}, \code{ground\_truth.csv}};
+  \node[alt] (f) at (11.55,-2.2) {LLM tagging\\\code{llm\_tagger.py}\\\gemini{} | \llama{}};
+  \node[box] (g) at (11.55,-4.4) {Model outputs\\(\code{.txt})};
+  \node[alt] (h) at (7.7,-4.4) {Evaluation\\\code{evaluate.py}};
+  \node[box] (i) at (3.85,-4.4) {Results\\metrics.json + CSV files};
+  \draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d);
+  \draw[arr] (d.south west)--(e.north east); \draw[arr] (d)--(f); \draw[arr] (f)--(g);
+  \draw[arr] (g)--(h); \draw[arr] (e)--(h); \draw[arr] (h)--(i);
+\end{tikzpicture}
+\caption{Data flow of the experimental pipeline (white: data preparation; orange: tagging and evaluation).}\label{fig:flow}
+\end{figure}
+
+\subsection{Runtime architecture of the application}
+The prototype (Figure~\ref{fig:app}) is a Streamlit application organised in three layers: the interface (sidebar for the passphrase and the
+model, three tabs), a core-logic layer, and two local resources: Ollama on \code{localhost} and an encrypted profile file.
+A guard in the code refuses any model address whose host is not local, so a filled form can never be sent to a cloud service from the application.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=tfnavy,rounded corners=2pt,fill=tfteal!14,align=center,font=\footnotesize,minimum height=8mm},
+  small/.style={box,fill=white,text width=3.0cm,minimum height=7mm},
+  arr/.style={-{Stealth[length=2mm]},thick,tfnavy},
+  barr/.style={{Stealth[length=2mm]}-{Stealth[length=2mm]},thick,tfnavy}]
+  \node[box,text width=3.1cm,minimum height=2.7cm] (ui) at (0,0.3) {\textbf{Interface}\\[2pt]Sidebar: passphrase, model\\Tab 1 Extract\\Tab 2 Fill\\Tab 3 Profile};
+  \node[font=\scriptsize\bfseries,tfnavy] (ct) at (5.3,2.15) {Core logic (\code{tagfill\_app.py})};
+  \node[small] (c1) at (5.3,1.4) {Read PDF text};
+  \node[small] (c2) at (5.3,0.55) {Build prompt};
+  \node[small] (c3) at (5.3,-0.3) {Recover values};
+  \node[small] (c4) at (5.3,-1.15) {Fill + suggest tags};
+  \begin{scope}[on background layer]
+    \node[draw=tfnavy,rounded corners=2pt,fit=(ct)(c1)(c4),inner sep=6pt,fill=white] (core) {};
+  \end{scope}
+  \node[box,text width=3.3cm] (ol) at (10.6,1.1) {\textbf{Ollama}\\\code{localhost:11434}\\\llama{}};
+  \node[box,text width=3.3cm] (pf) at (10.6,-0.85) {\textbf{Encrypted profile}\\\code{profile.enc}\\scrypt + Fernet};
+  \begin{scope}[on background layer]
+    \node[draw=tfnavy,dashed,rounded corners=4pt,fit=(ui)(core)(ol)(pf),inner sep=10pt,fill=tfnavy!3] (bd) {};
+  \end{scope}
+  \node[font=\scriptsize\itshape,tfnavy,anchor=south west] at (bd.north west) {User's computer: nothing leaves this boundary};
+  \node[box,fill=tfred!12,draw=tfred,text width=3.2cm] (cl) at (5.3,-4.4) {Cloud LLM\\(not reachable from the app)};
+  \draw[arr] (ui.east |- core.west)--(core.west);
+  \draw[barr] (core.east |- ol.west)--(ol.west);
+  \draw[barr] (core.east |- pf.west)--(pf.west);
+  \draw[tfred,thick,dashed] (core.south)--(cl.north);
+  \node[tfred,font=\Large\bfseries,fill=white,inner sep=1pt] at (5.3,-3.15) {$\times$};
+\end{tikzpicture}
+\caption{Runtime architecture of the application. The dashed boundary is the user's machine.}\label{fig:app}
+\end{figure}
+
+\subsection{Data formats}
+\textbf{Text and tags.} A form is plain UTF-8 text in which pages are separated by a marker line giving the page number. A tag matches
+\code{\textbackslash[user\_[a-z0-9\_]+\textbackslash]}: a French snake\_case field name, with a role added for other people
+(\tg{nom\_medecin}, \tg{adresse\_employeur}). The same field gets the same tag in Arabic and in French, for example:
+\begin{lstlisting}
+Nom : Kassimi                     Nom : [user_nom]
+Prénoms : Zakaria                 Prénoms : [user_prenom]
+Né(e) le : 02/03/1985 à : Blida   Né(e) le : [user_date_naissance] à : [user_lieu_naissance]
+        (original line)                   (tagged line)
+\end{lstlisting}
+\textbf{Profile.} \code{\{"user\_nom": \{"lat": "Kassimi", "ar": "<arabic form>"\}, \dots\}}: one entry per tag, with a Latin-script and an
+Arabic-script value. \textbf{Reference.} \code{ground\_truth.csv} has one row per replacement: form, tag, original value, category, number of occurrences.
+
+% ================================================================== 3
+\section{Technical choices}
+\subsection{Why these models}
+\textbf{\llama{}} (open weights~\cite{llama3}, run locally with Ollama) is the model that can honour the privacy requirement: the filled form never leaves the
+machine. It is the candidate for the product. \textbf{\gemini{}} is the cloud reference. It handles Arabic and French well, and its free API tier is
+reachable through an OpenAI-compatible endpoint, so the same client code serves both models. It is used only on synthetic data.
+The project specification suggested GPT-4o-mini as the cloud model; it was replaced because no free route remained (Section~\ref{sec:diff}).
+Table~\ref{tab:params} gives the fixed run parameters.
+
+\begin{table}[H]
+\centering\small
+\caption{Run parameters of \code{llm\_tagger.py}.}\label{tab:params}
+\begin{tabular}{@{}p{4.6cm}p{10.5cm}@{}}
+\toprule
+Parameter & Value and reason \\
+\midrule
+Temperature & 0 for both models: deterministic, reproducible output. \\
+Reasoning effort & ``low'' for \gemini{} only: latency and token cost on a simple extraction task. \\
+Requests & One request per form, no silent client retries; 90\,s timeout. \\
+Retries & Up to 8 attempts, waits growing with the attempt number (15\,s $\times$ $k$ for server errors, 20\,s $\times$ $k$ for rate limits). \\
+Pacing and resume & 5\,s between cloud requests; forms already written are skipped, so an interrupted run resumes. \\
+Output cleaning & Code fences removed; text otherwise kept as returned. \\
+Keys & Read from environment variables, never stored in files. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Document-level processing instead of chunking}
+We do not chunk. Each form is sent whole, in one request. The 23 filled forms range from 351 to 4\,547 characters (median 1\,113; only two exceed 3\,000),
+so they fit comfortably in a model's context. More importantly, the task depends on the whole page: a label and its value can sit on different lines,
+a repeated field must receive the same tag everywhere in the form, and the \emph{role} of a name (patient, doctor, employer, witness) is given by
+headings far from the value. Cutting a form into chunks would break tag consistency and role attribution, which are two of the three challenges of the project.
+The application sizes the local context window to the input (\code{num\_ctx} $=\min(16384,\max(4096,1500+2n))$ for $n$ characters).
+For a form that exceeded the context, the intended fallback is per-page chunking with the tag list carried from page to page; it has not been needed.
+
+\subsection{Prompt design}
+The system prompt (Appendix~\ref{app:prompt}) states the task, lists the kinds of value to replace, and gives five rules: keep all other text, line breaks and page
+markers unchanged; one tag per field, whatever the script; add a role for other people; leave yes/no answers, ticked boxes and printed text alone; add no commentary. It
+contains one short bilingual worked example (a one-shot prompt). The evaluated runs give \emph{no list of allowed tags}, so the models invent their
+own names; this is deliberate, as it measures how well a model names fields unaided, and it explains the naming drift analysed in Section~\ref{sec:results}.
+The application uses two variants: for filled forms it adds the user's saved tags and a set of predefined ones as preferred vocabulary; for blank forms a second prompt asks the model to insert
+a tag after each label that expects personal data.
+
+\subsection{Extraction and dataset construction}
+\textbf{Reading.} A PDF with a text layer (more than 20 characters in its first three pages) is read page by page with \code{pdfplumber}. Otherwise
+pages are rasterised at 300\,DPI and read with EasyOCR. EasyOCR cannot combine Arabic and French in one reader, so two readers (Arabic+English, French+English) run on every
+image; blocks that overlap (intersection over union $>0.5$) keep the reading with the higher confidence, blocks below 0.3 confidence are dropped, and the rest is sorted top to bottom, left to right.
+Documents whose layout defeated OCR were transcribed from screenshots with a multimodal model; table-heavy forms (\code{AS105FR}, \code{FRDR}, \code{AS-08}) were excluded
+because a linear text loses their meaning.
+
+\textbf{Synthetic filling.} Profiles come from Faker (\code{fr\_FR}, fixed seed) plus curated Algerian data: parallel Arabic/French names, streets, communes,
+wilayas, professions, employers and family status; phone numbers with the 05/06/07 prefixes; passport, postal-code and registration patterns; and 16-digit numeric identifiers. Dates have an
+Eastern-Arabic-numeral variant. To prevent monolingual shortcuts, filling deliberately mixes scripts (Latin names in Arabic fields and the reverse).
+
+\textbf{Reference tags.} For each form, a list of rules (context, value, field name) was written and applied by a script. A rule is accepted only if it matches the
+expected number of times, and a final scan checked that no date, long number, e-mail or phone number remained untagged (apart from a legal decree date). The tags follow
+field meaning, never the string: when a form reuses one string for two fields (a commune and a wilaya both ``Adrar''), the two fields get two tags. The work was carried out
+with the help of an AI assistant following written rules; a manual review of a sample is planned (Section~\ref{sec:limits}).
+Table~\ref{tab:data} summarises the result.
+
+\begin{table}[H]
+\centering\small
+\caption{The evaluation dataset.}\label{tab:data}
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+\toprule
+Forms collected / evaluated & 23 / 22 & Identity / date fields & 92 / 78 \\
+Tagged fields & 382 & Document numbers / place fields & 54 / 41 \\
+Distinct tags & 158 & Address / employer fields & 40 / 31 \\
+Fields on Arabic / French lines & 137 / 245 & Medical / other / contact fields & 27 / 10 / 9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Evaluation design}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=tfnavy,rounded corners=2pt,fill=tfteal!14,align=center,minimum height=9mm,text width=2.75cm,font=\scriptsize},
+  arr/.style={-{Stealth[length=2mm]},thick,tfnavy}]
+  \node[box] (a) at (0,0) {Reference tags\\+ model output};
+  \node[box] (b) at (3.35,0) {Line alignment\\(\code{difflib} on line skeletons)};
+  \node[box] (c) at (6.7,0) {Field comparison\\exact / lenient / wrong / missing};
+  \node[box] (d) at (10.05,0) {Metrics\\accuracy, PII, consistency, fidelity};
+  \node[box] (e) at (13.4,0) {95\,\% bootstrap\\over forms};
+  \draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d); \draw[arr] (d)--(e);
+\end{tikzpicture}
+\caption{Evaluation flow.}\label{fig:eval}
+\end{figure}
+\textbf{Alignment.} Models change values but should keep the text, so each line is reduced to a skeleton (tags replaced by a placeholder) and the reference and model
+lines are matched with \code{difflib.SequenceMatcher} (a Ratcliff--Obershelp matcher~\cite{ratcliff}); inside a block of differing lines, pairs are matched by similarity above 0.5.
+The tags on a matched line are then compared in order. The 382 reference tags are the 382 \emph{fields}.
+
+\textbf{Metrics.} \emph{Strict} accuracy is the share of fields whose tag matches exactly. \emph{Lenient} also accepts tags whose words overlap by at least 60\,\%
+(Jaccard on the words after \code{user\_}); \emph{detection} counts any tag in the right place. \emph{PII removal} is
+$(\text{expected}-\text{leaked})/\text{expected}$ over the known synthetic values, where a value is leaked when it occurs in the output more often than in the reference (which only holds printed template text).
+\emph{Consistency} is the share of instances that receive the model's most frequent tag for the same reference tag across forms, and the share of repeated fields that keep one tag inside a form.
+\emph{Fidelity} is the share of untagged template lines left unchanged, plus ``invented words'', i.e.\ words found neither in the template nor among the known values.
+\emph{Role mix-ups} count predicted tags whose role words (doctor, employer, victim, \dots) differ from the reference. Percentile bootstrap intervals~\cite{efron}
+resample the forms 2\,000 times; \code{evaluate.py --compare} adds a paired bootstrap for differences between models. A 1--5 human-rating sheet is generated but not yet filled.
+
+\subsection{Application design}
+\begin{itemize}
+  \item \textbf{The model never writes the user's values.} The tagged text is used only as a template: for each tagged line a regular expression is built from its literal words with a capture group per tag, and
+        the values are read from the \emph{original} line. This rules out invented values and keeps the stored data identical to what the form contained.
+  \item \textbf{Human in the loop.} Extracted pairs, and values to be filled, appear in editable tables; nothing is saved or inserted without being shown first.
+  \item \textbf{Bilingual profile.} Each tag stores a Latin and an Arabic value. When filling, the script of the label on the line selects the value, so \tg{nom} gives the Latin name on a French line and the Arabic name on an Arabic line.
+  \item \textbf{Safe suggestions.} An unknown tag (\tg{nom\_famille}) can be matched to a saved one (\tg{nom}) but never across roles, so a doctor's field is not offered the user's own name.
+  \item \textbf{Encryption at rest.} The passphrase is turned into a key with scrypt~\cite{percival} ($N=2^{15}$, $r=8$, $p=1$, random 16-byte salt) and the profile is encrypted and authenticated with Fernet
+        (AES-128-CBC with HMAC-SHA256). The file is written atomically with restricted permissions. There is no recovery path for a lost passphrase.
+  \item \textbf{Output.} Filled forms are exported as text and as HTML with automatic text direction (correct Arabic); rebuilding the original PDF layout is left out.
+\end{itemize}
+
+% ================================================================== 4
+\section{Difficulties encountered and solutions}\label{sec:diff}
+\begin{table}[H]
+\centering\small
+\caption{Main difficulties and how they were handled.}\label{tab:diff}
+\begin{tabular}{@{}p{3.3cm}p{5.9cm}p{5.9cm}@{}}
+\toprule
+Difficulty & Cause & Solution \\
+\midrule
+Mixed Arabic and French OCR & EasyOCR raised an error: Arabic can only be combined with English in one reader & Two readers merged by box overlap and confidence; reading order stays approximate (no right-to-left handling) \\
+Scanned and complex forms & Several PDFs are images; table-heavy layouts lose their meaning as text & Automatic text-layer test and OCR route; manual transcription fallback; three forms excluded \\
+Free access to GPT-4o-mini & The free GitHub Models route was retired on 30 July 2026 (its endpoint returned a bare ``OK''; the older Azure endpoint no longer resolved); the OpenAI API is paid & \gemini{} through Google's free tier and its OpenAI-compatible endpoint; the same client serves \llama{} \\
+Unreliable API calls & Invalid-key, overload (503) and rate-limit (429) errors; a request that hung without output & Growing waits with up to 8 attempts, 90\,s timeout without silent retries, 5\,s pacing, resumable runs, keys in environment variables \\
+Ambiguous reference & Many plausible names for one field; one string reused in several fields; free-text medical values & Semantic naming rules with roles; one tag per field; lenient metric and category breakdown; limits stated \\
+Building 382 reference fields & Too many replacements to edit one by one without errors & Rule list per form with exact-match counts and a leftover scan \\
+Fragile alignment & A model that rewrites a label breaks the line match, so the field counts as missing & Separate fidelity metrics (unchanged template lines, invented words) show when this is the cause \\
+Synthetic artefacts & Filled forms contained leftovers (\code{NaN}, notes marking values as fictitious) & Identified during tagging; to be removed from the sources \\
+Local inference limits & A laptop has limited memory and speed; Ollama's default context may be small & The application sets the context to the input size; run hardware and context for the batch runs were not recorded \\
+Arabic in the output & Plain text loses correct right-to-left display in some viewers & HTML export with automatic text direction \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ================================================================== 5
+\section{Quantitative results}\label{sec:results}
+\subsection{Headline comparison}
+Both models were run on the same 22 forms with the same prompt (Section~3). Table~\ref{tab:main} and Figure~\ref{fig:head} summarise the results.
+\gemini{} is ahead on every metric. Its strict accuracy interval over forms is [54.1, 69.7]; the \llama{} value (34.0\,\%) lies far below it, but a paired test on the per-form scores would be needed for a formal statement.
+
+\begin{table}[H]
+\centering\small
+\caption{Overall detection and extraction metrics (22 forms, 382 reference fields).}\label{tab:metrics_detection}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & \gemini{} & \llama{} \\
+\midrule
+Strict accuracy & 61.5\,\% & 34.0\,\% \\
+Lenient accuracy & 69.6\,\% & 40.8\,\% \\
+Detection rate & 92.4\,\% & 73.0\,\% \\
+PII removal & 94.2\,\% & 83.8\,\% \\
+Forms with no leak & 12/22 & 8/22 \\
+Leaked values & 22 & 62 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Consistency, formatting, and hallucination metrics.}\label{tab:metrics_formatting}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & \gemini{} & \llama{} \\
+\midrule
+Cross-form consistency & 84.4\,\% & 76.8\,\% \\
+Within-form consistency & 88.4\,\% & 86.4\,\% \\
+Template lines unchanged & 97.3\,\% & 92.4\,\% \\
+Invented words & 0 & 17 \\
+Tag-format validity & 100.0\,\% & 94.9\,\% \\
+Role mix-ups & 20 (5.7\,\%) & 52 (18.6\,\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}{0.8\linewidth}
+\begin{tikzpicture}
+\begin{axis}[ybar,bar width=7pt,width=\linewidth,height=5.2cm,ymin=0,ymax=115,
+  symbolic x coords={strict,lenient,detection,PII removal},xtick=data,
+  x tick label style={font=\scriptsize},y tick label style={font=\scriptsize},ylabel={\%},ylabel style={font=\scriptsize,yshift=-5pt},
+  enlarge x limits=0.15,legend style={font=\scriptsize,at={(0.5,1.03)},anchor=south,legend columns=-1,draw=none},ymajorgrids,
+  % FIX: Removed rotate=90, anchor=west. Changed to horizontal placement with a small yshift.
+  nodes near coords,every node near coord/.style={font=\tiny,yshift=2pt},nodes near coords align={vertical}]
+\addplot[fill=tfteal!85,draw=tfnavy!50] coordinates {(strict,61.5)(lenient,69.6)(detection,92.4)(PII removal,94.2)};
+\addplot[fill=tfamber!85,draw=tfnavy!50] coordinates {(strict,34.0)(lenient,40.8)(detection,73.0)(PII removal,83.8)};
+\legend{\gemini,\llama}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{0.8\linewidth}
+\begin{tikzpicture}
+\begin{axis}[ybar,bar width=4.5pt,width=\linewidth,height=5.2cm,ymin=0,ymax=115,
+  symbolic x coords={contact,address,other,identity,document,date,place,employer,medical},xtick=data,
+  % FIX: Adjusted rotation and anchor for better spacing
+  x tick label style={font=\tiny,rotate=45,anchor=north east,xshift=1mm,yshift=-0.5mm},y tick label style={font=\scriptsize},enlarge x limits=0.07,ymajorgrids,ylabel={\%},ylabel style={font=\scriptsize,yshift=-5pt},
+  % FIX: Added data labels (nodes near coords) to match the left chart
+  nodes near coords,
+  every node near coord/.style={font=\fontsize{4}{4}\selectfont,yshift=1.5pt},nodes near coords align={vertical}]
+\addplot[fill=tfteal!85,draw=tfnavy!50] coordinates {(contact,100)(address,100)(other,100)(identity,94.7)(document,90.7)(date,97.4)(place,92.7)(employer,96.6)(medical,77.8)};
+\addplot[fill=tfamber!85,draw=tfnavy!50] coordinates {(contact,100)(address,92.5)(other,40.0)(identity,92.6)(document,83.3)(date,96.2)(place,73.2)(employer,86.2)(medical,29.6)};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\caption{Top: headline metrics (\%). Bottom: PII removal by category (\%); \gemini{} in teal, \llama{} in orange.}\label{fig:head}
+\end{figure}
+
+\subsection{By category and language}
+Medical free text is the weakest category for removal (77.8\,\% for \gemini{}, 29.6\,\% for \llama{}) and for tagging (Table~\ref{tab:cat}), because narrative
+sentences carry the sensitive content without a clear label. \llama{} also fails on the small ``other'' category (40\,\% removal).
+Arabic lines are tagged less accurately than French lines by both models, while PII removal is similar across the two scripts (Table~\ref{tab:lang}): the models find Arabic values but name them less consistently.
+
+\begin{table}[H]
+\centering\small
+\caption{Strict tag accuracy (\%) and PII removal (\%) by category.}\label{tab:cat}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Strict accuracy} & \multicolumn{2}{c}{PII removal} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Category & Fields & \gemini & \llama & \gemini & \llama \\
+\midrule
+Contact & 9 & 100.0 & 55.6 & 100.0 & 100.0 \\
+Address & 40 & 90.0 & 42.5 & 100.0 & 92.5 \\
+Other & 10 & 70.0 & 20.0 & 100.0 & 40.0 \\
+Identity & 92 & 66.3 & 35.9 & 94.7 & 92.6 \\
+Document numbers & 54 & 63.0 & 37.0 & 90.7 & 83.3 \\
+Date & 78 & 56.4 & 39.7 & 97.4 & 96.2 \\
+Place & 41 & 53.7 & 39.0 & 92.7 & 73.2 \\
+Employer & 31 & 38.7 & 12.9 & 96.6 & 86.2 \\
+Medical & 27 & 37.0 & 7.4 & 77.8 & 29.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Results by script (fields on lines containing Arabic: 137; French: 245).}\label{tab:lang}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{\gemini} & \multicolumn{3}{c}{\llama} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Script & Strict & Lenient & PII removal & Strict & Lenient & PII removal \\
+\midrule
+Arabic & 54.0 & 62.0 & 95.0 & 30.7 & 37.2 & 84.2 \\
+French & 65.7 & 73.9 & 94.0 & 35.9 & 42.9 & 83.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Error profile}
+For \gemini{}, 235 of the 382 fields are exact, 31 are the right field under a similar name, 87 carry a different tag and 29 are missing; \llama{} misses 103. Most \gemini{} disagreements are naming choices:
+the place and date of signature become \tg{lieu\_etablissement} and \tg{date\_etablissement}, a registration number becomes \tg{num\_assure}, and the deceased insured person is named
+\tg{assure\_decede} instead of \tg{defunt}. These are reasonable names that break an exact match, and the same field receives different names in different forms. They matter for autofill, because a profile is keyed by exact tag names.
+Role mix-ups are the more dangerous error, since a value could be inserted into another person's field: 5.7\,\% of \gemini{}'s tagged fields and 18.6\,\% of \llama{}'s.
+The 22 values \gemini{} left in place include no name, address, phone number, e-mail or national identifier; they are nationalities and countries, reference numbers (\code{REF-}\dots), short medical values, and a few attributes such as sex or marital status.
+\llama{} produced 16 malformed tags (capitalisation, spaces inside tags) and 17 invented words, and left 92.4\,\% of the template lines unchanged. The weakest forms are \code{AT-MP-18} (31.8\,\%), \code{AT-MP-16} (33.3\,\%)
+and \code{AS03} (43.8\,\%) for \gemini{}, and \code{AT-MP-17-2} (6.7\,\%), \code{Attest\_Salaire} (15.8\,\%) and \code{AF1} (25.0\,\%) for \llama{}.
+
+\subsection{Application prototype}
+The core logic of the application was checked on the 23 forms, using the reference tags as if they were model output (Table~\ref{tab:app}). The interface itself is shown in Figures~\ref{fig:s1}--\ref{fig:s3}.
+
+\begin{table}[H]
+\centering\small
+\caption{Checks of the application's core logic.}\label{tab:app}
+\begin{tabular}{@{}p{7.8cm}p{7.3cm}@{}}
+\toprule
+Check & Result \\
+\midrule
+Values recovered from the original text by the line regular expressions & 342 of 347 reference values (98.6\,\%) \\
+Unrecovered values & Two adjacent tags whose split is ambiguous (\code{AS03}); multi-line free text (\code{AT-MP-04}, \code{AT-MP-18}) \\
+Round trip: recovered values put back into the tagged text & 1\,104 of 1\,127 lines identical to the original (98.0\,\%) \\
+Encrypted profile & Saved file contains no plaintext values; a wrong passphrase is rejected \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\shot{extract_tab.png}{Tab 1: tagging a filled form and reviewing the recovered values.}{fig:s1}
+\shot{fill_tab.png}{Tab 2: filling a form from the encrypted profile; missing tags are shown for entry.}{fig:s2}
+\shot{profile_tab.png}{Tab 3: the encrypted profile with the predefined fields.}{fig:s3}
+
+% ================================================================== 6
+\section{Limitations and further work}\label{sec:limits}
+\begin{itemize}
+  \item \textbf{Scale and realism.} 22 forms and 382 fields give wide intervals (strict accuracy of \gemini: 54.1--69.7\,\%), and synthetic values do not cover all real spellings or layouts.
+  \item \textbf{Reference.} The tags were produced with an AI assistant following written rules and have not been fully reviewed by hand, and a model may share its naming habits. A review of a random sample is the first
+        action planned.
+  \item \textbf{Clean text.} The forms were filled after extraction, so tagging was not tested on raw OCR output; OCR quality and reading order for right-to-left text were not measured.
+  \item \textbf{String-based privacy check.} PII removal looks for known values; it cannot detect reformatted or inferred identifiers and is not a privacy guarantee.
+  \item \textbf{Configuration.} The \llama{} weights, hardware and context size are not recorded, and the two models run on different serving stacks; the lower \llama{} scores may partly reflect such settings.
+  \item \textbf{Missing measurements.} No human rating and no timing data exist yet (the tagger can log timings for future runs).
+\end{itemize}
+Planned work: run the models with a fixed tag vocabulary (the saved profile plus defaults) to separate naming from detection; add a validator that normalises case, rejects malformed tags and flags tags outside the vocabulary;
+test a larger local model; complete the human-rating sheets; evaluate on raw OCR output; and extend the application with PDF write-back.
+
+% ================================================================== 7
+\section{Conclusion}
+The project delivers a complete experimental pipeline (extraction, synthetic filling, reference tags, two model runs, evaluation) and a local application prototype. The results show that tagging with a language model is feasible but not
+yet trustworthy: even the stronger model leaves values in place and names fields inconsistently, and the local model is clearly weaker. The application therefore keeps the user in control: inference stays local, values are
+read from the original text rather than generated, every extracted value is reviewed before saving, and the profile is encrypted.
+
+\label{endmain}
+\begin{thebibliography}{9}\small
+\bibitem{llama3} A.~Dubey et al. The Llama 3 herd of models. arXiv:2407.21783, 2024.
+\bibitem{percival} C.~Percival. Stronger key derivation via sequential memory-hard functions. BSDCan, 2009.
+\bibitem{efron} B.~Efron. Bootstrap methods: another look at the jackknife. \emph{Annals of Statistics} 7(1):1--26, 1979.
+\bibitem{ratcliff} J.~W.~Ratcliff and D.~E.~Metzener. Pattern matching: the gestalt approach. \emph{Dr.\ Dobb's Journal}, July 1988.
+\bibitem{lison} P.~Lison et al. Anonymization of text data: a review. \emph{Journal of Artificial Intelligence Research} 72:1281--1326, 2021.
+\bibitem{pilan} I.~Pil\'an et al. The Text Anonymization Benchmark (TAB). \emph{Computational Linguistics} 48(4):1053--1101, 2022.
+\bibitem{tools} Software: EasyOCR (github.com/JaidedAI/EasyOCR), pdfplumber (github.com/jsvine/pdfplumber), Ollama (ollama.com), Faker (github.com/joke2k/faker), Streamlit (streamlit.io), \code{cryptography} (cryptography.io), Gemini API OpenAI-compatibility guide (ai.google.dev/gemini-api/docs/openai).
+\end{thebibliography}
+
+% ================================================================== appendices
+\appendix
+\section{Reproducibility}
+\textbf{Environment.} Python 3 with \code{easyocr}, \code{pdfplumber}, \code{pdf2image} (and poppler), \code{faker}, \code{openai}, \code{streamlit}, \code{cryptography}, \code{requests}, \code{pandas}; Ollama with \code{ollama pull llama3}.
+Keys are exported as environment variables (\code{GEMINI\_API\_KEY}).
+\begin{lstlisting}[language=bash]
+python ocr_pipeline.py forms/ extracted/                    # PDFs/images -> text
+python profile_generator.py 20 profiles.json                # synthetic bilingual profiles
+python llm_tagger.py --provider gemini --in forms/filled --out out_gemini --limit 1   # smoke test
+python llm_tagger.py --provider gemini --in forms/filled --out out_gemini
+python llm_tagger.py --provider ollama --in forms/filled --out out_llama3
+python evaluate.py --pred out_gemini --ref forms/tagged/tagged_forms --gt forms/tagged/ground_truth.csv --name gemini
+python evaluate.py --pred out_llama3 --ref forms/tagged/tagged_forms --gt forms/tagged/ground_truth.csv --name llama3
+python evaluate.py --compare results/gemini results/llama3
+streamlit run tagfill_app.py
+\end{lstlisting}
+\textbf{Outputs of \code{evaluate.py}} (in \code{results/<name>/}): \code{metrics.json}; \code{per\_file.csv}, \code{per\_field.csv} (every field with reference tag, model tag, status);
+\code{pii\_check.csv}; \code{tag\_drift.csv}; \code{extra\_tags.csv}; \code{fidelity.csv}; \code{malformed\_tags.csv}; \code{human\_rating\_sheet.csv}.
+
+\section{System prompt}\label{app:prompt}
+\begin{lstlisting}[language={}]
+You anonymise administrative forms written in Arabic, French, or both.
+You receive the text of a FILLED form. Replace every personal value with a tag of the form
+[user_<field>], where <field> is a short French snake_case name for the field.
+
+Personal values to replace: names, dates tied to the person (birth, accident, work, signature),
+places, addresses, ID / registration / account numbers, phone numbers, emails, employer details,
+professions, and medical details written in free text.
+
+Examples of tags: [user_nom], [user_prenom], [user_date_naissance], [user_lieu_naissance],
+[user_adresse], [user_telephone], [user_email], [user_num_immatriculation], [user_profession].
+
+Rules:
+1. Keep every label and all other text exactly as it is, including line breaks and page markers.
+2. Never output an original personal value.
+3. The same field always gets the same tag, even if its value appears in both Arabic and French.
+4. For other people (doctor, employer, child, witness, third party) add the role to the tag,
+   for example [user_nom_medecin], [user_adresse_employeur], [user_nom_complet_temoin_1].
+5. Do not tag yes/no answers, ticked boxes, form codes, or printed template text.
+6. Do not invent values, do not translate, and add no commentary or code fences.
+Output ONLY the tagged form text.
+
+Example input:                         Example output:
+Nom : Kassimi                          Nom : [user_nom]
+Prénoms : Zakaria                      Prénoms : [user_prenom]
+Né(e) le : 02/03/1985 à : Blida        Né(e) le : [user_date_naissance] à : [user_lieu_naissance]
+(a line with an Arabic label and value follows in the real prompt, tagged the same way)
+\end{lstlisting}
+
+\section{Code excerpts}
+\textbf{Line alignment (\code{evaluate.py}).}
+\begin{lstlisting}
+def line_key(line):                      # tags -> one placeholder, spaces collapsed
+    return re.sub(r"\s+", " ", TAG_RE.sub("\x00", line)).strip()
+
+def align(ref_lines, mod_lines):
+    rk, mk = [line_key(l) for l in ref_lines], [line_key(l) for l in mod_lines]
+    sm = difflib.SequenceMatcher(None, rk, mk, autojunk=False)
+    mapping = {}
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":                                     # identical skeletons
+            for k in range(i2 - i1): mapping[i1 + k] = j1 + k
+        elif op == "replace":                                 # pair similar lines (ratio > 0.5)
+            ...
+    return mapping
+\end{lstlisting}
+\textbf{PII removal (\code{evaluate.py}).}
+\begin{lstlisting}
+leaked = min(expected, max(0, model_text.count(value) - reference_text.count(value)))
+removal = (sum(expected) - sum(leaked)) / sum(expected)
+\end{lstlisting}
+\textbf{Value recovery (\code{tagfill\_app.py}).} The regular expression is built from the tagged line; values are read from the original line.
+\begin{lstlisting}
+def _line_regex(tagged_line):
+    parts = TAG_RE.split(tagged_line.strip())             # literal text between tags
+    ...                                                    # words joined by \s+, tags -> (.+?)
+def recover_values(original, tagged):
+    for i, tl in enumerate(tagged.splitlines()):
+        rx = re.compile(_line_regex(tl))
+        order = ([i] if same_line_count else []) + list(range(start, len(orig))) + list(range(0, start))
+        m = next((rx.fullmatch(orig[j]) for j in order if rx.fullmatch(orig[j])), None)
+        ...                                                # groups -> (tag, value, script)
+\end{lstlisting}
+\textbf{Encryption (\code{tagfill\_app.py}).}
+\begin{lstlisting}
+kdf = Scrypt(salt=salt, length=32, n=2**15, r=8, p=1)
+key = base64.urlsafe_b64encode(kdf.derive(passphrase.encode("utf-8")))
+token = Fernet(key).encrypt(json.dumps({"v": 1, "profile": profile}).encode("utf-8"))
+\end{lstlisting}
+
+\section{Forms and tagged fields}
+\begin{table}[H]
+\centering\small
+\caption{Tagged fields per evaluated form (the empty template \code{Attest\_Travail2} has none).}
+\begin{tabular}{@{}lrlrlrlr@{}}
+\toprule
+Form & Fields & Form & Fields & Form & Fields & Form & Fields \\
+\midrule
+AF1 & 12 & AS-10 & 22 & AT-MP-03 & 16 & Attest\_Salaire & 19 \\
+AS03 & 16 & AS-11 & 8 & AT-MP-04 & 13 & Attest\_Travail & 22 \\
+AS17-1 & 25 & AS-107 & 15 & AT-MP-05 & 18 & CHIFA-004 & 36 \\
+AS-07 & 15 & AS-123 & 7 & AT-MP-16 & 24 & CHIFA-005 & 4 \\
+AS-09 & 7 & AS\_001 & 14 & AT-MP-17-2 & 15 & atmp01 & 38 \\
+ & & AS\_002 & 14 & AT-MP-18 & 22 & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
