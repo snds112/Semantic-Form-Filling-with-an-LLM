@@ -1,9 +1,9 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.4)  11 DEC 2026 22:42
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.4)  12 DEC 2026 16:23
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/home/snds/GD/SEM9/GenAI/TP/project/report/TagFill_Project_Report
+**/home/snds/GD/SEM9/GenAI/TP/project/report/TagFill_Project_Report.tex
 (/home/snds/GD/SEM9/GenAI/TP/project/report/TagFill_Project_Report.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
@@ -1012,10 +1012,10 @@ Package rerunfilecheck Info: File `TagFill_Project_Report.out' has not changed.
 Here is how much of TeX's memory you used:
  40006 strings out of 467999
  965863 string characters out of 5432178
- 1531146 words of memory out of 6000000
+ 1531175 words of memory out of 6000000
  68228 multiletter control sequences out of 15000+600000
  653104 words of font info for 88 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 99i,18n,108p,1218b,2355s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,18n,108p,1254b,2355s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on TagFill_Project_Report.pdf (15 pages).
+Output written on TagFill_Project_Report.xdv (15 pages, 387792 bytes).

@@ -12,13 +12,15 @@ Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova.
 
 \bibitem[Feyisetan et~al.(2020)Feyisetan, Balle, Drake, and Diethe]{feyisetan2020privacy}
 Oluwaseyi Feyisetan, Borja Balle, Thomas Drake, and Tom Diethe.
-\newblock Privacy-and utility-preserving text rewriting.
-\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics}, pages 4627--4638, 2020.
+\newblock Privacy- and utility-preserving textual analysis via calibrated multivariate perturbations.
+\newblock In \emph{WSDM '20: The Thirteenth ACM International Conference on Web Search and Data Mining}, pages 178--186. ACM, 2020.
+\newblock \doi{10.1145/3336191.3371856}.
 
-\bibitem[Hassan et~al.(2019)Hassan, Domingo-Ferrer, and Soria-Comas]{hassan2019anonymization}
+\bibitem[Hassan et~al.(2018)Hassan, Domingo-Ferrer, and Soria-Comas]{hassan2018anonymization}
 Fadi Hassan, Josep Domingo-Ferrer, and Jordi Soria-Comas.
-\newblock Anonymization of unstructured textual data: A survey.
-\newblock \emph{Information Fusion}, 51:\penalty0 1--16, 2019.
+\newblock Anonymization of unstructured data via named-entity recognition.
+\newblock In \emph{Modeling Decisions for Artificial Intelligence (MDAI 2018)}. Springer, 2018.
+\newblock \doi{10.1007/978-3-030-00202-2_24}.
 
 \bibitem[Lafferty et~al.(2001)Lafferty, McCallum, and Pereira]{lafferty2001conditional}
 John Lafferty, Andrew McCallum, and Fernando~CN Pereira.
@@ -30,29 +32,33 @@ Guillaume Lample, Miguel Ballesteros, Sandeep Subramanian, Kazuya Kawakami, and 
 \newblock Neural architectures for named entity recognition.
 \newblock In \emph{Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies}, pages 260--270, 2016.
 
-\bibitem[Lison et~al.(2021)Lison, Pil{\'a}n, S{\'a}nchez, Batet, and {\O}vrelid]{lison2021anonymization}
+\bibitem[Lison et~al.(2021)Lison, Pil{\'a}n, S{\'a}nchez, Batet, and {\O}vrelid]{lison2021anonymisation}
 Pierre Lison, Ildik{\'o} Pil{\'a}n, David S{\'a}nchez, Montserrat Batet, and Lilja {\O}vrelid.
-\newblock Anonymization of text data: A review.
-\newblock \emph{Journal of Artificial Intelligence Research}, 72:\penalty0 1281--1326, 2021.
+\newblock Anonymisation models for text data: State of the art, challenges and future directions.
+\newblock In \emph{Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)}, pages 4188--4203, Online, 2021. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2021.acl-long.323}.
 
-\bibitem[Liu et~al.(2021)]{liu2021ner}
-Zihan Liu et~al.
-\newblock Ner-bert: A pre-trained model for low-resource named entity recognition.
-\newblock \emph{arXiv preprint arXiv:2112.15287}, 2021.
+\bibitem[Liu et~al.(2021)Liu, Jiang, Hu, Shi, and Fung]{liu2021ner}
+Zihan Liu, Feijun Jiang, Yuxiang Hu, Chen Shi, and Pascale Fung.
+\newblock {NER-BERT}: A pre-trained model for low-resource entity tagging.
+\newblock \emph{arXiv preprint arXiv:2112.00405}, 2021.
 
 \bibitem[Mamede et~al.(2016)Mamede, Baptista, and Dias]{mamede2016automated}
 Nuno Mamede, Jorge Baptista, and Francisco Dias.
 \newblock Automated anonymization of text documents.
-\newblock In \emph{2016 IEEE Congress on Evolutionary Computation (CEC)}, pages 1775--1781. IEEE, 2016.
+\newblock In \emph{2016 IEEE Congress on Evolutionary Computation (CEC)}, pages 1287--1294. IEEE, 2016.
+\newblock \doi{10.1109/CEC.2016.7743936}.
 
 \bibitem[Pil{\'a}n et~al.(2022)Pil{\'a}n, Lison, {\O}vrelid, Papadopoulou, S{\'a}nchez, and Batet]{pilan2022text}
 Ildik{\'o} Pil{\'a}n, Pierre Lison, Lilja {\O}vrelid, Anthi Papadopoulou, David S{\'a}nchez, and Montserrat Batet.
-\newblock The text anonymization benchmark (tab): A dedicated corpus and evaluation framework for text anonymization.
+\newblock The text anonymization benchmark ({TAB}): A dedicated corpus and evaluation framework for text anonymization.
 \newblock \emph{Computational Linguistics}, 48\penalty0 (4):\penalty0 1053--1101, 2022.
+\newblock \doi{10.1162/coli_a_00458}.
 
 \bibitem[S{\'a}nchez and Batet(2016)]{sanchez2016c}
 David S{\'a}nchez and Montserrat Batet.
-\newblock C-sanitized: A privacy model for document redaction and sanitization.
+\newblock {C-sanitized}: A privacy model for document redaction and sanitization.
 \newblock \emph{Journal of the Association for Information Science and Technology}, 67\penalty0 (1):\penalty0 148--163, 2016.
+\newblock \doi{10.1002/asi.23363}.
 
 \end{thebibliography}
