@@ -1,0 +1,44 @@
+تصريح بإعادة ضبط المسار المهني
+
+(تملأ من طرف الضحية أو ذوي الحقوق)
+
+تأشيرة الهيئة
+(مساحة مخصصة لختم صندوق الضمان الاجتماعي)
+
+المرجع : REF-CNAS-REC-2024-012
+رقم التسجيل : [user_num_immatriculation]
+معلومات خاصة بالمريض
+
+    الاسم واللقب : [user_nom_complet]
+
+    تاريخ الازدياد : [user_date_naissance]
+
+    الجنسية : جزائرية
+
+    البلد الأصلي : الجزائر
+
+    العنوان : [user_adresse]
+
+    المهنة العادية : [user_profession]
+
+    المهنة المؤقتة : [user_profession_1] 
+
+    المرض الملاحظ (1) : [user_medical_details]
+
+    ابتداء من : [user_date_debut]
+
+    تاريخ إيقاف النشاط : [user_date_arret]
+
+    هل المريض سبق له وأن أصيب بمرض ذو أصل مهني ؟ (2) : [X] نعم [ ] لا
+
+    إذا كان الجواب نعم، ماهو؟ : [user_maladie_anterieure]
+
+    تاريخ معاينة المرض : [user_date_constatation]
+
+معلومات تهم أصحاب العمل بالتتابع
+إسم وعنوان صاحب العمل	فترة العمل	طبيعة العمل	الأعمال الممارسة والمواد المستعملة
+[user_nom_adresse_employeur]
+[user_nom_adresse_employeur]	من : [user_periode_travail_debut]
+إلى : [user_periode_travail_fin]	[user_nature_travail]	[user_travaux_materiaux].
+
+حرر بـ : [user_lieu_etablissement] في : [user_date_etablissement]

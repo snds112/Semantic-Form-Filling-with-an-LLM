@@ -1,0 +1,11 @@
+── Page 1 ──────────────────────────────
+DECLARATION DE REPRISE
+OU DE NON REPRISE DE TRAVAIL
+Visa de la Structure
+L’employeur soussigné, déclare que l’assuré(e) social(e) :
+Nom : [user_nom]
+Prénom(s) : [user_prenom]
+N° Immatriculation: [user_num_immatriculation]
+Né(e) le : [user_date_naissance] à : [user_lieu_naissance]
+Ayant cessé le travail le : [user_date_fin_contrat]
+A repris le travail le :  [user_date_reprise_contrat]

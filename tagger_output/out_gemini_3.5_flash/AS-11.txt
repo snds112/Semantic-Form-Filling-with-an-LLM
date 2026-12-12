@@ -1,0 +1,21 @@
+── Page 1 ──────────────────────────────
+(cid:45)(cid:32)Assurances Sociales (cid:45)(cid:32)
+CERTIFICAT MÉDICAL
+DE CONSTATATION DE GROSSESSE
+Visa de la Structure
+(1)
+Je soussigné(e)
+Certifie avoir procédé ce jour : [user_date_examen] à l’examen clinique de
+Mme. [user_nom_complet_patiente]
+avoir constaté un état de grossesse de 15 semaines terme probable de
+l’accouchement : [user_date_accouchement]
+
+Cachet et signature du Praticien
+
+IDENTIFICATION DE L’ASSUREE SOCIALE
+Nom et Prénom : [user_nom_complet]
+N° Immatriculation [user_num_immatriculation]
+Date de naissance : [user_date_naissance]
+Adresse : [user_adresse]
+RESERVE A L’ORGANISME DE SECURITE SOCIALE
+...

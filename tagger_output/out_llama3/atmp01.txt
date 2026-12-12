@@ -1,0 +1,67 @@
+── Page 1 ──────────────────────────────
+Accidents du Travail et Maladies Professionnelles 
+DÉCLARATION D’ACCIDENT DU TRAVAIL
+N° d’accident : [user_num_accident]
+à adresser à la caisse de sécurité sociale en huit (08) exemplaires
+par lettre recommandée avec accusé de réception Code :
+au plus tard 48 h. après l’accident
+Visa de la Structure
+
+EMPLOYEUR
+Nom, prénom : [user_nom_employeur]
+Secteur d’activité : Education
+Adresse : [user_adresse_employeur]
+N° téléphone : [user_telephone_employeur]
+Nbre. approx. de salariés de l’etablis, au moment de l’accident : 3
+Chantier ou lieu de travail : [user_lieu_travail]
+Commune : Alger Centre
+Wilaya : Tissemsilt
+
+VICTIME
+Nom, prénom : [user_nom_victime]
+Nom de jeune fille (s’il y a lieu) :
+Nationalité : Algérienne
+Pays d’origine : Algérie
+Date de naissance : [user_date_naissance]
+Adresse : [user_adresse_victime]
+Qualification professionnelle : Enseignante 
+Date de recrutement : [user_date_recrutement]
+Sexe : F 
+ACCIDENT
+Date : [user_date_accident]
+Nombre d’heures écoulées depuis la prise ou la reprise du travail par la victime : 15
+Horaire de travail de la victime le jour de l’accident : de [user_heure_travail] a [user_heure_travail]
+Lieu de l’accident : [user_lieu_accident]
+Nature des lésions : Entorse sévère.
+Siège des lésions...: Cheville droite.
+
+Élément matériel : Palette en bois au sol.
+
+Circonstances détaillées : La victime reculait pour guider un chariot élévateur lorsqu'elle a trébuché sur une palette laissée au sol. Elle est tombée et s'est tordu la cheville droite.
+
+Lieu où a été transportée la victime : Urgences de la Clinique du Parc.
+Suite probable : [X] AVEC ARRÊT SUPÉRIEUR A 24 H à compter du : [user_date_suite]
+
+TEMOINS
+Adresse : Organisme d’assurance du tiers :
+Un rapport de police a t’il été établi ? Si OUI par qui ?TEMOINS
+Identité : [user_nom_temoin_1]
+Adresse : [user_adresse_temoin_1]
+Identité : [user_nom_temoin_2]
+Adresse : [user_adresse_temoin_2]
+Un rapport de police a t’il été établi ? Si OUI par qui ? Oui, par le Commissariat de Police d'Alger Centre (Rapport n° 452/2024).
+
+ACCIDENT CAUSÉE PAR UN TIERS
+Nom et prénom du Tiers : [user_nom_tiers]
+Adresse : [user_adresse_tiers]
+Organisme d’assurance du tiers : SAA (Société Algérienne d'Assurance)
+
+QUESTIONS POSÉES AU CONTRÔLE MÉDICAL / RÉPONSES DU CONTRÔLE MÉDICAL
+Q: Y a-t-il eu perte de connaissance ? / R: Non.
+Q: La victime a-t-elle été hospitalisée ? / R: Oui, prise en charge aux urgences pendant 4 heures.
+Q: Durée prévisionnelle de l'arrêt de travail ? / R: 15 jours.
+Q: Des examens complémentaires ont-ils été prescrits ? / R: Oui, une radiographie de la cheville droite (sans fracture).
+
+Nom et Qualité du Signataire
+Fait à , le
+Signature,

@@ -1,0 +1,18 @@
+── Page 1 ──────────────────────────────
+DEMANDE DE CHANGEMENT
+DU NUMERO DE COMPTE
+Visa de la Structure
+N° Dossier N° Immatriculation
+Veuillez joindre à la demande un chèque barré
+321.SA
+-
+1202-11
+SANC.PMI
+Assurances Sociales 
+Nom : [user_nom]
+Prénom(s) : [user_prenom]
+Date de naissance : [user_date_naissance]
+N° PI ou PC : [user_num_immatriculation]
+Date de délivrance: [user_date_delivrance]
+Lieu de délivrance : [user_lieu_delivrance]
+Nouveau numéro de compte (RIB) : [user_num_compte]

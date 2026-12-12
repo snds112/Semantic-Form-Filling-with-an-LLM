@@ -1,0 +1,43 @@
+── Page 1 ──────────────────────────────
+Diagnostic :
+ELAICOS
+ERUSSA’L
+ED
+MONERP
+TE
+MON
+(cid:45)(cid:32)Assurances Sociales (cid:45)(cid:32)
+CERTIFICAT MÉDICAL
+D’ARRET DE TRAVAIL OU DE PROLONGATION
+A [user_adresse] dans les 48h.
+qui suivent le jour de l’interruption du travail.
+Visa de la Structure
+Je soussigné(e) :
+Docteur : [user_nom_medecin]
+Grade ou spécialité : [user_specialite]
+[user_adresse] (1)
+Certifie, avoir examiné ce jour, à la suite : d’une Maladie 
+Pour laquelle - lequel , je prescris : ( 1 ) un Arrêt de Travail 
+De : [user_période_arrêt] avec sorties Non Autorisées
+Fait à [user_date_certificat]
+
+Cachet et Signature,
+sauf indication thérapeutique particulière.
+
+L’ASSURE(E) SOCIAL(E)
+Nom : [user_nom]
+Prénoms : [user_prenom]
+[user_num_immatriculation] (1)
+[user_adresse_exacte] où vous pouvez être visité(e) : [user_adresse]
+Profession : [user_profession]
+Nom et adresse de l’employeur : [user_nom_employeur], [user_adresse_employeur]
+PARTIE RÉSERVÉE A L’AGENCE
+
+
+A REMPLIR PAR LE MEDECIN TRAITANT
+(Partie confidentielle réservée à l’information du Médecin-conseil)
+diagnostic: [user_diagnostic]
+
+Fait à le
+Cachet et Signature,
+IMP.CNAS 02-2021 - AS.07

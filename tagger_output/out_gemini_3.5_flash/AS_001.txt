@@ -1,0 +1,31 @@
+── Page 1 ──────────────────────────────
+FEUILLE DE SOINS MEDICAUX
+Le dossier médical doit être adressé ou présenté à l’organisme
+de la Sécurité Sociale dans les (3) mois qui suivent le premier acte
+médical, ou dans les (3) mois qui suivent la fin du traitement dans
+le cas ou le traitement est continu.
+RENSEIGNEMENTS CONCERNANT L’ASSURE(E) SOCIAL(E)
+N° Immatriculation : [user_num_immatriculation]
+Nom : [user_nom]
+Prénom(s) : [user_prenom]
+Date de naissance : [user_date_naissance]
+Adresse : [user_adresse]
+N° de téléphone : [user_telephone]
+Adresse électronique (e-mail) : [user_email]
+Numéro C.C.P : [user_num_ccp]
+Banque : [user_banque]
+Agence bancaire : [user_agence_bancaire]
+Numéro de compte : [user_num_compte]
+RENSEIGNEMENTS CONCERNANT LE MALADE
+Qui est le malade? / Autre
+Nom et Prénom(s) : [user_nom_prenom_malade]
+Date de naissance : [user_date_naissance_malade]
+Activité professionnelle habituelle : [user_profession_malade]
+Est-il bénéficiaire d’un avantage de Sécurité Sociale ? NON
+Si - OUI - lequel?
+S’agit-il d’un accident ? NON
+
+Je soussigné(e) :
+Déclare sur l’honneur l’exactitude
+des renseignements portés ci-dessus.
+Signature de l’Assuré Social

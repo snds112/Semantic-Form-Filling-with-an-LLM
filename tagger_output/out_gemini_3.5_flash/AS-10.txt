@@ -1,0 +1,66 @@
+── Page 1 ──────────────────────────────
+(cid:45)(cid:32)Assurances Sociales (cid:45)(cid:32)
+QUESTIONNAIRE
+- ACCIDENT -
+
+
+N° Immatriculation: [user_num_immatriculation]
+Nom : [user_nom]
+Prénom : [user_prenom]
+Né(e) le : [user_date_naissance] à : [user_lieu_naissance]
+Profession : [user_profession]
+Adresse : [user_adresse]
+Nom et adresse de l’employeur : [user_adresse_employeur]
+
+VICTIME :
+Assuré 
+Nom et Prénom : [user_nom_prenom_assure]
+Né(e) le : [user_date_naissance_assure] à : [user_lieu_naissance_assure]
+
+ACCIDENT :
+Date et heure de l’accident : [user_date_heure_accident] à : [user_heure_accident]
+L’accident s’est t’il produit :
+pendant ou à l’occasion du travail ? NON
+Durant le trajet aller ou retour du domicile au lieu de travail ?  NON
+Nature des blessures : [user_nature_blessures]
+Causes et circonstances de l’accident : [user_causes_circonstances_accident] 
+En cas d’accident de la circulation, indiquer si la victime était transportée par un véhicule : OUI
+Si OUI, indiquer le type de transport utilisé : Commun
+et le type de véhicule (marque et numéro d’imatriculation) : [user_vehicule_immatriculation]
+Appartenant à : [user_nom_proprietaire_vehicule]
+Adresse : [user_adresse_proprietaire_vehicule]
+Nom de l’assurance : [user_nom_assurance]
+Agence : [user_agence_assurance] Code : [user_code_agence] N°de police : [user_num_police]
+La victime s’y trouvait elle en qualité de :  passager payant 
+
+── Page 2 ──────────────────────────────
+PARTIE
+RESERVEE A LA CAISSE ACCIDENT AUTRE QU’ACCIDENT DE LA CIRCULATION : (Agression, cas fortuit...)
+Auteur :
+Nom et Prénom :
+Nom de l’assurance :
+Agence : Code : N°de police :
+Quels sont les témoins de l’accident (nom, prénom et adresse) :
+Y a t’il eu un rapport de police ou de gendarmerie ? ( 1 ) OUI NON
+Etabli par qui ?
+Avez vous déposé une plainte ? ( 1 ) OUI NON
+Si OUI, auprès de qui ?
+(1)
+La victime bénéficie t’elle d’une assurance personnelle contre les accidents? OUI NON
+Si OUI, donner :
+Nom de l’assurance :
+Agence : Code : N°de police :
+Je soussigné, certifie sincères et exactes les indications sus-mentionnées, je certifie n’avoir reçu aucune indemnité à l’occasion de
+l’accident déclaré ci-dessus et m’engage à prévenir la caisse par lettre recommandée dans les délais légaux, de toute action judiciaire dont
+je pourrais être objet ou que j’entreprendrais.
+Je déclare en outre n’avoir accepté, à la date de la signature du présent questionnaire, d’arrangement amiable avec quiconque et
+m’engage à ne conclure aucun accord avec le ou les tiers responsables ou leurs représentants (compagnies d’assurances) sans demander
+au préalable par lettre recommandée, l’accord de la caisse et sous peine de perdre mes droits au bénéfice des prestations ou, si elles m’ont
+été déjà versées de m’en voir réclamer le montant.
+Fait à [user_lieu_signature], le [user_date_signature]
+Signature,
+(Précédée de la mention Lu et Approuvé
+(1)Mettre une croix dans la case correspondante.
+PLAN SOMMAIRE DES LIEUX DE L’ACCIDENT
+L’interessé ou ses ayants droit doivent indiquer en tout état de la procédure, la qualité d’assuré social, de la victime
+de l’accident ainsi que la caisse à laquelle celle-ci est ou était affiliés pour ces divers risques.

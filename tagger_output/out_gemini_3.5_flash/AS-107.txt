@@ -1,0 +1,27 @@
+── Page 1 ──────────────────────────────
+DEMANDE DE DOSSIER
+(2)
+TRANSFERT DE DOSSIER
+(1) ASSURANCES SOCIALES
+Visa de la Structure (2) ALLOCATIONS FAMILIALES
+RENTES AT./MP.
+DESTINATAIRE
+Agence de : [user_agence]
+Centre de : [user_centre]
+
+ASSURE(E) SOCIAL(E)
+Nom : [user_nom]
+Prénoms : [user_prenom]
+N° Immatriculation: [user_num_immatriculation]
+Date de Naissance : [user_date_naissance] Lieu de Naissance : [user_lieu_naissance]
+Adresse précédente : [user_adresse_precedente]
+Adresse actuelle : [user_adresse_actuelle]
+EMPLOYEUR PRECEDANT
+Nom et Prénom : [user_nom_prenom_employeur_precedent]
+N° Adhérent: [user_num_adherent_employeur_precedent]
+Adresse : [user_adresse_employeur_precedent]
+EMPLOYEUR ACTUEL
+Nom et Prénom : [user_nom_prenom_employeur_actuel]
+N° Adhérent : [user_num_adherent_employeur_actuel]
+Adresse : [user_adresse_employeur_actuel]
+ACCIDENT DE TRAVAIL du : [user_date_accident] RENTE n° : [user_num_rente]

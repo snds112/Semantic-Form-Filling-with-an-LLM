@@ -1,0 +1,40 @@
+── Page 1 ──────────────────────────────
+نات
+وزارة العمل والتشغيل والضمان الإجتماعي
+الصندوق الوطني للتأمينات الإجتماعية للعمال الأجراء
+Assurances Sociales
+التأمينات الإجتماعية
+ENAS
+طلب منحةالوفساة
+DEMANDE D'ALLOCATION DÉCÈS
+تأشيسرة الهيئسة
+Visa de la Structure
+Je soussigné,
+Nom et Prénom(s) [user_nom] [user_prenom]
+اللقب [user_nom]
+الإسم [user_prenom]
+
+Date de naissance [user_date_naissance]
+Commune du naissance [user_lieu_naissance]
+بلدية الإزدياد [user_lieu_naissance]
+ولاية الإزدياد [user_lieu_naissance]
+Wilaya de naissance [user_lieu_naissance]
+Adresse [user_adresse]
+العنوان [user_adresse]
+
+Renseignements concernant l'assuré(e) décédé(e) le [user_date_deces]
+معلومات خاصة بالمؤمن المتوفى في [user_date_deces]
+Nom [user_nom_assure_decede]
+اللقب [user_nom_assure_decede]
+Prénom(s) [user_prenom_assure_decede]
+الإسم [user_prenom_assure_decede]
+N d'immatriculation  [user_num_immatriculation]  رقم التسجيل
+
+Date de décès de l'assuré(e) [user_date_deces]
+تاريخ وفاة المؤمن لها : [user_date_deces]
+Commune du décès: [user_commune_deces]
+بلدية الوفاة [user_commune_deces]
+Wilaya du deces [user_commune_deces]
+ولاية الوفاة [user_commune_deces]
+العقد
+N' d'acte [user_num_acte_deces]

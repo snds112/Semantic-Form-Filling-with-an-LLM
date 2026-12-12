@@ -1,0 +1,31 @@
+── Page 1 ──────────────────────────────
+CERTIFICAT MÉDICAL
+INITIAL OU DE PROLONGATION
+A établir en 02 exemplaires :
+- Original destiné à la caisse de sécurité sociale.
+- Double à remettre à la victime.
+Je soussigné, Docteur: [user_nom_medecin]
+Grade et spécialité : [user_specialite]
+Adresse professionnelle : [user_adresse_professionnelle]
+Après avoir examiné M. : [user_nom_victime]
+Date de naissance : [user_date_naissance]
+Demeurant à : [user_adresse]
+Lequel m’a déclaré avoir été victime d’un accident du travail le : [user_date_accident] à 15 heures, au service de : [user_service]
+Nom ou raison sociale : [user_nom_employeur]
+N° Adhérent : [user_num_immatriculation]
+Constate et certifie ce qui suit :
+a) Siège des lèsions : [user_siege_lésion]
+b) Nature des lèsions : [user_nature_lésion]
+C) Pronostic : [user_pronostic]
+
+En conséquence de quoi je lui prescris :
+[X] Un arrêt de travail de : [ 2 ] [ 1 ] jours, à compter du : [user_date_arrêt]
+[ ] Une prolongation de : [ ] jours, à compter du : [ ]
+[ ] De continuer le travail avec soin pendant : [ ] jours.
+[ ] Il y a lieu de prévoir une incapacité permanente.
+[X] Il n’y a pas lieu de prévoir une incapacité permanente.
+
+Fait à , le
+Cachet et Signature du Médecin Traitant
+(1) Ecrire en lettres d’imprimerie.
+── Page 2 ──────────────────────────────

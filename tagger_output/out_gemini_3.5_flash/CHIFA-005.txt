@@ -1,0 +1,22 @@
+DEMANDE DE DUPLICATA DE CARTE CHIFA
+INFORMATIONS DU BÉNÉFICIAIRE
+
+    Nom : [user_nom]
+
+    Prénom : [user_prenom]
+
+    Rang : 1 (Titulaire / Assuré principal)
+
+    N° Immatriculation : [user_num_immatriculation]
+
+    N° Série Carte CHIFA : [user_numero_serie] (Valeur fictive)
+
+MOTIF (1)
+
+[X] Perte
+[ ] Pane
+[ ] Erreur photo
+[ ] Détérioration (Endommagement)
+[ ] Autre (précisez) : ........................................................................................................
+
+(1) Mettre une croix dans la case correspondante.

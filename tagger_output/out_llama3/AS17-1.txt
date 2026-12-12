@@ -1,0 +1,39 @@
+── Page 1 ──────────────────────────────
+نات
+وزارة العمل والتشغيل والضمان الإجتماعي
+الصندوق الوطني للتأمينات الإجتماعية للعمال الأجراء
+Assurances Sociales
+التأمينات الإجتماعية
+ENAS
+طلب منحةالوفساة
+DEMANDE D'ALLOCATION DÉCÈS
+تأشيسرة الهيئسة
+Visa de la Structure
+Je soussigné,
+Nom et Prénom(s) [user_nom]
+اللقب [user_prenom]
+الإسم [user_prenom]
+
+Date de naissance [user_date_naissance]
+Commune du naissance [user_lieu_naissance]
+بلدية الإزدياد أدرار
+ولاية الإزدياد أدرار
+Wilaya de naissance [user_wilaya_naissance]
+Adresse [user_adresse]
+
+Renseignements concernant l'assuré(e) décédé(e) le 12/02/2025
+معلومات خاصة بالمؤمن المتوفى في 12/02/2025
+Nom [user_nom]
+اللقب [user_prenom]
+Prénom(s) [user_prenom]
+الإسم [user_prenom]
+N d'immatriculation [user_num_immatriculation] رقم التسجيل
+
+Date de décès de l'assuré(e) [user_date_deces]
+تاريخ وفاة المؤمن لها : [user_date_deces]
+Commune du décès: [user_lieu_deces]
+بلدية الوفاة الشلف
+Wilaya du deces [user_wilaya_deces]
+ولاية الوفاة الشلف
+العقد
+N' d'acte [user_num_acte]

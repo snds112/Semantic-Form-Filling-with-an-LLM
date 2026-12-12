@@ -1,0 +1,31 @@
+الصندوق الوطني للتقاعد
+وكالة ولاية : [user_wilaya]
+
+شهـــــــادة عمـــــــل
+ATTESTATION DE TRAVAIL
+(تملأ من طرف المستخدم مبينا فترات الأجرة خلال العمل في المؤسسة)
+
+L'employeur soussigné : [user_employeur]
+(Cachet, raison sociale ou nom et adresse)
+[User_adresse_employeur]
+
+Déclare que Mme [user_nom]
+
+Né(e) le : [user_date_naissance] à : [user_lieu_naissance]
+
+A fait partie du personnel de l’entreprise du : [user_date_debut] au : [user_date_fin]
+Numéro	Employeur	Assuré
+Allocations Familiales	[User_employeur]	[user_num_immatriculation]
+Allocations Sociales	[User_employeur]	[user_num_immatriculation]
+
+(ملاحظة: تم استخدام رقم المؤمن له NIN كرقم اشتراك، وتم افتراض أرقام لجهة العمل لتكتمل الخانات)
+
+يصرح بأن السيدة : [user_nom]
+ابن(ة) : [user_pere] و [user_mere] 
+المولودة بتاريخ : [user_date_naissance] في : [user_lieu_naissance] ولاية : [user_wilaya]
+المؤمنة الاجتماعيا تحت الرقم : [user_num_immatriculation] المهنة : [user_profession]
+العنوان : [user_adresse]
+يعد من مستخدمي المؤسسة إبتداء من : [user_date_debut] إلى : [user_date_fin]
+
+توقيع وختم المستخدم
+مساحة مخصصة للختم والتوقيع
