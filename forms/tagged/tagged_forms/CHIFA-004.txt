@@ -1,0 +1,118 @@
+ملحق رقم 01: إستمارة إختيار الطبيب العام المعالج
+
+من طرف المؤمن له اجتماعيا في إطار إتفاقية الطبيب المعالج
+
+(تأشيرة الهيئة - مساحة مخصصة للختم)
+جزء خاص بالمؤمن له اجتماعيا
+
+أنا المضي(ة) أسفله :
+
+    اللقب : [user_nom]
+
+    اللقب الأصلي : لا يوجد 
+
+    الإسم : [user_prenom]
+
+    تاريخ الإزدياد : [user_date_naissance]
+
+    مكان الإزدياد : [user_lieu_naissance]
+
+    مؤمن(ة) إجتماعيا(ة) منتسب(ة) لـ : الصندوق الوطني للتأمينات الاجتماعية للعمال الأجراء (CNAS)
+
+    تحت رقم : [user_num_immatriculation]
+
+    العنوان (مقر السكن) : [user_adresse]
+
+أصرح بموجب هذه الإستمارة عن اختياري للطبيب(ة) :
+
+    اللقب : [user_nom_medecin]
+
+    الإسم : [user_prenom_medecin]
+
+    عنوان المقر المهني : [user_adresse_professionnelle_medecin]
+
+    طبيب(ة) عام(ة) مقيد(ة) على قائمة الأطباء المتعاقدين مع هيئة الضمان الإجتماعي التي أنتسب إليها، بمثابة طبيب(ة) معالج بالنسبة لي ولذوي حقوقي.
+
+جزء خاص بالطبيب العام الذي تم اختياره كطبيب معالج
+
+أنا المضي(ة) أسفله الطبيب(ة) :
+
+    اللقب : [user_nom_medecin]
+
+    اللقب الأصلي : لا يوجد
+
+    الإسم : [user_prenom_medecin]
+
+    عنوان المقر الأصلي : [user_adresse_professionnelle_medecin]
+
+    رقم التسجيل في مجلس الأخلاقيات فرع الأطباء : [user_num_inscription_ordre_medecin]
+
+    رقم الهاتف : [user_telephone_medecin]
+
+    البريد الإلكتروني : [user_email_medecin]
+
+أصرح بموافقتي على الإختيار الذي أعلن عنه المؤمن له اجتماعيا المشار إليه أعلاه والذي أعيني كطبيب معالج بالنسبة له ولذوي حقوقه، وألتزم بإحترام كل البنود المقررة في هذه الإتفاقية النموذجية المبرمة بين هيئة الضمان الإجتماعي والطبيب العام الممارس في القطاع الخاص والتي تم تكريسها بموجب المرسوم التنفيذي رقم 19-120 المؤرخ في 15/05/2019 الموافق لـ 15/05/2019 والتي أصادق عليها.
+
+حرر بـ : [user_lieu_signature] في : [user_date_signature]
+
+توقيع وختم الطبيب العام المعني
+(مساحة مخصصة للختم والتوقيع)
+ANNEXE N° 01
+
+FORMULAIRE DU CHOIX DU MÉDECIN GÉNÉRALISTE TRAITANT
+DANS LE CADRE DU SYSTÈME DE CONVENTIONNEMENT
+
+(Visa de la Structure - Espace réservé au cachet)
+PARTIE RÉSERVÉE A L’ASSURÉ
+
+Je soussigné(e) : [user_nom] [user_prenom]
+
+    Nom : [user_nom]
+
+    Nom de jeune fille : Néant
+
+    Prénom : [user_prenom]
+
+    Date de naissance : [user_date_naissance]
+
+    Lieu de naissance : [user_lieu_naissance]
+
+    Assuré(e) social(e) affilié(e) à : CNAS
+
+    Sous le N° : [user_num_immatriculation]
+
+    Adresse (domicile) : [user_adresse]
+
+Déclare par le présent formulaire mon choix du docteur :
+
+    Nom : [user_nom_medecin]
+
+    Prénom : [user_prenom_medecin]
+
+    Adresse professionnelle : [user_adresse_professionnelle_medecin]
+
+    Médecin généraliste figurant sur la liste des médecins conventionnés avec l’organisme de sécurité sociale auquel je suis affilié comme médecin traitant pour moi-même et mes ayants droit.
+
+PARTIE RÉSERVÉE AU MÉDECIN GÉNÉRALISTE CHOISI COMME MÉDECIN TRAITANT
+
+Je soussigné(e) docteur :
+
+    Nom : [user_nom_medecin]
+
+    Nom de jeune fille : Néant
+
+    Prénom : [user_prenom_medecin]
+
+    Adresse professionnelle : [user_adresse_professionnelle_medecin]
+
+    N° d’inscription à l’ordre des médecins : [user_num_inscription_ordre_medecin]
+
+    N° de téléphone : [user_telephone_medecin]
+
+    E-mail : [user_email_medecin]
+
+Déclare accepter le choix exprimé par l’assuré social sus nommé dans le présent formulaire, me désignant comme médecin traitant pour lui-même et ses ayants droit et m’engage à respecter toutes les clauses prévues par la convention type entre l’organisme de sécurité sociale et le médecin généraliste exerçant à titre privé consacrée par le décret exécutif n° 19-120 du 15/05/2019 correspondant au 15/05/2019 à laquelle je souscris.
+
+Fait à : [user_lieu_signature] le : [user_date_signature]
+
+Signature de l’Assuré(e) Social | Signature et Cachet du Médecin Traitant

@@ -1,0 +1,38 @@
+شهادة وصفية
+
+[X] للشفاء [ ] للجبر (تم اختيار "للشفاء" كمثال)
+
+تحرر في نسختين:
+
+    الأصلية موجهة إلى صندوق الضمان الاجتماعي.
+
+    نسخة تسلم إلى الضحية.
+
+تأشيرة الهيئة
+(مساحة مخصصة لختم المؤسسة الطبية)
+
+المرجع : [user_num_reference]
+
+أنا الطبيب الموقع أسفله : [user_nom_complet_medecin]
+الرتبة أو الإختصاص : [user_specialite_medecin]
+العنوان المهني : [user_adresse_professionnelle_medecin]
+
+بعد فحص السيد(ة) : [user_nom_complet]
+تاريخ الإزدباد : [user_date_naissance]
+رقم التسجيل : [user_num_immatriculation] 
+الساكن(ة) بـ : [user_adresse]
+
+ضحية حادث عمل بتاريخ : [user_date_accident] 
+
+أعاين وأشهد بما يلي :
+[user_constat_medical]
+
+وعليه، أصرح بأن (1) :
+
+[X]المعني بالأمر بإمكانه مباشرة العمل يوم :[user_date_reprise_travail]  
+
+
+حرر بـ : [user_lieu_signature] في : [user_date_signature]
+
+ختم وإمضاء الطبيب المعالج
+(مساحة مخصصة للختم والتوقيع)

@@ -1,0 +1,46 @@
+تصريح بإعادة ضبط المسار المهني
+
+(تملأ من طرف الضحية أو ذوي الحقوق)
+
+تأشيرة الهيئة
+(مساحة مخصصة لختم صندوق الضمان الاجتماعي)
+
+المرجع : [user_num_reference]
+رقم التسجيل : [user_num_immatriculation]
+معلومات خاصة بالمريض
+
+    الاسم واللقب : [user_nom_complet]
+
+    تاريخ الازدياد : [user_date_naissance]
+
+    الجنسية : [user_nationalite]
+
+    البلد الأصلي : [user_pays_origine]
+
+    العنوان : [user_adresse]
+
+    المهنة العادية : [user_profession]
+
+    المهنة المؤقتة : [user_profession_temporaire] 
+
+    المرض الملاحظ (1) : [user_maladie_observee]
+
+    ابتداء من : [user_date_debut]
+
+    تاريخ إيقاف النشاط : [user_date_arret_activite]
+
+    هل المريض سبق له وأن أصيب بمرض ذو أصل مهني ؟ (2) : [X] نعم [ ] لا
+
+    إذا كان الجواب نعم، ماهو؟ : [user_maladie_anterieure]
+
+    تاريخ معاينة المرض : [user_date_constat_maladie]
+
+معلومات تهم أصحاب العمل بالتتابع
+إسم وعنوان صاحب العمل	فترة العمل	طبيعة العمل	الأعمال الممارسة والمواد المستعملة
+[user_nom_employeur]
+[user_adresse_employeur]	من : [user_date_debut_emploi]
+إلى : [user_date_fin_emploi]	[user_poste]	[user_travaux_exerces]
+
+حرر بـ : [user_lieu_signature] في : [user_date_signature]
+
+

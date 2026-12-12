@@ -1,0 +1,38 @@
+الصندوق الوطني للتقاعد
+وكالة ولاية : تيزي وزو
+
+شهـــــــادة الأجـــــــور
+ATTESTATION DE SALAIRE
+(شهادة معدة من طرف المستخدم لتحديد الأجور المعتمدة كأساس لحساب التقاعد)
+
+L'employeur : [user_nom_employeur]
+N° S.S EMPLOYEUR : [user_num_ss_employeur] 
+
+Atteste que : [user_nom_complet]
+N° A.S ASSURÉ : [user_num_immatriculation]
+
+Né(e) le : [user_date_naissance] Wilaya de : [user_wilaya_naissance]
+
+A fait partie de l’entreprise du : [user_date_debut_emploi] Au : [user_date_fin_emploi]
+
+En qualité de : [user_qualite]
+(Mettre une croix dans la case correspondante)
+Agent d’Execution [ ] Cadre Moyen [ ] Cadre Supérieur [X] Cadre Dirigeant [ ]
+
+A perçu à la date d'enregistrement de sa demande, les salaires mensuels soumis à retenue de la sécurité sociale durant les soixante (60) derniers mois tels que mentionnés au verso de la présente attestation.
+
+أنا المستخدم الموقع أدناه : [user_nom_employeur]
+رقم صاحب العمل المنتسب : [user_num_ss_employeur]
+
+أشهد بأن السيد(ة) : [user_nom_complet]
+رقم الضمان الاجتماعي للمؤمن : [user_num_immatriculation]
+
+المولود(ة) بتاريخ : [user_date_naissance] في : [user_lieu_naissance] ولاية : [user_wilaya_naissance]
+
+(ت) يعد من مستخدمي المؤسسة إبتداء من : [user_date_debut_emploi] إلى : [user_date_fin_emploi]
+
+بصفته(ها) : [user_qualite]
+(ضع علامة على الخانة المناسبة)
+عون تنفيذ [ ] إطار [ ] إطار سامي [X] إطار مسير [ ]
+
+قد استفاد(ت) عند تاريخ تسجيل طلبه (ها) من الأجور الشهرية الخاضعة لإشتراكات الضمان الاجتماعي العائدة إلى ستين (60) شهرا الأخيرة وذلك حسب ما هو مشار إليه على ظهر هذه الشهادة.

@@ -1,0 +1,60 @@
+تصريح بمرض مهني
+
+تأشيرة الهيئة
+(مساحة مخصصة لختم صندوق الضمان الاجتماعي)
+
+المرجع : [user_num_reference]
+تاريخ الإيداع : [user_date_depot]
+معلومات خاصة بالمريض
+
+    اللقب : [user_nom]
+
+    الإسم : [user_prenom]
+
+    (الإسم الأصلي للزوجة) : لا ينطبق 
+
+    رقم التسجيل : [user_num_immatriculation]
+
+    الجنسية : [user_nationalite]
+
+    البلد الأصلي : [user_pays_origine]
+
+    العنوان : [user_adresse]
+
+    المهنة : [user_profession]
+
+    التأهيل المهني : [user_qualification]
+
+    المنصب المشغول مع طبيعة الأعمال التي قد تكون سببا في العرض المهني : [user_poste_travail]
+
+    مدة التعرض للخطر : [user_duree_exposition]
+
+    تاريخ توقف التعرض للخطر : [user_date_fin_exposition]
+
+    طبيعة المرض : [user_nature_maladie]
+
+    تاريخ معاينة المرض : [user_date_constat_maladie]
+
+    الملف الطبي لهذا المرض، هل وضع في إطار التأمينات الاجتماعية ؟ [X] نعم [ ] لا
+
+    إذا كان نعم، هل نجم عنه تعويض ؟ [ ] نعم [X] لا
+
+    إذا كان نعم ما هو تاريخ التعويضات ؟ : 
+
+معلومات خاصة بصاحب العمل أين تعرض الضحية للمرض
+
+    الإسم، اللقب أو المقر الاجتماعي : [user_nom_employeur]
+
+    رقم صاحب العمل : [user_num_employeur]
+
+    المقر الاجتماعي : [user_siege_social_employeur]
+
+    مكان عمل المريض : [user_lieu_travail]
+
+    فترة العمل من : [user_date_debut_emploi] إلى : [user_date_fin_emploi]
+
+حرر بـ : [user_lieu_signature] في : [user_date_signature]
+
+توقيع المصرح
+(الإسم واللقب وصفة الموقع)
+[user_nom_complet_declarant]

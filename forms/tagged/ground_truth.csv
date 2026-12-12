@@ -1,0 +1,355 @@
+﻿file,tag,original_value,category,occurrences
+AF1.txt,user_nom_complet,Ben Ali Ali,identite,1
+AF1.txt,user_nom_employeur_conjoint,Ben Ali Ali,employeur,1
+AF1.txt,user_num_immatriculation,2800509007551523,document,1
+AF1.txt,user_num_immatriculation_conjoint,2800509007551523,document,1
+AF1.txt,user_num_adhesion_employeur,2800509007551523,document,1
+AF1.txt,user_date_naissance,09/08/1991,date,1
+AF1.txt,user_lieu_naissance,Sétif,lieu,1
+AF1.txt,user_pays,Algérie,lieu,1
+AF1.txt,user_nationalite,Algérienne,identite,1
+AF1.txt,user_situation_familiale,Célibataire,identite,1
+AF1.txt,user_adresse_employeur_precedent,boulevard de Fernandez,adresse,1
+AF1.txt,user_adresse_employeur,boulevard de Fernandez,adresse,1
+AS03.txt,user_nom,Kassimi,identite,1
+AS03.txt,user_prenom,Zakaria,identite,1
+AS03.txt,user_nom,Kassimi,identite,1
+AS03.txt,user_prenom,Zakaria,identite,1
+AS03.txt,user_num_immatriculation,2981131005434027,document,1
+AS03.txt,user_date_naissance,02/03/1985,date,1
+AS03.txt,user_lieu_naissance,Blida,lieu,1
+AS03.txt,user_nom_employeur,Hamdi Iman,employeur,1
+AS03.txt,user_adresse_employeur,"59, avenue Regnier",adresse,1
+AS03.txt,user_nom_complet_beneficiaire,Zerrouk Amine,identite,1
+AS03.txt,user_date_naissance_beneficiaire,21/02/2000,date,1
+AS03.txt,user_adresse_beneficiaire,"7, avenue Luce Marchal",adresse,1
+AS03.txt,user_nom_complet_medecin,Ben Ali Ali,identite,1
+AS03.txt,user_actes_decrits,Paracetamol,medical,1
+AS03.txt,user_date_acte,02/03/2020,date,2
+AS17-1.txt,user_nom,Zerrouk,identite,1
+AS17-1.txt,user_prenom,Amine,identite,1
+AS17-1.txt,user_nom,زروق,identite,1
+AS17-1.txt,user_prenom,أمين,identite,1
+AS17-1.txt,user_date_naissance,21/02/1970,date,1
+AS17-1.txt,user_commune_naissance,Adrar,lieu,1
+AS17-1.txt,user_commune_naissance,أدرار,lieu,1
+AS17-1.txt,user_wilaya_naissance,أدرار,lieu,1
+AS17-1.txt,user_wilaya_naissance,Adrar,lieu,1
+AS17-1.txt,user_adresse,"27, Cité du 1er Novembre",adresse,1
+AS17-1.txt,user_adresse,27، حي أول نوفمبر,adresse,1
+AS17-1.txt,user_date_deces,12/02/2025,date,4
+AS17-1.txt,user_nom_defunt,Ben Omar,identite,1
+AS17-1.txt,user_nom_defunt,بن عمر,identite,1
+AS17-1.txt,user_prenom_defunt,Sami,identite,1
+AS17-1.txt,user_prenom_defunt,سامي,identite,1
+AS17-1.txt,user_num_immatriculation_defunt,2760916010653895,document,1
+AS17-1.txt,user_commune_deces,Chlef,lieu,1
+AS17-1.txt,user_commune_deces,الشلف,lieu,1
+AS17-1.txt,user_wilaya_deces,Chlef,lieu,1
+AS17-1.txt,user_wilaya_deces,الشلف,lieu,1
+AS17-1.txt,user_num_acte_deces,5041,document,1
+AS-07.txt,user_nom_complet_medecin,Abbad Lina,identite,1
+AS-07.txt,user_specialite_medecin,OB-GYN,identite,1
+AS-07.txt,user_adresse_medecin,"26, Rue Ben Badis",adresse,1
+AS-07.txt,user_duree_arret_jours,5,medical,1
+AS-07.txt,user_date_arret,07/10/2023,date,2
+AS-07.txt,user_nom,Kassimi,identite,1
+AS-07.txt,user_prenom,Nour Eddine,identite,1
+AS-07.txt,user_num_immatriculation,1810509015890148,document,1
+AS-07.txt,user_adresse,"150, Avenue de la Paix",adresse,1
+AS-07.txt,user_profession,Fonctionnaire,identite,1
+AS-07.txt,user_nom_employeur,Air Algérie,employeur,1
+AS-07.txt,user_nom_employeur,Air Algérie,employeur,1
+AS-07.txt,user_ville_employeur,Alger,employeur,1
+AS-07.txt,user_diagnostic,endometriosis,medical,1
+AS-09.txt,user_nom,Hamdi,identite,1
+AS-09.txt,user_prenom,Yasmine,identite,1
+AS-09.txt,user_num_immatriculation,1970309014040732,document,1
+AS-09.txt,user_date_naissance,01/04/1974,date,1
+AS-09.txt,user_lieu_naissance,Oran,lieu,1
+AS-09.txt,user_date_cessation_travail,01/04/2020,date,1
+AS-09.txt,user_date_reprise_travail,01/04/2021,date,1
+AS-10.txt,user_num_immatriculation,2890606010830949,document,1
+AS-10.txt,user_nom,Ben Ali,identite,1
+AS-10.txt,user_prenom,Amina,identite,1
+AS-10.txt,user_date_naissance,21/02/1978,date,1
+AS-10.txt,user_lieu_naissance,Béjaïa,lieu,1
+AS-10.txt,user_profession,Comptable,identite,1
+AS-10.txt,user_adresse,"149, Allée du 1er Novembre",adresse,1
+AS-10.txt,user_adresse_employeur,"149, Allée de Liberte",adresse,1
+AS-10.txt,user_nom_complet_victime,Boualam Sara,identite,1
+AS-10.txt,user_date_naissance_victime,26/11/1966,date,1
+AS-10.txt,user_lieu_naissance_victime,Alger,lieu,1
+AS-10.txt,user_date_accident,16/05/2026,date,1
+AS-10.txt,user_heure_accident,15:45h,date,1
+AS-10.txt,user_circonstances_accident,Frein,medical,1
+AS-10.txt,user_marque_vehicule,hyundai,autre,1
+AS-10.txt,user_num_immatriculation_vehicule,562-022-35,document,1
+AS-10.txt,user_nom_complet_proprietaire_vehicule,Zerrouk Rédha,autre,1
+AS-10.txt,user_adresse_proprietaire_vehicule,"55, Boulevard de la République",adresse,1
+AS-10.txt,user_nom_assurance,Assurance National,autre,1
+AS-10.txt,user_agence_assurance,National,autre,1
+AS-10.txt,user_code_assurance,15,autre,1
+AS-10.txt,user_num_police,20,document,1
+AS-11.txt,user_date_examen,26/08/1992,date,1
+AS-11.txt,user_date_naissance,26/08/1992,date,1
+AS-11.txt,user_nom_complet,Zerrouk Nour,identite,2
+AS-11.txt,user_duree_grossesse_semaines,15,medical,1
+AS-11.txt,user_date_terme_probable,26/02/1993,date,1
+AS-11.txt,user_num_immatriculation,2821216003970198,document,1
+AS-11.txt,user_adresse,"8, Rue Krim Belkacem",adresse,1
+AS-107.txt,user_nom,Bouzid,identite,1
+AS-107.txt,user_prenom,Zakaria,identite,1
+AS-107.txt,user_num_immatriculation,1851219017448063,document,1
+AS-107.txt,user_date_naissance,10/12/1993,date,1
+AS-107.txt,user_lieu_naissance,Boumerdès,lieu,1
+AS-107.txt,user_adresse_precedente,"49, Chemin des Martyrs",adresse,1
+AS-107.txt,user_adresse_actuelle,"78, Chemin des Martyrs",adresse,1
+AS-107.txt,user_nom_complet_employeur_precedent,Boukhalfa Ali,employeur,1
+AS-107.txt,user_num_adherent_employeur_precedent,2950523020651393,document,1
+AS-107.txt,user_adresse_employeur_precedent,"106, Chemin Larbi Ben M'hidi",adresse,1
+AS-107.txt,user_nom_complet_employeur_actuel,Kassimi Hadjer,employeur,1
+AS-107.txt,user_num_adherent_employeur_actuel,2730425019588283,document,1
+AS-107.txt,user_adresse_employeur_actuel,"98, Boulevard de l'Indépendance",adresse,1
+AS-107.txt,user_date_accident_travail,06/01/1976,date,1
+AS-107.txt,user_num_rente,15,document,1
+AS-123.txt,user_nom,قاسمي,identite,1
+AS-123.txt,user_prenom,نور الدين,identite,1
+AS-123.txt,user_date_naissance,16/08/1973,date,1
+AS-123.txt,user_num_piece_identite,2970923003646511,document,1
+AS-123.txt,user_date_delivrance,14/09/2021,date,1
+AS-123.txt,user_lieu_delivrance,عنابة,lieu,1
+AS-123.txt,user_rib,2970923003645555,document,1
+AS_001.txt,user_num_immatriculation,2970923003646511,document,1
+AS_001.txt,user_nom,بلقاسم,identite,1
+AS_001.txt,user_prenom,فاطمة,identite,1
+AS_001.txt,user_date_naissance,31/01/1980,date,1
+AS_001.txt,user_adresse,107، شارع العقيد اميروش,adresse,1
+AS_001.txt,user_telephone,0603498065,contact,1
+AS_001.txt,user_email,danielleteixeira@gmail.com,contact,1
+AS_001.txt,user_num_ccp,4416005925136,document,1
+AS_001.txt,user_banque,National,autre,1
+AS_001.txt,user_agence_bancaire,National,autre,1
+AS_001.txt,user_num_compte,4416005925136925136,document,1
+AS_001.txt,user_nom_complet_malade,أيوب لعمور,identite,1
+AS_001.txt,user_date_naissance_malade,10/03/1997,date,1
+AS_001.txt,user_profession_malade,Comptable,identite,1
+AS_002.txt,user_num_immatriculation,2990623001297328,document,1
+AS_002.txt,user_nom,قاسمي,identite,1
+AS_002.txt,user_prenom,هاجر,identite,1
+AS_002.txt,user_date_naissance,05/03/1981,date,1
+AS_002.txt,user_adresse,"130, Avenue Abane Ramdane",adresse,1
+AS_002.txt,user_telephone,0766098217,contact,1
+AS_002.txt,user_email,dgodard@yahoo.net,contact,1
+AS_002.txt,user_num_ccp,90623001297328,document,1
+AS_002.txt,user_banque,National,autre,1
+AS_002.txt,user_agence_bancaire,National,autre,1
+AS_002.txt,user_num_compte,90623001297328230012,document,1
+AS_002.txt,user_nom_complet_malade,Farhat Mona,identite,1
+AS_002.txt,user_date_naissance_malade,11/09/2002,date,1
+AS_002.txt,user_profession_malade,Etudiant,identite,1
+atmp01.txt,user_num_accident,1654687,document,1
+atmp01.txt,user_nom_complet_employeur,بلال بن يوسف,employeur,1
+atmp01.txt,user_secteur_activite_employeur,Education,employeur,1
+atmp01.txt,user_adresse_employeur,74، طريق الاستقلال,adresse,1
+atmp01.txt,user_telephone_employeur,0666084565,contact,1
+atmp01.txt,user_lieu_travail,102، زقاق الحرية,lieu,1
+atmp01.txt,user_commune_employeur,Alger Centre,employeur,1
+atmp01.txt,user_wilaya_employeur,Tissemsilt,employeur,1
+atmp01.txt,user_nom_complet_victime,نور زروق,identite,1
+atmp01.txt,user_nationalite,Algérienne,identite,1
+atmp01.txt,user_pays_origine,Algérie,lieu,1
+atmp01.txt,user_date_naissance_victime,29/03/1986,date,1
+atmp01.txt,user_adresse_victime,16، طريق الاستقلال,adresse,1
+atmp01.txt,user_profession_victime,Enseignante,identite,1
+atmp01.txt,user_date_recrutement,29/03/2010,date,1
+atmp01.txt,user_sexe,F,identite,1
+atmp01.txt,user_date_accident,29/03/2011,date,1
+atmp01.txt,user_date_debut_arret,29/03/2011,date,1
+atmp01.txt,user_horaire_travail,08h15 a 10h15,date,1
+atmp01.txt,user_lieu_accident,salle 15,lieu,1
+atmp01.txt,user_nature_lesions,Entorse sévère.,medical,1
+atmp01.txt,user_siege_lesions,Cheville droite.,medical,1
+atmp01.txt,user_element_materiel,Palette en bois au sol.,medical,1
+atmp01.txt,user_circonstances_detaillees,La victime reculait pour guider un chariot élévateur lorsqu'elle a trébuché sur une palette laissée au sol. Elle est tombée et s'est tordu la cheville droite.,medical,1
+atmp01.txt,user_lieu_transport_victime,Urgences de la Clinique du Parc.,lieu,1
+atmp01.txt,user_nom_complet_temoin_1,Karim Bensalem,identite,1
+atmp01.txt,user_adresse_temoin_1,"12 Rue Didouche Mourad, Alger Centre",adresse,1
+atmp01.txt,user_nom_complet_temoin_2,Amine Cherif,identite,1
+atmp01.txt,user_adresse_temoin_2,"45 Boulevard Mohamed V, Alger",adresse,1
+atmp01.txt,user_commissariat_police,Commissariat de Police d'Alger Centre,lieu,1
+atmp01.txt,user_num_rapport_police,452/2024,document,1
+atmp01.txt,user_nom_complet_tiers,Yacine Belkacem,identite,1
+atmp01.txt,user_adresse_tiers,"8 Rue des Frères Bouadou, Bir Mourad Raïs",adresse,1
+atmp01.txt,user_organisme_assurance_tiers,SAA (Société Algérienne d'Assurance),autre,1
+atmp01.txt,user_reponse_controle_medical_1,Non.,medical,1
+atmp01.txt,user_reponse_controle_medical_2,"Oui, prise en charge aux urgences pendant 4 heures.",medical,1
+atmp01.txt,user_reponse_controle_medical_3,15 jours.,medical,1
+atmp01.txt,user_reponse_controle_medical_4,"Oui, une radiographie de la cheville droite (sans fracture).",medical,1
+AT-MP-03.txt,user_nom_complet_medecin,Amine Cherif,identite,1
+AT-MP-03.txt,user_specialite_medecin,Médecin Généraliste,identite,1
+AT-MP-03.txt,user_adresse_professionnelle_medecin,"Clinique El Azhar, 12 Rue des Frères Bouadou, Alger",adresse,1
+AT-MP-03.txt,user_nom_complet,Sara Boualam,identite,1
+AT-MP-03.txt,user_date_naissance,09/01/1994,date,1
+AT-MP-03.txt,user_adresse,"141, Route Krim Belkacem",adresse,1
+AT-MP-03.txt,user_date_accident,09/01/2024,date,1
+AT-MP-03.txt,user_heure_accident,15,date,1
+AT-MP-03.txt,user_service_travail,Service Comptabilité,employeur,1
+AT-MP-03.txt,user_nom_employeur,Banque Nationale d'Algérie,employeur,1
+AT-MP-03.txt,user_num_adherent_employeur,BNA-4482-X,document,1
+AT-MP-03.txt,user_siege_lesions,Main droite (poignet et métacarpe).,medical,1
+AT-MP-03.txt,user_nature_lesions,Fracture fermée du 5ème métacarpien suite à une chute.,medical,1
+AT-MP-03.txt,user_pronostic,Bon. Guérison attendue sans séquelles fonctionnelles majeures après immobilisation.,medical,1
+AT-MP-03.txt,user_duree_arret_jours,[ 2 ] [ 1 ],medical,1
+AT-MP-03.txt,user_date_debut_arret,1 2 0 5 2 0 2 4,date,1
+AT-MP-04.txt,user_num_reference,REF-CONS-2024-115,document,1
+AT-MP-04.txt,user_nom_complet_medecin,د. كريم بن ساسي,identite,1
+AT-MP-04.txt,user_specialite_medecin,طبيب جراح عظام,identite,1
+AT-MP-04.txt,user_adresse_professionnelle_medecin,مستشفى بن باديس، قسنطينة,adresse,1
+AT-MP-04.txt,user_nom_complet,نور زروق,identite,1
+AT-MP-04.txt,user_date_naissance,29/03/1986,date,1
+AT-MP-04.txt,user_num_immatriculation,2770323019512434,document,1
+AT-MP-04.txt,user_adresse,16، طريق الاستقلال، قسنطينة,adresse,1
+AT-MP-04.txt,user_date_accident,24/03/2025,date,1
+AT-MP-04.txt,user_constat_medical,"كسر مغلق في عظم الساق اليمنى (الشظية)، مع رضوض في الكاحل الأيمن. تم تثبيت الكسر بواسطة جبيرة طبية.
+حالة المريضة مستقرة، وتحتاج إلى فترة راحة تامة لتجنب مضاعفات الكسر.",medical,1
+AT-MP-04.txt,user_date_reprise_travail,24/05/2025,date,1
+AT-MP-04.txt,user_lieu_signature,قسنطينة,lieu,1
+AT-MP-04.txt,user_date_signature,24/03/2025,date,1
+AT-MP-05.txt,user_num_reference,REF-CNAS-REL-2024-088,document,1
+AT-MP-05.txt,user_nom,فرحات,identite,1
+AT-MP-05.txt,user_prenom,حمزة,identite,1
+AT-MP-05.txt,user_date_naissance,13/05/2006,date,1
+AT-MP-05.txt,user_employeur,وزارة التربية الوطنية,employeur,1
+AT-MP-05.txt,user_nom_employeur_actuel,وزارة التربية الوطنية,employeur,1
+AT-MP-05.txt,user_nom_employeur_accident,وزارة التربية الوطنية,employeur,1
+AT-MP-05.txt,user_adresse,9، طريق عبان رمضان، وهران,adresse,1
+AT-MP-05.txt,user_num_immatriculation,2760209003740732,document,1
+AT-MP-05.txt,user_lieu_travail,ثانوية وهران - مؤسسة تربوية,lieu,1
+AT-MP-05.txt,user_num_employeur_actuel,EDU-ORAN-112,document,1
+AT-MP-05.txt,user_num_employeur_accident,EDU-ORAN-112,document,1
+AT-MP-05.txt,user_date_accident,15/01/2024,date,1
+AT-MP-05.txt,user_date_rechute,20/05/2024,date,1
+AT-MP-05.txt,user_num_dossier,DOS-ACC-2024-99A,document,1
+AT-MP-05.txt,user_nom_complet_declarant,حمزة فرحات,identite,1
+AT-MP-05.txt,user_lieu_signature,وهران,lieu,1
+AT-MP-05.txt,user_date_signature,20/05/2024,date,1
+AT-MP-16.txt,user_num_reference,REF-CNAS-MP-2024-102,document,1
+AT-MP-16.txt,user_date_depot,12/05/2024,date,1
+AT-MP-16.txt,user_nom,خالدي,identite,1
+AT-MP-16.txt,user_prenom,فارس,identite,1
+AT-MP-16.txt,user_num_immatriculation,1930706014987133,document,1
+AT-MP-16.txt,user_nationalite,جزائرية,identite,1
+AT-MP-16.txt,user_pays_origine,الجزائر,lieu,1
+AT-MP-16.txt,user_adresse,102، زقاق الحرية، وهران,adresse,1
+AT-MP-16.txt,user_profession,صحفي,identite,1
+AT-MP-16.txt,user_poste_travail,صحفي بقسم التحرير (يتطلب الجلوس الطويل واستخدام الحاسوب بشكل مكثف),employeur,1
+AT-MP-16.txt,user_qualification,صحفي,employeur,1
+AT-MP-16.txt,user_duree_exposition,14 سنة,medical,1
+AT-MP-16.txt,user_date_fin_exposition,01/05/2024,date,1
+AT-MP-16.txt,user_date_fin_emploi,01/05/2024,date,1
+AT-MP-16.txt,user_date_constat_maladie,10/05/2024,date,1
+AT-MP-16.txt,user_nature_maladie,التهاب الأوتار المهني في الرسغين,medical,1
+AT-MP-16.txt,user_nom_employeur,الخطوط الجوية الجزائرية,employeur,1
+AT-MP-16.txt,user_num_employeur,EMP-AIR-001,document,1
+AT-MP-16.txt,user_siege_social_employeur,الجزائر العاصمة,employeur,1
+AT-MP-16.txt,user_lieu_travail,مطار وهران - المكتب الإعلامي,lieu,1
+AT-MP-16.txt,user_date_debut_emploi,01/01/2010,date,1
+AT-MP-16.txt,user_nom_complet_declarant,فارس خالدي,identite,1
+AT-MP-16.txt,user_lieu_signature,وهران,lieu,1
+AT-MP-16.txt,user_date_signature,12/05/2024,date,1
+AT-MP-17-2.txt,user_num_reference,REF-CNAS-MP-2024-055,document,1
+AT-MP-17-2.txt,user_num_immatriculation,1860935017908012,document,1
+AT-MP-17-2.txt,user_nom_complet_medecin,د. أمين شريف,identite,1
+AT-MP-17-2.txt,user_specialite_medecin,طبيب عام,identite,1
+AT-MP-17-2.txt,user_adresse_professionnelle_medecin,عيادة الشفاء، الجزائر الوسطى,adresse,1
+AT-MP-17-2.txt,user_nom_complet,بلال بن يوسف,identite,1
+AT-MP-17-2.txt,user_date_naissance,20/10/1986,date,1
+AT-MP-17-2.txt,user_nom_employeur,جامعة بجاية,employeur,1
+AT-MP-17-2.txt,user_profession,ممرض,identite,1
+AT-MP-17-2.txt,user_nature_travail,تقديم الرعاية الصحية للمرضى، حمل ونقل المعدات الطبية، والوقوف لفترات طويلة.,medical,1
+AT-MP-17-2.txt,user_constat_medical,ألام حادة ومزمنة في أسفل الظهر (انزلاق غضروفي قطني)، مع تيبس وصعوبة في الحركة والانحناء.,medical,1
+AT-MP-17-2.txt,user_duree_arret,15 يوم,medical,1
+AT-MP-17-2.txt,user_date_debut_arret,10/05/2024,date,1
+AT-MP-17-2.txt,user_taux_incapacite,0 %,medical,1
+AT-MP-17-2.txt,user_lieu_signature,الجزائر العاصمة,lieu,1
+AT-MP-18.txt,user_num_reference,REF-CNAS-REC-2024-012,document,1
+AT-MP-18.txt,user_num_immatriculation,1940319015841128,document,1
+AT-MP-18.txt,user_nom_complet,منى فرحات,identite,1
+AT-MP-18.txt,user_date_naissance,11/09/2002,date,1
+AT-MP-18.txt,user_nationalite,جزائرية,identite,1
+AT-MP-18.txt,user_pays_origine,الجزائر,lieu,1
+AT-MP-18.txt,user_adresse,121، حي ديدوش مراد، عنابة,adresse,1
+AT-MP-18.txt,user_profession,مدير مشروع,identite,1
+AT-MP-18.txt,user_profession_temporaire,موظفة إدارية,identite,1
+AT-MP-18.txt,user_maladie_observee,حساسية جلدية مزمنة والتهاب الجيوب الأنفية بسبب التعرض للمواد الكيميائية.,medical,1
+AT-MP-18.txt,user_date_debut,01/06/2024,date,1
+AT-MP-18.txt,user_date_arret_activite,15/05/2024,date,1
+AT-MP-18.txt,user_maladie_anterieure,الربو المهني,medical,1
+AT-MP-18.txt,user_date_constat_maladie,10/05/2024,date,1
+AT-MP-18.txt,user_nom_employeur,المستشفى الجامعي بجاية,employeur,1
+AT-MP-18.txt,user_adresse_employeur,شارع الإخوة عبد الرحمن، بجاية,adresse,1
+AT-MP-18.txt,user_date_debut_emploi,01/09/2020,date,1
+AT-MP-18.txt,user_date_fin_emploi,15/05/2024,date,1
+AT-MP-18.txt,user_poste,مديرة مشاريع صحية,employeur,1
+AT-MP-18.txt,user_travaux_exerces,العمل المكتبي المكثف، استخدام الحواسيب، والتعرض المستمر لمواد التعقيم والمطهرات الكيميائية.,medical,1
+AT-MP-18.txt,user_lieu_signature,عنابة,lieu,1
+AT-MP-18.txt,user_date_signature,20/05/2024,date,1
+Attest_Salaire.txt,user_nom_employeur,Banque Nationale d'Algérie,employeur,1
+Attest_Salaire.txt,user_num_ss_employeur,16-123456-78,document,2
+Attest_Salaire.txt,user_nom_complet,Sara Boualam,identite,1
+Attest_Salaire.txt,user_num_immatriculation,2860601012506133,document,2
+Attest_Salaire.txt,user_date_naissance,12/10/1981,date,2
+Attest_Salaire.txt,user_lieu_naissance,عنابة,lieu,1
+Attest_Salaire.txt,user_wilaya_naissance,عنابة,lieu,1
+Attest_Salaire.txt,user_wilaya_naissance,Annaba,lieu,1
+Attest_Salaire.txt,user_date_debut_emploi,01/01/2010,date,2
+Attest_Salaire.txt,user_date_fin_emploi,30/06/2024,date,2
+Attest_Salaire.txt,user_qualite,Cadre Supérieur,employeur,1
+Attest_Salaire.txt,user_qualite,إطار سامي,employeur,1
+Attest_Salaire.txt,user_nom_employeur,البنك الوطني الجزائري,employeur,1
+Attest_Salaire.txt,user_nom_complet,سارة بوعلام,identite,1
+Attest_Travail.txt,user_nom_employeur,المستشفى الجامعي بجاية,employeur,1
+Attest_Travail.txt,user_nom_employeur,CHU de Béjaïa,employeur,3
+Attest_Travail.txt,user_adresse_employeur,شارع الإخوة عبد الرحمن، بجاية,adresse,1
+Attest_Travail.txt,user_date_naissance,23/12/1972,date,2
+Attest_Travail.txt,user_lieu_naissance,Sétif,lieu,1
+Attest_Travail.txt,user_wilaya_naissance,Sétif,lieu,1
+Attest_Travail.txt,user_lieu_naissance,سطيف,lieu,1
+Attest_Travail.txt,user_wilaya_naissance,سطيف,lieu,1
+Attest_Travail.txt,user_date_debut_emploi,01/09/2000,date,2
+Attest_Travail.txt,user_date_fin_emploi,30/06/2024,date,2
+Attest_Travail.txt,user_num_immatriculation,2880725010188861,document,3
+Attest_Travail.txt,user_nom_complet,سلمى بن يوسف,identite,1
+Attest_Travail.txt,user_noms_parents,كمال و فاطمة,identite,1
+Attest_Travail.txt,user_profession,أستاذة,identite,1
+Attest_Travail.txt,user_adresse,15، حي السلام، بجاية,adresse,1
+CHIFA-004.txt,user_nom,قاسمي,identite,1
+CHIFA-004.txt,user_prenom,هاجر,identite,1
+CHIFA-004.txt,user_date_naissance,05/03/1981,date,2
+CHIFA-004.txt,user_lieu_naissance,سطيف,lieu,1
+CHIFA-004.txt,user_num_immatriculation,2990623001297328,document,2
+CHIFA-004.txt,user_adresse,130، شارع عبان رمضان، وهران,adresse,1
+CHIFA-004.txt,user_nom_medecin,بلقاسم,identite,2
+CHIFA-004.txt,user_prenom_medecin,كريم,identite,2
+CHIFA-004.txt,user_adresse_professionnelle_medecin,شارع ديدوش مراد، وهران,adresse,2
+CHIFA-004.txt,user_num_inscription_ordre_medecin,19-12345,document,2
+CHIFA-004.txt,user_telephone_medecin,0550112233,contact,2
+CHIFA-004.txt,user_email_medecin,dr.belkacem@example.com,contact,2
+CHIFA-004.txt,user_lieu_signature,وهران,lieu,1
+CHIFA-004.txt,user_date_signature,15/05/2024,date,1
+CHIFA-004.txt,user_nom,Kassimi,identite,1
+CHIFA-004.txt,user_prenom,Hadjer,identite,1
+CHIFA-004.txt,user_nom,Kassimi,identite,1
+CHIFA-004.txt,user_prenom,Hadjer,identite,1
+CHIFA-004.txt,user_lieu_naissance,Sétif,lieu,1
+CHIFA-004.txt,user_adresse,"130, Avenue Abane Ramdane, Oran",adresse,1
+CHIFA-004.txt,user_nom_medecin,Belkacem,identite,2
+CHIFA-004.txt,user_prenom_medecin,Karim,identite,2
+CHIFA-004.txt,user_adresse_professionnelle_medecin,"Avenue Didouche Mourad, Oran",adresse,2
+CHIFA-004.txt,user_lieu_signature,Oran,lieu,1
+CHIFA-004.txt,user_date_signature,15/05/2024,date,1
+CHIFA-005.txt,user_nom,Kassimi,identite,1
+CHIFA-005.txt,user_prenom,Hadjer,identite,1
+CHIFA-005.txt,user_num_immatriculation,2990623001297328,document,1
+CHIFA-005.txt,user_num_serie_carte_chifa,75A123456789,document,1

@@ -1,0 +1,29 @@
+شهادة طبية أولية أو تمديدية
+
+[ ] مرض مهني
+[X] مرض ذو طابع مهني
+
+تأشيرة الهيئة
+(مساحة مخصصة لختم صندوق الضمان الاجتماعي)
+
+المرجع : [user_num_reference]
+رقم التسجيل : [user_num_immatriculation]
+
+أنا الطبيب الموقع أسفله : [user_nom_complet_medecin]
+الرتبة أو الإختصاص : [user_specialite_medecin]
+العنوان المهني : [user_adresse_professionnelle_medecin]
+
+أشهد بفحص السيد(ة) : [user_nom_complet]
+تاريخ الإزدباد : [user_date_naissance]
+
+موظف(ة) حاليا من طرف (اللقب أو الطبيعة الاجتماعية للمستخدم) : [user_nom_employeur]
+بصفته : [user_profession]
+طبيعة العمل الممارس أثناء التعرض للخطر : [user_nature_travail]
+
+لاحظت وأشهد على ما يلي (1) :
+[user_constat_medical]
+
+تقتضي حالته الصحية التوقف عن العمل لمدة : [user_duree_arret]، إبتداءا من : [user_date_debut_arret]
+تمثل حالته الصحية عجزا دائما يقدر بـ : [user_taux_incapacite]
+
+حرر بـ : [user_lieu_signature] في

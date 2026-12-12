@@ -1,0 +1,68 @@
+── Page 1 ──────────────────────────────
+Accidents du Travail et Maladies Professionnelles 
+DÉCLARATION D’ACCIDENT DU TRAVAIL
+N° d’accident : [user_num_accident]
+à adresser à la caisse de sécurité sociale en huit (08) exemplaires
+par lettre recommandée avec accusé de réception Code :
+au plus tard 48 h. après l’accident
+Visa de la Structure
+
+EMPLOYEUR
+Nom, prénom : [user_nom_complet_employeur]
+Secteur d’activité : [user_secteur_activite_employeur]
+Adresse : [user_adresse_employeur]
+N° téléphone : [user_telephone_employeur]
+Nbre. approx. de salariés de l’etablis, au moment de l’accident : 3
+Chantier ou lieu de travail : [user_lieu_travail]
+Commune : [user_commune_employeur]
+Wilaya : [user_wilaya_employeur]
+
+VICTIME
+Nom, prénom : [user_nom_complet_victime]
+Nom de jeune fille (s’il y a lieu) :
+Nationalité : [user_nationalite]
+Pays d’origine : [user_pays_origine]
+Date de naissance : [user_date_naissance_victime]
+Adresse : [user_adresse_victime]
+Qualification professionnelle : [user_profession_victime] 
+Date de recrutement : [user_date_recrutement]
+Sexe : [user_sexe] 
+ACCIDENT
+Date : [user_date_accident]
+Nombre d’heures écoulées depuis la prise ou la reprise du travail par la victime : 15
+Horaire de travail de la victime le jour de l’accident : de [user_horaire_travail]
+Lieu de l’accident : [user_lieu_accident]
+Nature des lésions : [user_nature_lesions]
+Siège des lésions...: [user_siege_lesions]
+
+Élément matériel : [user_element_materiel]
+
+Circonstances détaillées : [user_circonstances_detaillees]
+
+Lieu où a été transportée la victime : [user_lieu_transport_victime]
+Suite probable : [X] AVEC ARRÊT SUPÉRIEUR A 24 H à compter du : [user_date_debut_arret]
+
+TEMOINS
+Adresse : Organisme d’assurance du tiers :
+Un rapport de police a t’il été établi ? Si OUI par qui ?TEMOINS
+Identité : [user_nom_complet_temoin_1]
+Adresse : [user_adresse_temoin_1]
+Identité : [user_nom_complet_temoin_2]
+Adresse : [user_adresse_temoin_2]
+Un rapport de police a t’il été établi ? Si OUI par qui ? Oui, par le [user_commissariat_police] (Rapport n° [user_num_rapport_police]).
+
+ACCIDENT CAUSÉE PAR UN TIERS
+Nom et prénom du Tiers : [user_nom_complet_tiers]
+Adresse : [user_adresse_tiers]
+Organisme d’assurance du tiers : [user_organisme_assurance_tiers]
+
+QUESTIONS POSÉES AU CONTRÔLE MÉDICAL / RÉPONSES DU CONTRÔLE MÉDICAL
+Q: Y a-t-il eu perte de connaissance ? / R: [user_reponse_controle_medical_1]
+Q: La victime a-t-elle été hospitalisée ? / R: [user_reponse_controle_medical_2]
+Q: Durée prévisionnelle de l'arrêt de travail ? / R: [user_reponse_controle_medical_3]
+Q: Des examens complémentaires ont-ils été prescrits ? / R: [user_reponse_controle_medical_4]
+
+Nom et Qualité du Signataire
+Fait à , le
+Signature,
+

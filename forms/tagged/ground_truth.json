@@ -1,0 +1,2473 @@
+[
+ {
+  "file": "AF1.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "Ben Ali Ali",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_nom_employeur_conjoint]",
+  "original_value": "Ben Ali Ali",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2800509007551523",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_num_immatriculation_conjoint]",
+  "original_value": "2800509007551523",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_num_adhesion_employeur]",
+  "original_value": "2800509007551523",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "09/08/1991",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "Sétif",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_pays]",
+  "original_value": "Algérie",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_nationalite]",
+  "original_value": "Algérienne",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_situation_familiale]",
+  "original_value": "Célibataire",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_adresse_employeur_precedent]",
+  "original_value": "boulevard de Fernandez",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AF1.txt",
+  "tag": "[user_adresse_employeur]",
+  "original_value": "boulevard de Fernandez",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_nom]",
+  "original_value": "Kassimi",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Zakaria",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_nom]",
+  "original_value": "Kassimi",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Zakaria",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2981131005434027",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "02/03/1985",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "Blida",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "Hamdi Iman",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_adresse_employeur]",
+  "original_value": "59, avenue Regnier",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_nom_complet_beneficiaire]",
+  "original_value": "Zerrouk Amine",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_date_naissance_beneficiaire]",
+  "original_value": "21/02/2000",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_adresse_beneficiaire]",
+  "original_value": "7, avenue Luce Marchal",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_nom_complet_medecin]",
+  "original_value": "Ben Ali Ali",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_actes_decrits]",
+  "original_value": "Paracetamol",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AS03.txt",
+  "tag": "[user_date_acte]",
+  "original_value": "02/03/2020",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_nom]",
+  "original_value": "Zerrouk",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Amine",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_nom]",
+  "original_value": "زروق",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_prenom]",
+  "original_value": "أمين",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "21/02/1970",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_commune_naissance]",
+  "original_value": "Adrar",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_commune_naissance]",
+  "original_value": "أدرار",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_wilaya_naissance]",
+  "original_value": "أدرار",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_wilaya_naissance]",
+  "original_value": "Adrar",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_adresse]",
+  "original_value": "27, Cité du 1er Novembre",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_adresse]",
+  "original_value": "27، حي أول نوفمبر",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_date_deces]",
+  "original_value": "12/02/2025",
+  "category": "date",
+  "occurrences": 4
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_nom_defunt]",
+  "original_value": "Ben Omar",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_nom_defunt]",
+  "original_value": "بن عمر",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_prenom_defunt]",
+  "original_value": "Sami",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_prenom_defunt]",
+  "original_value": "سامي",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_num_immatriculation_defunt]",
+  "original_value": "2760916010653895",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_commune_deces]",
+  "original_value": "Chlef",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_commune_deces]",
+  "original_value": "الشلف",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_wilaya_deces]",
+  "original_value": "Chlef",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_wilaya_deces]",
+  "original_value": "الشلف",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS17-1.txt",
+  "tag": "[user_num_acte_deces]",
+  "original_value": "5041",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_nom_complet_medecin]",
+  "original_value": "Abbad Lina",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_specialite_medecin]",
+  "original_value": "OB-GYN",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_adresse_medecin]",
+  "original_value": "26, Rue Ben Badis",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_duree_arret_jours]",
+  "original_value": "5",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_date_arret]",
+  "original_value": "07/10/2023",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_nom]",
+  "original_value": "Kassimi",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Nour Eddine",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "1810509015890148",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_adresse]",
+  "original_value": "150, Avenue de la Paix",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_profession]",
+  "original_value": "Fonctionnaire",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "Air Algérie",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "Air Algérie",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_ville_employeur]",
+  "original_value": "Alger",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-07.txt",
+  "tag": "[user_diagnostic]",
+  "original_value": "endometriosis",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-09.txt",
+  "tag": "[user_nom]",
+  "original_value": "Hamdi",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-09.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Yasmine",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-09.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "1970309014040732",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-09.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "01/04/1974",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-09.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "Oran",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-09.txt",
+  "tag": "[user_date_cessation_travail]",
+  "original_value": "01/04/2020",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-09.txt",
+  "tag": "[user_date_reprise_travail]",
+  "original_value": "01/04/2021",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2890606010830949",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_nom]",
+  "original_value": "Ben Ali",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Amina",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "21/02/1978",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "Béjaïa",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_profession]",
+  "original_value": "Comptable",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_adresse]",
+  "original_value": "149, Allée du 1er Novembre",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_adresse_employeur]",
+  "original_value": "149, Allée de Liberte",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_nom_complet_victime]",
+  "original_value": "Boualam Sara",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_date_naissance_victime]",
+  "original_value": "26/11/1966",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_lieu_naissance_victime]",
+  "original_value": "Alger",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_date_accident]",
+  "original_value": "16/05/2026",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_heure_accident]",
+  "original_value": "15:45h",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_circonstances_accident]",
+  "original_value": "Frein",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_marque_vehicule]",
+  "original_value": "hyundai",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_num_immatriculation_vehicule]",
+  "original_value": "562-022-35",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_nom_complet_proprietaire_vehicule]",
+  "original_value": "Zerrouk Rédha",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_adresse_proprietaire_vehicule]",
+  "original_value": "55, Boulevard de la République",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_nom_assurance]",
+  "original_value": "Assurance National",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_agence_assurance]",
+  "original_value": "National",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_code_assurance]",
+  "original_value": "15",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-10.txt",
+  "tag": "[user_num_police]",
+  "original_value": "20",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-11.txt",
+  "tag": "[user_date_examen]",
+  "original_value": "26/08/1992",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-11.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "26/08/1992",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-11.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "Zerrouk Nour",
+  "category": "identite",
+  "occurrences": 2
+ },
+ {
+  "file": "AS-11.txt",
+  "tag": "[user_duree_grossesse_semaines]",
+  "original_value": "15",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-11.txt",
+  "tag": "[user_date_terme_probable]",
+  "original_value": "26/02/1993",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-11.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2821216003970198",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-11.txt",
+  "tag": "[user_adresse]",
+  "original_value": "8, Rue Krim Belkacem",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_nom]",
+  "original_value": "Bouzid",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Zakaria",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "1851219017448063",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "10/12/1993",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "Boumerdès",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_adresse_precedente]",
+  "original_value": "49, Chemin des Martyrs",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_adresse_actuelle]",
+  "original_value": "78, Chemin des Martyrs",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_nom_complet_employeur_precedent]",
+  "original_value": "Boukhalfa Ali",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_num_adherent_employeur_precedent]",
+  "original_value": "2950523020651393",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_adresse_employeur_precedent]",
+  "original_value": "106, Chemin Larbi Ben M'hidi",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_nom_complet_employeur_actuel]",
+  "original_value": "Kassimi Hadjer",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_num_adherent_employeur_actuel]",
+  "original_value": "2730425019588283",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_adresse_employeur_actuel]",
+  "original_value": "98, Boulevard de l'Indépendance",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_date_accident_travail]",
+  "original_value": "06/01/1976",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-107.txt",
+  "tag": "[user_num_rente]",
+  "original_value": "15",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-123.txt",
+  "tag": "[user_nom]",
+  "original_value": "قاسمي",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-123.txt",
+  "tag": "[user_prenom]",
+  "original_value": "نور الدين",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-123.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "16/08/1973",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-123.txt",
+  "tag": "[user_num_piece_identite]",
+  "original_value": "2970923003646511",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-123.txt",
+  "tag": "[user_date_delivrance]",
+  "original_value": "14/09/2021",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-123.txt",
+  "tag": "[user_lieu_delivrance]",
+  "original_value": "عنابة",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AS-123.txt",
+  "tag": "[user_rib]",
+  "original_value": "2970923003645555",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2970923003646511",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_nom]",
+  "original_value": "بلقاسم",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_prenom]",
+  "original_value": "فاطمة",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "31/01/1980",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_adresse]",
+  "original_value": "107، شارع العقيد اميروش",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_telephone]",
+  "original_value": "0603498065",
+  "category": "contact",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_email]",
+  "original_value": "danielleteixeira@gmail.com",
+  "category": "contact",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_num_ccp]",
+  "original_value": "4416005925136",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_banque]",
+  "original_value": "National",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_agence_bancaire]",
+  "original_value": "National",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_num_compte]",
+  "original_value": "4416005925136925136",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_nom_complet_malade]",
+  "original_value": "أيوب لعمور",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_date_naissance_malade]",
+  "original_value": "10/03/1997",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_001.txt",
+  "tag": "[user_profession_malade]",
+  "original_value": "Comptable",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2990623001297328",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_nom]",
+  "original_value": "قاسمي",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_prenom]",
+  "original_value": "هاجر",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "05/03/1981",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_adresse]",
+  "original_value": "130, Avenue Abane Ramdane",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_telephone]",
+  "original_value": "0766098217",
+  "category": "contact",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_email]",
+  "original_value": "dgodard@yahoo.net",
+  "category": "contact",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_num_ccp]",
+  "original_value": "90623001297328",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_banque]",
+  "original_value": "National",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_agence_bancaire]",
+  "original_value": "National",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_num_compte]",
+  "original_value": "90623001297328230012",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_nom_complet_malade]",
+  "original_value": "Farhat Mona",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_date_naissance_malade]",
+  "original_value": "11/09/2002",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AS_002.txt",
+  "tag": "[user_profession_malade]",
+  "original_value": "Etudiant",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_num_accident]",
+  "original_value": "1654687",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_nom_complet_employeur]",
+  "original_value": "بلال بن يوسف",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_secteur_activite_employeur]",
+  "original_value": "Education",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_adresse_employeur]",
+  "original_value": "74، طريق الاستقلال",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_telephone_employeur]",
+  "original_value": "0666084565",
+  "category": "contact",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_lieu_travail]",
+  "original_value": "102، زقاق الحرية",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_commune_employeur]",
+  "original_value": "Alger Centre",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_wilaya_employeur]",
+  "original_value": "Tissemsilt",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_nom_complet_victime]",
+  "original_value": "نور زروق",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_nationalite]",
+  "original_value": "Algérienne",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_pays_origine]",
+  "original_value": "Algérie",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_date_naissance_victime]",
+  "original_value": "29/03/1986",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_adresse_victime]",
+  "original_value": "16، طريق الاستقلال",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_profession_victime]",
+  "original_value": "Enseignante",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_date_recrutement]",
+  "original_value": "29/03/2010",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_sexe]",
+  "original_value": "F",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_date_accident]",
+  "original_value": "29/03/2011",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_date_debut_arret]",
+  "original_value": "29/03/2011",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_horaire_travail]",
+  "original_value": "08h15 a 10h15",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_lieu_accident]",
+  "original_value": "salle 15",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_nature_lesions]",
+  "original_value": "Entorse sévère.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_siege_lesions]",
+  "original_value": "Cheville droite.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_element_materiel]",
+  "original_value": "Palette en bois au sol.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_circonstances_detaillees]",
+  "original_value": "La victime reculait pour guider un chariot élévateur lorsqu'elle a trébuché sur une palette laissée au sol. Elle est tombée et s'est tordu la cheville droite.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_lieu_transport_victime]",
+  "original_value": "Urgences de la Clinique du Parc.",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_nom_complet_temoin_1]",
+  "original_value": "Karim Bensalem",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_adresse_temoin_1]",
+  "original_value": "12 Rue Didouche Mourad, Alger Centre",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_nom_complet_temoin_2]",
+  "original_value": "Amine Cherif",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_adresse_temoin_2]",
+  "original_value": "45 Boulevard Mohamed V, Alger",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_commissariat_police]",
+  "original_value": "Commissariat de Police d'Alger Centre",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_num_rapport_police]",
+  "original_value": "452/2024",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_nom_complet_tiers]",
+  "original_value": "Yacine Belkacem",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_adresse_tiers]",
+  "original_value": "8 Rue des Frères Bouadou, Bir Mourad Raïs",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_organisme_assurance_tiers]",
+  "original_value": "SAA (Société Algérienne d'Assurance)",
+  "category": "autre",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_reponse_controle_medical_1]",
+  "original_value": "Non.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_reponse_controle_medical_2]",
+  "original_value": "Oui, prise en charge aux urgences pendant 4 heures.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_reponse_controle_medical_3]",
+  "original_value": "15 jours.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "atmp01.txt",
+  "tag": "[user_reponse_controle_medical_4]",
+  "original_value": "Oui, une radiographie de la cheville droite (sans fracture).",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_nom_complet_medecin]",
+  "original_value": "Amine Cherif",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_specialite_medecin]",
+  "original_value": "Médecin Généraliste",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_adresse_professionnelle_medecin]",
+  "original_value": "Clinique El Azhar, 12 Rue des Frères Bouadou, Alger",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "Sara Boualam",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "09/01/1994",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_adresse]",
+  "original_value": "141, Route Krim Belkacem",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_date_accident]",
+  "original_value": "09/01/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_heure_accident]",
+  "original_value": "15",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_service_travail]",
+  "original_value": "Service Comptabilité",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "Banque Nationale d'Algérie",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_num_adherent_employeur]",
+  "original_value": "BNA-4482-X",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_siege_lesions]",
+  "original_value": "Main droite (poignet et métacarpe).",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_nature_lesions]",
+  "original_value": "Fracture fermée du 5ème métacarpien suite à une chute.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_pronostic]",
+  "original_value": "Bon. Guérison attendue sans séquelles fonctionnelles majeures après immobilisation.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_duree_arret_jours]",
+  "original_value": "[ 2 ] [ 1 ]",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-03.txt",
+  "tag": "[user_date_debut_arret]",
+  "original_value": "1 2 0 5 2 0 2 4",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_num_reference]",
+  "original_value": "REF-CONS-2024-115",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_nom_complet_medecin]",
+  "original_value": "د. كريم بن ساسي",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_specialite_medecin]",
+  "original_value": "طبيب جراح عظام",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_adresse_professionnelle_medecin]",
+  "original_value": "مستشفى بن باديس، قسنطينة",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "نور زروق",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "29/03/1986",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2770323019512434",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_adresse]",
+  "original_value": "16، طريق الاستقلال، قسنطينة",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_date_accident]",
+  "original_value": "24/03/2025",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_constat_medical]",
+  "original_value": "كسر مغلق في عظم الساق اليمنى (الشظية)، مع رضوض في الكاحل الأيمن. تم تثبيت الكسر بواسطة جبيرة طبية.\nحالة المريضة مستقرة، وتحتاج إلى فترة راحة تامة لتجنب مضاعفات الكسر.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_date_reprise_travail]",
+  "original_value": "24/05/2025",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_lieu_signature]",
+  "original_value": "قسنطينة",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-04.txt",
+  "tag": "[user_date_signature]",
+  "original_value": "24/03/2025",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_num_reference]",
+  "original_value": "REF-CNAS-REL-2024-088",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_nom]",
+  "original_value": "فرحات",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_prenom]",
+  "original_value": "حمزة",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "13/05/2006",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_employeur]",
+  "original_value": "وزارة التربية الوطنية",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_nom_employeur_actuel]",
+  "original_value": "وزارة التربية الوطنية",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_nom_employeur_accident]",
+  "original_value": "وزارة التربية الوطنية",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_adresse]",
+  "original_value": "9، طريق عبان رمضان، وهران",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2760209003740732",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_lieu_travail]",
+  "original_value": "ثانوية وهران - مؤسسة تربوية",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_num_employeur_actuel]",
+  "original_value": "EDU-ORAN-112",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_num_employeur_accident]",
+  "original_value": "EDU-ORAN-112",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_date_accident]",
+  "original_value": "15/01/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_date_rechute]",
+  "original_value": "20/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_num_dossier]",
+  "original_value": "DOS-ACC-2024-99A",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_nom_complet_declarant]",
+  "original_value": "حمزة فرحات",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_lieu_signature]",
+  "original_value": "وهران",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-05.txt",
+  "tag": "[user_date_signature]",
+  "original_value": "20/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_num_reference]",
+  "original_value": "REF-CNAS-MP-2024-102",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_date_depot]",
+  "original_value": "12/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_nom]",
+  "original_value": "خالدي",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_prenom]",
+  "original_value": "فارس",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "1930706014987133",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_nationalite]",
+  "original_value": "جزائرية",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_pays_origine]",
+  "original_value": "الجزائر",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_adresse]",
+  "original_value": "102، زقاق الحرية، وهران",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_profession]",
+  "original_value": "صحفي",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_poste_travail]",
+  "original_value": "صحفي بقسم التحرير (يتطلب الجلوس الطويل واستخدام الحاسوب بشكل مكثف)",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_qualification]",
+  "original_value": "صحفي",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_duree_exposition]",
+  "original_value": "14 سنة",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_date_fin_exposition]",
+  "original_value": "01/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_date_fin_emploi]",
+  "original_value": "01/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_date_constat_maladie]",
+  "original_value": "10/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_nature_maladie]",
+  "original_value": "التهاب الأوتار المهني في الرسغين",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "الخطوط الجوية الجزائرية",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_num_employeur]",
+  "original_value": "EMP-AIR-001",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_siege_social_employeur]",
+  "original_value": "الجزائر العاصمة",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_lieu_travail]",
+  "original_value": "مطار وهران - المكتب الإعلامي",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_date_debut_emploi]",
+  "original_value": "01/01/2010",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_nom_complet_declarant]",
+  "original_value": "فارس خالدي",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_lieu_signature]",
+  "original_value": "وهران",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-16.txt",
+  "tag": "[user_date_signature]",
+  "original_value": "12/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_num_reference]",
+  "original_value": "REF-CNAS-MP-2024-055",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "1860935017908012",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_nom_complet_medecin]",
+  "original_value": "د. أمين شريف",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_specialite_medecin]",
+  "original_value": "طبيب عام",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_adresse_professionnelle_medecin]",
+  "original_value": "عيادة الشفاء، الجزائر الوسطى",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "بلال بن يوسف",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "20/10/1986",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "جامعة بجاية",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_profession]",
+  "original_value": "ممرض",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_nature_travail]",
+  "original_value": "تقديم الرعاية الصحية للمرضى، حمل ونقل المعدات الطبية، والوقوف لفترات طويلة.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_constat_medical]",
+  "original_value": "ألام حادة ومزمنة في أسفل الظهر (انزلاق غضروفي قطني)، مع تيبس وصعوبة في الحركة والانحناء.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_duree_arret]",
+  "original_value": "15 يوم",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_date_debut_arret]",
+  "original_value": "10/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_taux_incapacite]",
+  "original_value": "0 %",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-17-2.txt",
+  "tag": "[user_lieu_signature]",
+  "original_value": "الجزائر العاصمة",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_num_reference]",
+  "original_value": "REF-CNAS-REC-2024-012",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "1940319015841128",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "منى فرحات",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "11/09/2002",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_nationalite]",
+  "original_value": "جزائرية",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_pays_origine]",
+  "original_value": "الجزائر",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_adresse]",
+  "original_value": "121، حي ديدوش مراد، عنابة",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_profession]",
+  "original_value": "مدير مشروع",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_profession_temporaire]",
+  "original_value": "موظفة إدارية",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_maladie_observee]",
+  "original_value": "حساسية جلدية مزمنة والتهاب الجيوب الأنفية بسبب التعرض للمواد الكيميائية.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_date_debut]",
+  "original_value": "01/06/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_date_arret_activite]",
+  "original_value": "15/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_maladie_anterieure]",
+  "original_value": "الربو المهني",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_date_constat_maladie]",
+  "original_value": "10/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "المستشفى الجامعي بجاية",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_adresse_employeur]",
+  "original_value": "شارع الإخوة عبد الرحمن، بجاية",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_date_debut_emploi]",
+  "original_value": "01/09/2020",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_date_fin_emploi]",
+  "original_value": "15/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_poste]",
+  "original_value": "مديرة مشاريع صحية",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_travaux_exerces]",
+  "original_value": "العمل المكتبي المكثف، استخدام الحواسيب، والتعرض المستمر لمواد التعقيم والمطهرات الكيميائية.",
+  "category": "medical",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_lieu_signature]",
+  "original_value": "عنابة",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "AT-MP-18.txt",
+  "tag": "[user_date_signature]",
+  "original_value": "20/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "Banque Nationale d'Algérie",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_num_ss_employeur]",
+  "original_value": "16-123456-78",
+  "category": "document",
+  "occurrences": 2
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "Sara Boualam",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2860601012506133",
+  "category": "document",
+  "occurrences": 2
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "12/10/1981",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "عنابة",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_wilaya_naissance]",
+  "original_value": "عنابة",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_wilaya_naissance]",
+  "original_value": "Annaba",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_date_debut_emploi]",
+  "original_value": "01/01/2010",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_date_fin_emploi]",
+  "original_value": "30/06/2024",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_qualite]",
+  "original_value": "Cadre Supérieur",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_qualite]",
+  "original_value": "إطار سامي",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "البنك الوطني الجزائري",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Salaire.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "سارة بوعلام",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "المستشفى الجامعي بجاية",
+  "category": "employeur",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_nom_employeur]",
+  "original_value": "CHU de Béjaïa",
+  "category": "employeur",
+  "occurrences": 3
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_adresse_employeur]",
+  "original_value": "شارع الإخوة عبد الرحمن، بجاية",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "23/12/1972",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "Sétif",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_wilaya_naissance]",
+  "original_value": "Sétif",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "سطيف",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_wilaya_naissance]",
+  "original_value": "سطيف",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_date_debut_emploi]",
+  "original_value": "01/09/2000",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_date_fin_emploi]",
+  "original_value": "30/06/2024",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2880725010188861",
+  "category": "document",
+  "occurrences": 3
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_nom_complet]",
+  "original_value": "سلمى بن يوسف",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_noms_parents]",
+  "original_value": "كمال و فاطمة",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_profession]",
+  "original_value": "أستاذة",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "Attest_Travail.txt",
+  "tag": "[user_adresse]",
+  "original_value": "15، حي السلام، بجاية",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_nom]",
+  "original_value": "قاسمي",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_prenom]",
+  "original_value": "هاجر",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_date_naissance]",
+  "original_value": "05/03/1981",
+  "category": "date",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "سطيف",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2990623001297328",
+  "category": "document",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_adresse]",
+  "original_value": "130، شارع عبان رمضان، وهران",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_nom_medecin]",
+  "original_value": "بلقاسم",
+  "category": "identite",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_prenom_medecin]",
+  "original_value": "كريم",
+  "category": "identite",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_adresse_professionnelle_medecin]",
+  "original_value": "شارع ديدوش مراد، وهران",
+  "category": "adresse",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_num_inscription_ordre_medecin]",
+  "original_value": "19-12345",
+  "category": "document",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_telephone_medecin]",
+  "original_value": "0550112233",
+  "category": "contact",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_email_medecin]",
+  "original_value": "dr.belkacem@example.com",
+  "category": "contact",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_lieu_signature]",
+  "original_value": "وهران",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_date_signature]",
+  "original_value": "15/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_nom]",
+  "original_value": "Kassimi",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Hadjer",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_nom]",
+  "original_value": "Kassimi",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Hadjer",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_lieu_naissance]",
+  "original_value": "Sétif",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_adresse]",
+  "original_value": "130, Avenue Abane Ramdane, Oran",
+  "category": "adresse",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_nom_medecin]",
+  "original_value": "Belkacem",
+  "category": "identite",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_prenom_medecin]",
+  "original_value": "Karim",
+  "category": "identite",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_adresse_professionnelle_medecin]",
+  "original_value": "Avenue Didouche Mourad, Oran",
+  "category": "adresse",
+  "occurrences": 2
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_lieu_signature]",
+  "original_value": "Oran",
+  "category": "lieu",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-004.txt",
+  "tag": "[user_date_signature]",
+  "original_value": "15/05/2024",
+  "category": "date",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-005.txt",
+  "tag": "[user_nom]",
+  "original_value": "Kassimi",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-005.txt",
+  "tag": "[user_prenom]",
+  "original_value": "Hadjer",
+  "category": "identite",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-005.txt",
+  "tag": "[user_num_immatriculation]",
+  "original_value": "2990623001297328",
+  "category": "document",
+  "occurrences": 1
+ },
+ {
+  "file": "CHIFA-005.txt",
+  "tag": "[user_num_serie_carte_chifa]",
+  "original_value": "75A123456789",
+  "category": "document",
+  "occurrences": 1
+ }
+]
