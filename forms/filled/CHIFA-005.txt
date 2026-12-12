@@ -1,0 +1,22 @@
+DEMANDE DE DUPLICATA DE CARTE CHIFA
+INFORMATIONS DU BÉNÉFICIAIRE
+
+    Nom : Kassimi
+
+    Prénom : Hadjer
+
+    Rang : 1 (Titulaire / Assuré principal)
+
+    N° Immatriculation : 2990623001297328
+
+    N° Série Carte CHIFA : 75A123456789 (Valeur fictive)
+
+MOTIF (1)
+
+[X] Perte
+[ ] Pane
+[ ] Erreur photo
+[ ] Détérioration (Endommagement)
+[ ] Autre (précisez) : ........................................................................................................
+
+(1) Mettre une croix dans la case correspondante.
